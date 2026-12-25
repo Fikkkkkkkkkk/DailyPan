@@ -2,6 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import BookmarkButton from '../../components/BookmarkButton.astro';
+import CookedBadge from '../../components/CookedBadge.astro';
 import StepCard from '../../components/StepCard.astro';
 import Layout from '../../layouts/Layout.astro';
 import { formatMinutes, formatQuantity, gearLabels } from '../../lib/format';
@@ -16,7 +17,7 @@ interface Props {
   recipe: RecipeData;
 }
 const { recipe } = Astro.props;
-const { title, slug, servings, ingredients, steps, source } = recipe;
+const { title, slug, servings, ingredients, steps, source, imageCredit } = recipe;
 const facts = [
   ['Total', formatMinutes(recipe.prepMinutes + recipe.cookMinutes)],
   ['Prep', formatMinutes(recipe.prepMinutes)],
@@ -24,89 +25,134 @@ const facts = [
   ['Budget', recipe.budgetTier],
   ['Gear', gearLabels(recipe.equipment).join(', ')],
 ];
+const timed = steps.filter((step) => step.timerSeconds).length;
+const summary = `${steps.length} steps${timed ? `, ${timed} with a built-in timer` : ''}.`;
+const columns = 'mx-auto max-w-page lg:grid lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-x-16 lg:px-8';
+const link = 'underline underline-offset-4 hover:text-ink';
 ---
 
-<Layout title={`${title} | DailyPan`} description={`How to make ${title}: a beginner-friendly ${recipe.cuisine} recipe with step timers and tips.`}>
+<Layout
+  title={`${title} | DailyPan`}
+  description={`How to make ${title}: a beginner-friendly ${recipe.cuisine} recipe with step timers and tips.`}
+  tabs={false}
+>
   <article>
-    <header class="mb-8 grid items-center gap-6 md:grid-cols-2 cooking:hidden">
+    <header class:list={[columns, 'items-center lg:pt-8 cooking:hidden']}>
       <img
         src={recipe.image}
         alt={title}
         width="700"
         height="525"
         fetchpriority="high"
-        class="aspect-[4/3] w-full rounded-2xl bg-stone-200 object-cover"
+        class="aspect-[4/3] w-full bg-wash object-cover sm:max-lg:aspect-[2/1] lg:rounded-ui"
       />
-      <div class="space-y-5">
-        <ul class="flex flex-wrap gap-2 text-sm font-medium">
-          <li class="rounded-full border border-stone-200 bg-white px-3 py-1">{recipe.region}</li>
-          <li class="rounded-full border border-stone-200 bg-white px-3 py-1">{recipe.cuisine}</li>
-        </ul>
-        <h1 class="text-3xl font-bold tracking-tight text-balance sm:text-4xl">{title}</h1>
-        <dl class="flex flex-wrap gap-x-6 gap-y-3">
+      <div class="px-4 pt-6 sm:px-8 lg:p-0">
+        <p class="text-muted">{recipe.cuisine}, {recipe.region}</p>
+        <h1 class="mt-1 text-3xl leading-tight font-bold tracking-tight text-balance lg:text-5xl lg:leading-tight">{title}</h1>
+        <p class="mt-2 text-lg text-muted">{summary}</p>
+        <CookedBadge slug={slug} class="mt-2" />
+        <dl class="mt-6 grid grid-cols-3 gap-x-6 gap-y-4 border-y border-line py-4 sm:flex sm:gap-x-10">
           {
             facts.map(([label, value]) => (
               <div>
-                <dt class="text-sm text-stone-600">{label}</dt>
-                <dd class:list={['font-semibold tabular-nums', value === '$' && 'text-green-700']}>{value}</dd>
+                <dt class="text-sm text-muted">{label}</dt>
+                <dd class="font-semibold tabular-nums">{value}</dd>
               </div>
             ))
           }
         </dl>
-        <div class="flex items-center gap-3">
-          <button type="button" data-cook-enter class="btn-primary flex-1 sm:flex-none">Enter Cook Mode</button>
+        <div class="flex items-center gap-2 max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:z-20 max-sm:border-t max-sm:border-line max-sm:bg-white max-sm:px-4 max-sm:pt-3 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:mt-6">
+          <button type="button" data-cook-enter class="btn-accent flex-1 sm:flex-none">Start cooking</button>
           <BookmarkButton slug={slug} title={title} class="size-12" />
         </div>
       </div>
     </header>
 
-    <div data-cook-bar class="sticky top-0 z-30 -mx-4 -mt-6 mb-8 hidden border-b border-stone-200 bg-stone-50 px-4 py-2 sm:-mt-8 cooking:block">
-      <div class="mx-auto flex max-w-2xl items-center justify-between gap-4">
+    <div data-cook-bar class="sticky top-0 z-30 hidden border-b border-line bg-white px-4 py-2 sm:px-8 cooking:block">
+      <div class="flex items-center justify-between gap-4">
         <div class="min-w-0">
-          <p class="truncate text-sm text-stone-600">{title}</p>
+          <p class="truncate text-sm text-muted">{title}</p>
           <p data-cook-progress role="status" class="font-semibold tabular-nums"></p>
         </div>
-        <button type="button" data-cook-exit class="btn-secondary min-h-11 shrink-0 px-4">Exit</button>
+        <button type="button" data-cook-exit class="btn-outline min-h-11 shrink-0 px-4">Close</button>
       </div>
-      <div data-timer-strip hidden class="mx-auto mt-2 flex max-w-2xl gap-2 overflow-x-auto p-1"></div>
+      <div data-timer-strip hidden class="mt-2 flex gap-2 overflow-x-auto p-1"></div>
+      {/* How far through the recipe. src/scripts/cook-mode.ts sets --done from 0 to 1. */}
+      <div data-cook-meter aria-hidden="true" class="absolute inset-x-0 -bottom-px h-0.5 origin-left scale-x-(--done) bg-accent" style="--done: 0"></div>
     </div>
 
-    <div class="grid items-start gap-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] cooking:mx-auto cooking:block cooking:max-w-2xl cooking:pb-28">
-      <section aria-labelledby="ingredients" class="rounded-2xl border border-stone-200 bg-white cooking:hidden">
-        <div class="sticky top-14 z-10 rounded-t-2xl border-b border-stone-200 bg-white p-4">
-          <div class="flex items-center justify-between gap-4">
+    <div
+      data-cook-body
+      class:list={[
+        columns,
+        'pt-8 lg:items-start lg:pt-12',
+        'cooking:flex cooking:max-w-2xl cooking:flex-col cooking:pb-32',
+        'lg:cooking:grid lg:cooking:max-w-none lg:cooking:grid-cols-[17rem_minmax(0,1fr)_20rem] lg:cooking:gap-x-12 lg:cooking:pt-8',
+      ]}
+    >
+      {/* Desktop Cook Mode only: every step at a glance, click to jump. */}
+      <nav aria-label="All steps" class="hidden lg:cooking:block">
+        <ol class="border-t border-line">
+          {
+            steps.map(({ instruction }, index) => (
+              <li class="border-b border-line">
+                <button
+                  type="button"
+                  data-goto-step={index + 1}
+                  class="flex min-h-11 w-full gap-3 py-3 text-left leading-snug text-muted hover:text-ink aria-[current=step]:font-semibold aria-[current=step]:text-ink"
+                >
+                  <span class="w-4 shrink-0 tabular-nums">{index + 1}</span>
+                  <span class="line-clamp-2">{instruction}</span>
+                </button>
+              </li>
+            ))
+          }
+        </ol>
+      </nav>
+
+      <section
+        aria-labelledby="ingredients"
+        class="px-4 sm:px-8 lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:overflow-y-auto lg:px-0 lg:[scrollbar-width:none] cooking:order-2 cooking:mt-12 lg:cooking:static lg:cooking:mt-0 lg:cooking:max-h-none"
+      >
+        <div class="sticky top-16 z-10 border-b border-line bg-white pb-3 max-lg:pt-3 lg:top-0 cooking:static">
+          <div class="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
             <div>
-              <h2 id="ingredients" class="text-xl font-semibold">Ingredients</h2>
-              <p class="text-sm text-stone-600 tabular-nums" aria-live="polite">
+              <h2 id="ingredients" class="text-xl font-bold tracking-tight">Ingredients</h2>
+              <p class="text-sm text-muted tabular-nums" aria-live="polite">
                 Serves <span data-servings={servings}>{servings}</span>
               </p>
             </div>
-            <div role="group" aria-label="Portion size" class="flex gap-2">
+            <div role="group" aria-label="Portion size" class="flex">
               {
                 [1, 2, 3].map((scale) => (
-                  <button type="button" data-scale={scale} aria-pressed={scale === 1 ? 'true' : 'false'} class="chip min-w-11 justify-center px-3 tabular-nums">
+                  <button
+                    type="button"
+                    data-scale={scale}
+                    aria-pressed={scale === 1 ? 'true' : 'false'}
+                    class="chip -ml-px min-w-11 justify-center rounded-none px-3 tabular-nums first:rounded-l-ui last:rounded-r-ui hover:z-10"
+                  >
                     {scale}x
                   </button>
                 ))
               }
             </div>
           </div>
-          <p data-scale-note hidden class="mt-3 text-sm text-stone-600">
+          <p data-scale-note hidden class="mt-2 text-sm text-muted">
             Bigger batches need a bigger pan and often a few more minutes.
           </p>
         </div>
-        <ul class="px-4 py-2">
+        <ul>
           {
             ingredients.map(({ name, amount, unit, optional }) => (
-              <li class="border-b border-stone-200 last:border-0">
-                <label class="flex min-h-12 items-center gap-3 py-2 leading-relaxed has-checked:text-stone-600 has-checked:line-through">
-                  <input type="checkbox" class="size-6 shrink-0 accent-green-700" />
+              <li class="border-b border-line">
+                <label class="flex min-h-12 items-center gap-3 py-2 leading-snug has-checked:text-muted has-checked:line-through">
+                  <input type="checkbox" class="size-5 shrink-0 accent-ink" />
                   <span class="flex-1 first-letter:uppercase">
                     {name}
-                    {optional && <span class="text-sm text-stone-600">(optional)</span>}
+                    {optional && <span class="text-sm text-muted">{' '}(optional)</span>}
                   </span>
                   {amount === null ? (
-                    <span class="shrink-0 text-sm text-stone-600">to taste</span>
+                    <span class="shrink-0 text-sm text-muted">to taste</span>
                   ) : (
                     <span data-amount={amount} data-unit={unit} class="shrink-0 font-semibold tabular-nums">
                       {formatQuantity(amount, unit)}
@@ -119,25 +165,40 @@ const facts = [
         </ul>
       </section>
 
-      <section aria-labelledby="steps">
-        <h2 id="steps" class="mb-4 text-xl font-semibold cooking:sr-only">Steps</h2>
-        <ol class="space-y-4">
+      <section aria-labelledby="steps" class="px-4 pt-10 sm:px-8 lg:p-0 cooking:order-1 cooking:pt-0">
+        <h2 id="steps" class="text-xl font-bold tracking-tight cooking:sr-only">Method</h2>
+        <ol>
           {steps.map((step, index) => <StepCard step={step} number={index + 1} />)}
         </ol>
-        {
-          source && (
-            <p class="mt-6 text-sm text-stone-600 cooking:hidden">
-              Adapted from a recipe on <a href={source.url} rel="noopener" class="underline underline-offset-4 hover:text-stone-900">{source.name}</a>.
-            </p>
-          )
-        }
+        <p class="mt-4 text-sm text-muted cooking:hidden">
+          {source && <>Photo and original recipe from <a href={source.url} rel="noopener" class={link}>{source.name}</a>.</>}
+          {
+            imageCredit && (
+              <>
+                Photo by {imageCredit.author} on <a href={imageCredit.url} rel="noopener" class={link}>Wikimedia Commons</a> ({imageCredit.license}).
+              </>
+            )
+          }
+        </p>
       </section>
     </div>
 
-    <div class="fixed inset-x-0 bottom-0 z-30 hidden border-t border-stone-200 bg-stone-50 p-4 pb-[max(1rem,env(safe-area-inset-bottom))] cooking:block">
-      <div class="mx-auto grid max-w-2xl grid-cols-2 gap-3">
-        <button type="button" data-cook-prev class="btn-secondary min-h-14 px-3">Previous Step</button>
-        <button type="button" data-cook-next class="btn-primary min-h-14 px-3">Next Step</button>
+    <section data-cook-done hidden aria-labelledby="done" class="mx-auto grid max-w-4xl items-center gap-8 px-4 py-8 sm:px-8 md:grid-cols-2 md:gap-12 md:py-20">
+      <img src={recipe.image} alt="" width="700" height="525" loading="lazy" class="aspect-[4/3] w-full rounded-ui bg-wash object-cover" />
+      <div>
+        <h2 id="done" tabindex="-1" class="text-3xl leading-tight font-bold tracking-tight text-balance outline-none lg:text-4xl">You cooked {title}</h2>
+        <p data-cook-done-count class="mt-3 text-lg text-muted"></p>
+        <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
+          <a href="/" class="btn-accent">Choose the next dish</a>
+          <button type="button" data-cook-undo class="min-h-11 font-semibold underline underline-offset-4">I didn't cook it</button>
+        </div>
+      </div>
+    </section>
+
+    <div data-cook-foot class="fixed inset-x-0 bottom-0 z-30 hidden border-t border-line bg-white px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-8 cooking:block">
+      <div class="grid grid-cols-[1fr_2fr] gap-3 lg:ml-auto lg:max-w-xl">
+        <button type="button" data-cook-prev class="btn-outline min-h-14 px-3">Back</button>
+        <button type="button" data-slug={slug} data-cook-next class="btn-accent min-h-14 px-3">Next step</button>
       </div>
     </div>
 

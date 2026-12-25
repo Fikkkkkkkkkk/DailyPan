@@ -13,6 +13,7 @@ interface Timer {
   toggle: HTMLButtonElement;
   reset: HTMLButtonElement | null;
   label: HTMLElement | null;
+  action: HTMLElement | null;
 }
 
 const live = document.querySelector<HTMLElement>('[data-timer-live]');
@@ -33,6 +34,7 @@ const timers = [...document.querySelectorAll<HTMLElement>('[data-timer]')].flatM
     toggle,
     reset: root.querySelector<HTMLButtonElement>('[data-timer-reset]'),
     label: root.querySelector<HTMLElement>('[data-timer-label]'),
+    action: root.querySelector<HTMLElement>('[data-timer-action]'),
   }];
 });
 
@@ -46,6 +48,8 @@ function render(timer: Timer): void {
   timer.toggle.dataset['status'] = timer.status;
   timer.toggle.setAttribute('aria-label', `${ACTIONS[timer.status]} step ${timer.step} timer, ${clock} left`);
   if (timer.label) timer.label.textContent = timer.status === 'done' ? 'Done!' : clock;
+  if (timer.action) timer.action.textContent = ACTIONS[timer.status];
+  timer.toggle.style.setProperty('--spent', String(1 - (secondsLeft(timer) * 1000) / timer.duration));
   if (timer.reset) timer.reset.hidden = timer.status === 'idle' || timer.status === 'done';
 }
 
@@ -61,12 +65,12 @@ function renderStrip(): void {
       button = document.createElement('button');
       button.type = 'button';
       button.className =
-        'min-h-11 shrink-0 rounded-full bg-amber-100 px-4 text-sm font-semibold text-stone-900 tabular-nums data-[status=done]:bg-green-700 data-[status=done]:text-white';
+        'min-h-11 shrink-0 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-leaf data-[status=done]:bg-leaf data-[status=done]:text-white';
       strip.append(button);
     }
     button.dataset['gotoStep'] = String(timer.step);
     button.dataset['status'] = timer.status;
-    button.textContent = `Step ${timer.step} · ${timer.status === 'done' ? 'Done!' : formatClock(secondsLeft(timer))}`;
+    button.textContent = `Step ${timer.step}: ${timer.status === 'done' ? 'Done!' : formatClock(secondsLeft(timer))}`;
   });
 }
 

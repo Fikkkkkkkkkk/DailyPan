@@ -16,8 +16,10 @@ export const recipeSchema = z.strictObject({
   slug: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
   region: z.enum(REGIONS),
   cuisine: z.string().min(1),
-  /** Remote photo URL, or a path under /public. */
-  image: z.string().min(1),
+  /** Photo URL from TheMealDB or Wikimedia Commons. */
+  image: z.url(),
+  /** Required for Wikimedia photos: most licences there demand visible credit. */
+  imageCredit: z.strictObject({ author: z.string(), license: z.string(), url: z.url() }).optional(),
   prepMinutes: z.number().int().nonnegative(),
   cookMinutes: z.number().int().nonnegative(),
   servings: z.number().int().positive(),

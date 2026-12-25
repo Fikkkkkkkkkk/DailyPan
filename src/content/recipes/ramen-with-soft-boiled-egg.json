@@ -1,0 +1,89 @@
+{
+  "title": "Easy Ramen with Soft-Boiled Egg",
+  "slug": "ramen-with-soft-boiled-egg",
+  "region": "East Asian",
+  "cuisine": "Japanese-style",
+  "image": "https://www.themealdb.com/images/media/meals/ip5xtp1769779958.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 12,
+  "servings": 1,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "eggs",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "instant ramen noodles",
+      "amount": 1,
+      "unit": "packet"
+    },
+    {
+      "name": "water",
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "name": "large egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chilli sauce",
+      "amount": 0.5,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "name": "spring onion, sliced",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil a pot of water, then lower in the egg gently with a spoon.",
+      "timerSeconds": 420,
+      "beginnerTip": "Seven minutes gives a jammy yolk. Go for ten if you want it firm, or if you are pregnant or unwell."
+    },
+    {
+      "instruction": "Move the egg to a bowl of cold water, ideally with ice.",
+      "timerSeconds": 180,
+      "beginnerTip": "The cold stops it cooking and makes the shell easier to peel."
+    },
+    {
+      "instruction": "Bring the measured water to a boil in the same pot and cook the noodles until loose and springy.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Stir in the soy sauce and chilli sauce. Taste before adding any of the flavour sachet.",
+      "beginnerTip": "The sachet is very salty. Start with half and add more if you want it."
+    },
+    {
+      "instruction": "Peel the egg and slice it in half.",
+      "beginnerTip": "Tap it all over and peel from the wide end, where there is an air pocket."
+    },
+    {
+      "instruction": "Pour the noodles and broth into a bowl and top with the egg, spring onion and pepper."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53383"
+  }
+}

@@ -6,7 +6,7 @@ const FRACTIONS: [number, string][] = [
 const METRIC = new Set(['g', 'kg', 'ml', 'litre']);
 const PLURALS: Record<string, string> = {
   cup: 'cups', clove: 'cloves', slice: 'slices', stick: 'sticks', sprig: 'sprigs', tin: 'tins',
-  pouch: 'pouches', leaf: 'leaves', handful: 'handfuls', bunch: 'bunches', pinch: 'pinches', litre: 'litres',
+  pouch: 'pouches', leaf: 'leaves', handful: 'handfuls', bunch: 'bunches', pinch: 'pinches', litre: 'litres', packet: 'packets',
 };
 
 /** Scale and format a quantity: (1.5, "tbsp", 3) -> "4 ½ tbsp". `null` -> "to taste". */
@@ -38,20 +38,20 @@ export function formatClock(seconds: number): string {
 }
 
 export function formatMinutes(minutes: number): string {
-  if (minutes < 60) return `${minutes}m`;
+  if (minutes < 60) return `${minutes} min`;
   const rest = minutes % 60;
-  return `${Math.floor(minutes / 60)}h${rest ? ` ${rest}m` : ''}`;
+  return `${Math.floor(minutes / 60)} h${rest ? ` ${rest} min` : ''}`;
 }
 
 export const EQUIPMENT_LABELS: Record<Equipment, string> = {
-  'one-pan': 'One-Pan',
-  'rice-cooker': 'Rice Cooker',
-  'no-oven': 'No Oven',
-  pot: 'Single Pot',
+  'one-pan': 'One pan',
+  'rice-cooker': 'Rice cooker',
+  'no-oven': 'No oven',
+  pot: 'One pot',
 };
 
 /** Gear worth showing: an oven is only mentioned when the recipe needs one. */
 export function gearLabels(equipment: Equipment[]): string[] {
   const gear = equipment.filter((item) => item !== 'no-oven').map((item) => EQUIPMENT_LABELS[item]);
-  return equipment.includes('no-oven') ? (gear.length ? gear : ['No Oven']) : [...gear, 'Needs Oven'];
+  return equipment.includes('no-oven') ? (gear.length ? gear : ['No oven']) : [...gear, 'Needs oven'];
 }

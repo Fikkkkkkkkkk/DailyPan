@@ -1,0 +1,98 @@
+{
+  "title": "One-Pan English Breakfast",
+  "slug": "english-breakfast",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/utxryw1511721587.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 30,
+  "servings": 1,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "pork",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "pork sausages",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "bacon",
+      "amount": 3,
+      "unit": "slice"
+    },
+    {
+      "name": "large flat mushrooms",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "tomatoes, halved",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "black pudding",
+      "amount": 1,
+      "unit": "slice",
+      "optional": true
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "bread, toasted",
+      "amount": 1,
+      "unit": "slice"
+    },
+    {
+      "name": "oil",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the sausages in a little of the oil in a large pan over low heat, turning now and then.",
+      "timerSeconds": 900,
+      "beginnerTip": "Low and slow cooks the middle before the outside burns. Everything else fits around the sausages."
+    },
+    {
+      "instruction": "Turn the heat up to medium. Add the bacon and black pudding and fry on both sides.",
+      "timerSeconds": 300,
+      "beginnerTip": "Keep cooked things warm on a plate under foil while you finish the rest."
+    },
+    {
+      "instruction": "Add the mushrooms and tomatoes, cut side down, and leave them alone to brown.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Flip the mushrooms and tomatoes and cook until tender.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Check that a sausage has no pink in the middle, then move everything to a warm plate."
+    },
+    {
+      "instruction": "Fry the eggs in the remaining oil until the whites are set. Make the toast while they cook.",
+      "timerSeconds": 180,
+      "beginnerTip": "Spoon a little hot oil over the whites to set the tops without flipping."
+    },
+    {
+      "instruction": "Serve everything together while it is hot."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52895"
+  }
+}

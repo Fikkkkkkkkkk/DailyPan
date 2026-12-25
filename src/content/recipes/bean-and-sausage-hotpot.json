@@ -1,0 +1,86 @@
+{
+  "title": "Bean & Sausage Hotpot",
+  "slug": "bean-and-sausage-hotpot",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/vxuyrx1511302687.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 45,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pork",
+    "beans",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "large pork sausages",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "tomato pasta sauce",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "tinned butter beans, drained",
+      "amount": 1200,
+      "unit": "g"
+    },
+    {
+      "name": "black treacle or brown sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "English mustard",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the sausages in the oil in a large pot over medium heat, turning often, until brown all over.",
+      "timerSeconds": 600,
+      "beginnerTip": "Do not prick them. The juices inside keep them moist."
+    },
+    {
+      "instruction": "Stir in the tomato sauce, beans, treacle and mustard, scraping up the brown bits from the bottom.",
+      "beginnerTip": "Those brown bits are pure flavour."
+    },
+    {
+      "instruction": "Bring to a gentle simmer.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Cover and cook on low, stirring now and then, until thick and the sausages are cooked through.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Cut one sausage in half to check. It should be hot with no pink in the middle."
+    },
+    {
+      "instruction": "Taste, season and serve with bread.",
+      "beginnerTip": "Leftovers keep for 3 days in the fridge and taste even better the next day."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52848"
+  }
+}

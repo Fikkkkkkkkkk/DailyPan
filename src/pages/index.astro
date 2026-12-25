@@ -3,45 +3,68 @@ import { getCollection } from 'astro:content';
 import FilterBar from '../components/FilterBar.astro';
 import RecipeCard from '../components/RecipeCard.astro';
 import Layout from '../layouts/Layout.astro';
+import { formatMinutes } from '../lib/format';
 
 // Quickest first: the friendliest order for a beginner.
 const recipes = (await getCollection('recipes'))
   .map(({ data }) => data)
   .sort((a, b) => a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes) || a.title.localeCompare(b.title));
+// Suggested one after another as they get cooked, then whatever is quickest.
+const ladder = ['shakshuka', 'spicy-arrabbiata-penne', 'nasi-goreng', 'honey-teriyaki-salmon', 'beef-and-broccoli'];
+const first = recipes.find(({ slug }) => slug === ladder[0]);
 ---
 
 <Layout title="DailyPan: easy recipes for beginners">
-  <section class="mb-6 max-w-2xl space-y-4">
-    <h1 class="text-2xl leading-snug font-bold tracking-tight sm:text-3xl">
-      Simple, budget-friendly meals from around the world—made for your first kitchen.
-    </h1>
-    <input
-      type="search"
-      data-search-input
-      aria-label="Search recipes or ingredients"
-      placeholder="Search recipes or ingredients"
-      autocomplete="off"
-      class="min-h-12 w-full rounded-xl border border-stone-300 bg-white px-4 text-base placeholder:text-stone-600"
-    />
-  </section>
+  <div class="mx-auto max-w-page lg:grid lg:grid-cols-[19rem_minmax(0,1fr)] lg:px-8">
+    <section
+      aria-label="Filters"
+      class="px-4 pt-6 sm:px-8 lg:sticky lg:top-16 lg:max-h-[calc(100dvh-4rem)] lg:self-start lg:overflow-y-auto lg:px-0 lg:py-8 lg:pr-8 lg:[scrollbar-width:thin]"
+    >
+      <FilterBar />
+    </section>
 
-  <FilterBar />
+    <section aria-label="Recipes" class="px-4 pt-6 sm:px-8 lg:border-l lg:border-line lg:pt-8 lg:pr-0">
+      {/* The next dish to cook. src/scripts/cooked.ts moves it on as dishes get cooked. */}
+      {
+        first && (
+          <div data-next data-ladder={ladder.join(' ')} class="group/next relative mb-8 flex items-center gap-4 rounded-ui bg-wash sm:gap-8">
+            <img data-next-image src={first.image} alt="" width="700" height="525" class="aspect-square w-32 shrink-0 self-stretch rounded-l-ui object-cover sm:aspect-[16/10] sm:w-1/2" />
+            <div class="py-4 pr-4 sm:pr-8">
+              <p data-next-message class="text-sm text-muted sm:text-base">A good first dish</p>
+              <h2 class="mt-1 text-xl leading-tight font-bold tracking-tight text-balance sm:text-3xl">
+                <a data-next-link href={`/recipes/${first.slug}`} class="underline-offset-4 group-hover/next:underline after:absolute after:inset-0">{first.title}</a>
+              </h2>
+              <p data-next-facts class="mt-1.5 text-sm text-muted tabular-nums sm:text-base">{formatMinutes(first.prepMinutes + first.cookMinutes)}</p>
+              <p aria-hidden="true" class="mt-4 font-semibold text-accent max-sm:hidden">Cook this</p>
+            </div>
+          </div>
+        )
+      }
 
-  <div class="mt-4 mb-3 flex min-h-11 items-center justify-between">
-    <p data-result-count role="status" class="text-stone-600 tabular-nums">{recipes.length} recipes</p>
-    <button type="button" data-reset hidden class="min-h-11 rounded-lg px-3 font-semibold text-orange-700 hover:text-orange-800">
-      Reset filters
-    </button>
-  </div>
+      <input
+        type="search"
+        data-search-input
+        aria-label="Search recipes or ingredients"
+        placeholder="Search recipes or ingredients"
+        autocomplete="off"
+        class="min-h-12 w-full rounded-ui border border-line bg-white px-4 text-base placeholder:text-muted hover:border-ink"
+      />
 
-  <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-    {recipes.map((recipe, index) => <RecipeCard recipe={recipe} eager={index < 3} />)}
-  </ul>
+      <div class="mt-2 flex min-h-11 items-center justify-between sm:mb-3">
+        <p data-result-count role="status" class="text-muted tabular-nums">{recipes.length} dishes you can cook</p>
+        <button type="button" data-reset hidden class="min-h-11 font-semibold underline underline-offset-4">Clear filters</button>
+      </div>
 
-  <div data-empty hidden class="rounded-2xl border border-stone-200 bg-white px-6 py-12 text-center">
-    <h2 class="text-xl font-semibold">No exact matches for that combo</h2>
-    <p class="mt-2 mb-6 text-stone-600">Recipes must use every ingredient you pick. Try removing one.</p>
-    <button type="button" data-reset class="btn-primary">Reset all filters</button>
+      <ul class="sm:grid sm:grid-cols-2 sm:gap-x-6 sm:gap-y-9 xl:grid-cols-3">
+        {recipes.map((recipe, index) => <RecipeCard recipe={recipe} eager={index < 4} />)}
+      </ul>
+
+      <div data-empty hidden class="border-t border-line py-12">
+        <h2 class="text-xl font-bold">No recipe matches all of that</h2>
+        <p class="mt-1 mb-6 text-muted">Recipes must use every ingredient you choose. Try removing one.</p>
+        <button type="button" data-reset class="btn-accent">Clear all filters</button>
+      </div>
+    </section>
   </div>
 </Layout>
 

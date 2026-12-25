@@ -12,12 +12,9 @@ const { slug, title, class: className } = Astro.props;
   data-bookmark={slug}
   aria-pressed="false"
   aria-label={`Save ${title}`}
-  class:list={[
-    'group grid size-11 place-items-center rounded-full border border-stone-200 bg-white text-stone-900 hover:border-stone-400 active:bg-stone-200 aria-pressed:text-orange-700',
-    className,
-  ]}
+  class:list={['group grid size-11 shrink-0 place-items-center rounded-ui text-muted hover:text-ink aria-pressed:text-accent', className]}
 >
-  <svg viewBox="0 0 24 24" class="size-5 fill-none stroke-current stroke-2 group-aria-pressed:fill-current" aria-hidden="true">
+  <svg viewBox="0 0 24 24" class="size-5.5 fill-none stroke-current stroke-[1.75] group-aria-pressed:fill-current" aria-hidden="true">
     <path d="M6 4h12v16l-6-4.5L6 20Z" stroke-linejoin="round"></path>
   </svg>
 </button>

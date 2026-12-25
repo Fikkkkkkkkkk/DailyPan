@@ -1,0 +1,140 @@
+{
+  "title": "Beef Lo Mein",
+  "slug": "beef-lo-mein",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/1529444830.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "beef",
+    "onion",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "beef steak, thinly sliced",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "white pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "cornflour (cornstarch)",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fresh egg noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ginger, grated",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "bean sprouts",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "name": "mushrooms, sliced",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "name": "water",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "oyster sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the beef with the salt, white pepper, cornflour, half the sesame oil and a third of the vegetable oil. Leave to marinate.",
+      "timerSeconds": 600,
+      "beginnerTip": "The cornflour gives the beef a silky coating that keeps it tender."
+    },
+    {
+      "instruction": "Boil the noodles following the packet, then drain and rinse under cold water.",
+      "timerSeconds": 120,
+      "beginnerTip": "Rinsing stops the cooking and washes off starch, so they do not clump."
+    },
+    {
+      "instruction": "Stir the oyster sauce, sugar, soy sauce and remaining sesame oil together in a small bowl."
+    },
+    {
+      "instruction": "Heat half the remaining oil in a large pan over high heat. Sear the beef until browned, then move it to a plate.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Add the last of the oil and stir-fry the onion, garlic, ginger and mushrooms until soft.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Tip in the beansprouts and water and cook until the sprouts are steaming hot.",
+      "timerSeconds": 120,
+      "beginnerTip": "Always cook beansprouts through. Raw ones can carry bacteria."
+    },
+    {
+      "instruction": "Return the beef with the noodles and sauce. Toss until hot and glossy, then serve.",
+      "timerSeconds": 120,
+      "beginnerTip": "Two forks or tongs make tossing noodles much easier than one spoon."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52952"
+  }
+}

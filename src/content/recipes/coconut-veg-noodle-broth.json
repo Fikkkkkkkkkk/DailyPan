@@ -1,0 +1,117 @@
+{
+  "title": "Coconut & Veg Noodle Broth",
+  "slug": "coconut-veg-noodle-broth",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/4k8nzy1763583384.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 12,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "Thai red curry paste",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "dried egg noodles",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "name": "carrots, cut into matchsticks",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "Chinese leaf cabbage, sliced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "bean sprouts",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "cherry tomatoes, halved",
+      "amount": 6,
+      "unit": ""
+    },
+    {
+      "name": "lime, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, thinly sliced",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the curry paste in the oil in a large pot until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Many red curry pastes contain shrimp. Check the label if you need this to be vegetarian."
+    },
+    {
+      "instruction": "Stir in the stock, coconut milk and sugar and simmer.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Add the noodles, carrots and cabbage and simmer until all are tender.",
+      "timerSeconds": 300,
+      "beginnerTip": "Push the noodles under the liquid, then separate them with a fork as they soften."
+    },
+    {
+      "instruction": "Mix in the beansprouts and tomatoes until warmed through.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Squeeze in lime juice a little at a time, tasting as you go.",
+      "beginnerTip": "Tastes flat? It usually needs more lime or a pinch of salt."
+    },
+    {
+      "instruction": "Ladle into bowls and top with spring onions and coriander."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53208"
+  }
+}

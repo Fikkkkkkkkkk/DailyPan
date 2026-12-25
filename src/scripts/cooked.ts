@@ -1,0 +1,36 @@
+/** "You've cooked this" labels on every page, and the next dish to try on Home. */
+import { cooked } from '../lib/slug-lists';
+
+const labels = document.querySelectorAll<HTMLElement>('[data-cooked]');
+const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
+const next = document.querySelector<HTMLElement>('[data-next]');
+const message = document.querySelector<HTMLElement>('[data-next-message]');
+const link = document.querySelector<HTMLAnchorElement>('[data-next-link]');
+const image = document.querySelector<HTMLImageElement>('[data-next-image]');
+const facts = document.querySelector<HTMLElement>('[data-next-facts]');
+
+function render(): void {
+  const slugs = new Set(cooked.get());
+  for (const label of labels) label.hidden = !slugs.has(label.dataset['cooked'] ?? '');
+  if (!next || !message || !link || !image || !facts) return;
+
+  const count = cards.filter((card) => slugs.has(card.dataset['card'] ?? '')).length;
+  const uncooked = cards.filter((card) => !slugs.has(card.dataset['card'] ?? ''));
+  const ladder = next.dataset['ladder']?.split(' ') ?? [];
+  const suggested = ladder.find((slug) => uncooked.some((card) => card.dataset['card'] === slug));
+  // Cards are sorted quickest first, so the fallback is the quickest dish still to try.
+  const card = uncooked.find((item) => item.dataset['card'] === suggested) ?? uncooked[0];
+  next.hidden = !card;
+  if (!card) return;
+  const slug = card.dataset['card'] ?? '';
+  link.href = `/recipes/${slug}`;
+  link.textContent = card.querySelector('h2')?.textContent?.trim() ?? '';
+  facts.textContent = card.querySelector('[data-facts]')?.textContent?.trim() ?? '';
+  const src = card.dataset['image'] ?? '';
+  if (image.src !== src) image.src = src;
+  message.textContent =
+    count === 0 ? 'A good first dish' : `You've cooked ${count} ${count === 1 ? 'dish' : 'dishes'}. Next, try`;
+}
+
+cooked.onChange(render);
+render();

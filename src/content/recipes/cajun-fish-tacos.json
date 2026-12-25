@@ -1,0 +1,110 @@
+{
+  "title": "Cajun Fish Tacos",
+  "slug": "cajun-fish-tacos",
+  "region": "Western",
+  "cuisine": "Mexican",
+  "image": "https://www.themealdb.com/images/media/meals/uvuyxu1503067369.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "Cajun seasoning",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "cayenne pepper",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "white fish fillets, such as cod or pollock",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "small flour tortillas",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "avocado, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "little gem lettuces, shredded",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, shredded",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "tomato salsa",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "soured cream",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 1,
+      "unit": "clove"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Stir the soured cream, lemon juice and garlic together with a pinch of salt for the dressing."
+    },
+    {
+      "instruction": "Mix the Cajun seasoning and cayenne on a plate and coat the fish all over.",
+      "beginnerTip": "Pat the fish dry first so the spices stick. Use half the cayenne if you like it mild."
+    },
+    {
+      "instruction": "Heat the oil in a non-stick pan over medium heat and cook the fish on the first side until golden.",
+      "timerSeconds": 240,
+      "beginnerTip": "Leave it alone. The fish lets go of the pan by itself when it is ready to turn."
+    },
+    {
+      "instruction": "Flip the fish and cook until it flakes easily with a fork.",
+      "timerSeconds": 240,
+      "beginnerTip": "Work in batches if the pan is crowded."
+    },
+    {
+      "instruction": "Warm the tortillas in the microwave for a few seconds, or in the dry pan."
+    },
+    {
+      "instruction": "Fill the tortillas with lettuce, avocado, spring onions, salsa and big flakes of fish. Drizzle with the dressing."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52819"
+  }
+}

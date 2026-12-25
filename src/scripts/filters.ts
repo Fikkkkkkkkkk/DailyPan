@@ -4,6 +4,9 @@ const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')]
 const search = document.querySelector<HTMLInputElement>('[data-search-input]');
 const count = document.querySelector<HTMLElement>('[data-result-count]');
 const empty = document.querySelector<HTMLElement>('[data-empty]');
+const toggle = document.querySelector<HTMLButtonElement>('[data-filters-toggle]');
+const toggleCount = document.querySelector<HTMLElement>('[data-filters-count]');
+const panel = document.querySelector<HTMLElement>('[data-filters-panel]');
 const resets = document.querySelectorAll<HTMLButtonElement>('[data-reset]');
 
 const list = (value: string | null | undefined): string[] => value?.split(',').filter(Boolean) ?? [];
@@ -48,8 +51,11 @@ function render(): void {
   }
 
   for (const chip of chips) chip.setAttribute('aria-pressed', String(isActive(chip)));
-  if (count) count.textContent = `${visible} ${visible === 1 ? 'recipe' : 'recipes'}`;
+  if (count) count.textContent = `${visible} ${visible === 1 ? 'dish' : 'dishes'} you can cook`;
   if (empty) empty.hidden = visible > 0;
+  // The panel may be closed on phones, so say how many of its filters are on.
+  const inPanel = state.gear.size + (state.region ? 1 : 0);
+  if (toggleCount) toggleCount.textContent = inPanel ? ` (${inPanel})` : '';
 
   const next = new URLSearchParams();
   if (query) next.set('q', query);
@@ -88,5 +94,9 @@ for (const reset of resets) {
   });
 }
 
+toggle?.addEventListener('click', () => {
+  const open = panel?.toggleAttribute('data-open') ?? false;
+  toggle.setAttribute('aria-expanded', String(open));
+});
 search?.addEventListener('input', render);
 render();

@@ -3,7 +3,12 @@
   "slug": "nasi-goreng",
   "region": "Southeast Asian",
   "cuisine": "Indonesian",
-  "image": "/images/nasi-goreng.svg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nasi_goreng_%28336231863%29.jpg/960px-Nasi_goreng_%28336231863%29.jpg",
+  "imageCredit": {
+    "author": "pelican",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasi_goreng_(336231863).jpg"
+  },
   "prepMinutes": 10,
   "cookMinutes": 12,
   "servings": 2,

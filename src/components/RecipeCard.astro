@@ -2,19 +2,21 @@
 import type { RecipeData } from '../lib/recipe-schema';
 import { formatMinutes, gearLabels } from '../lib/format';
 import BookmarkButton from './BookmarkButton.astro';
+import CookedBadge from './CookedBadge.astro';
 
 interface Props {
   recipe: RecipeData;
-  /** Load the photo right away (first row only). */
+  /** Load the image right away (first row only). */
   eager?: boolean;
   hidden?: boolean;
 }
 const { recipe, eager = false, hidden = false } = Astro.props;
 const { slug, title, region, cuisine, equipment, stapleIngredients, ingredients } = recipe;
 
-// TheMealDB serves resized copies at these suffixes.
-const isRemote = recipe.image.startsWith('http');
-const src = isRemote ? `${recipe.image}/medium` : recipe.image;
+// Both photo hosts serve smaller copies: TheMealDB by suffix, Wikimedia by width.
+const src = recipe.image.includes('themealdb.com')
+  ? `${recipe.image}/medium`
+  : recipe.image.replace('/960px-', '/500px-');
 const searchText = [title, region, cuisine, ...stapleIngredients, ...ingredients.map((item) => item.name)]
   .join(' ')
   .toLowerCase();
@@ -22,12 +24,13 @@ const searchText = [title, region, cuisine, ...stapleIngredients, ...ingredients
 
 <li
   data-card={slug}
+  data-image={recipe.image}
   data-region={region}
   data-equipment={equipment.join(',')}
   data-staples={stapleIngredients.join(',')}
   data-search={searchText}
   hidden={hidden}
-  class="relative flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white hover:border-stone-400"
+  class="group/card relative flex items-center gap-4 border-b border-line py-3 sm:block sm:border-0 sm:py-0"
 >
   <img
     src={src}
@@ -36,20 +39,18 @@ const searchText = [title, region, cuisine, ...stapleIngredients, ...ingredients
     height="300"
     loading={eager ? 'eager' : 'lazy'}
     decoding="async"
-    class="aspect-[4/3] w-full bg-stone-200 object-cover"
+    class="aspect-[4/3] w-28 shrink-0 rounded-ui bg-wash object-cover sm:w-full"
   />
-  <span class="absolute top-3 left-3 rounded-full bg-white px-3 py-1 text-sm font-medium text-stone-900">{region}</span>
-  <BookmarkButton slug={slug} title={title} class="absolute top-2 right-2 z-10" />
-  <div class="flex flex-1 flex-col gap-1 p-4">
-    <h2 class="text-lg leading-snug font-semibold">
-      <a href={`/recipes/${slug}`} class="rounded-2xl after:absolute after:inset-0">{title}</a>
-    </h2>
-    <p class="mt-auto flex flex-wrap gap-x-2 text-sm text-stone-600 tabular-nums">
-      <span>{formatMinutes(recipe.prepMinutes + recipe.cookMinutes)}</span>
-      <span aria-hidden="true">•</span>
-      <span class:list={[recipe.budgetTier === '$' && 'font-semibold text-green-700']}>{recipe.budgetTier}</span>
-      <span aria-hidden="true">•</span>
-      <span>{gearLabels(equipment).join(', ')}</span>
-    </p>
+  <div class="flex min-w-0 flex-1 items-center gap-2 sm:mt-3 sm:items-start">
+    <div class="min-w-0 flex-1">
+      <h2 class="leading-snug font-semibold sm:text-lg sm:leading-snug">
+        <a href={`/recipes/${slug}`} class="underline-offset-4 group-hover/card:underline after:absolute after:inset-0">{title}</a>
+      </h2>
+      <p data-facts class="mt-0.5 text-sm text-muted tabular-nums">
+        {[formatMinutes(recipe.prepMinutes + recipe.cookMinutes), ...gearLabels(equipment).map((gear) => gear.toLowerCase()), recipe.budgetTier].join(', ')}
+      </p>
+      <CookedBadge slug={slug} class="mt-1" />
+    </div>
+    <BookmarkButton slug={slug} title={title} class="z-10 -mr-3 sm:-mt-2" />
   </div>
 </li>

@@ -1,14 +1,14 @@
-import { getBookmarks, onBookmarksChanged } from '../lib/bookmarks';
+import { saved } from '../lib/slug-lists';
 
 const cards = document.querySelectorAll<HTMLElement>('[data-card]');
 const grid = document.querySelector<HTMLElement>('[data-saved-grid]');
 const empty = document.querySelector<HTMLElement>('[data-saved-empty]');
 
 function render(): void {
-  const saved = new Set(getBookmarks());
+  const slugs = new Set(saved.get());
   let visible = 0;
   for (const card of cards) {
-    const show = saved.has(card.dataset['card'] ?? '');
+    const show = slugs.has(card.dataset['card'] ?? '');
     card.hidden = !show;
     if (show) visible++;
   }
@@ -16,5 +16,5 @@ function render(): void {
   if (empty) empty.hidden = visible > 0;
 }
 
-onBookmarksChanged(render);
+saved.onChange(render);
 render();

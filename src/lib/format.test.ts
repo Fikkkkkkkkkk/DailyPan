@@ -16,11 +16,11 @@ test('scales and formats quantities', () => {
 test('formats times', () => {
   assert.equal(formatClock(185), '3:05');
   assert.equal(formatClock(3600), '1:00:00');
-  assert.equal(formatMinutes(115), '1h 55m');
+  assert.equal(formatMinutes(115), '1 h 55 min');
 });
 
 test('mentions the oven only when one is needed', () => {
-  assert.deepEqual(gearLabels(['one-pan', 'no-oven']), ['One-Pan']);
-  assert.deepEqual(gearLabels(['no-oven']), ['No Oven']);
-  assert.deepEqual(gearLabels([]), ['Needs Oven']);
+  assert.deepEqual(gearLabels(['one-pan', 'no-oven']), ['One pan']);
+  assert.deepEqual(gearLabels(['no-oven']), ['No oven']);
+  assert.deepEqual(gearLabels([]), ['Needs oven']);
 });

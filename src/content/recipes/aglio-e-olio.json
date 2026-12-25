@@ -3,7 +3,12 @@
   "slug": "aglio-e-olio",
   "region": "Mediterranean",
   "cuisine": "Italian",
-  "image": "/images/aglio-e-olio.svg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Spaghetti_aglio_e_olio_KB.jpg/960px-Spaghetti_aglio_e_olio_KB.jpg",
+  "imageCredit": {
+    "author": "Bairuilong",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio_KB.jpg"
+  },
   "prepMinutes": 5,
   "cookMinutes": 18,
   "servings": 2,

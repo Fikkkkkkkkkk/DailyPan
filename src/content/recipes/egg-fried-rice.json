@@ -3,7 +3,12 @@
   "slug": "egg-fried-rice",
   "region": "East Asian",
   "cuisine": "Chinese",
-  "image": "/images/egg-fried-rice.svg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Chinese_egg_fried_rice.jpg/960px-Chinese_egg_fried_rice.jpg",
+  "imageCredit": {
+    "author": "Euniceyeoh07",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chinese_egg_fried_rice.jpg"
+  },
   "prepMinutes": 5,
   "cookMinutes": 8,
   "servings": 2,

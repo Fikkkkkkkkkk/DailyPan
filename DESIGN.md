@@ -1,58 +1,66 @@
-# DESIGN.md — UI & Kitchen-First Experience Spec
+# DESIGN.md: DailyPan look and layout
 
-## 1. Design Philosophy
-- **Kitchen-First Usability:** Users are often standing in a small kitchen with wet or messy hands, glancing at a phone propped against a bowl. Prioritize high contrast, generous tap targets (minimum `44px × 44px`), and scannable layouts over decorative clutter.
-- **Warm & Approachable, Not Corporate:** Use warm paper-like surfaces and appetizing spice/herb accents instead of cold pure-white SaaS grays.
-- **Zero Layout Shift & Instant Speed:** Reserve image aspect ratios (`aspect-[4/3]`), use system/lightweight fonts, and avoid heavy animations so pages feel instant on mobile data.
+## 1. Principles
+- **Look like a good cookbook.** Photos, type and white space do the work. No drawings, textures, gradients, shadows, coloured card backgrounds or decorative icons.
+- **Two devices, two jobs.** Phones are for cooking at the stove: one thing at a time, buttons at thumb height. Desktops are for browsing and choosing: filters, photos and ingredients stay visible side by side.
+- **Encourage plainly.** State true, useful things: how many steps, what is timed, how many dishes this person has cooked. No exclamation marks or slogans.
+- **Readable at arm's length.** Tap targets are at least 44px, text is never smaller than 14px, and text has at least 4.5:1 contrast.
+- **Nothing jumps.** Image boxes reserve their space, the font has a metric-matched fallback, and nothing animates except a running timer.
 
----
+## 2. Colour
+Tokens live in `src/styles/global.css`. The interface is black on white; food photos supply the colour.
 
-## 2. Color Palette (Tailwind Tokens)
-- **Background Primary:** `#FAF8F5` (`stone-50` / warm oat milk) — reduces screen glare in bright kitchens.
-- **Surface / Card:** `#FFFFFF` with `1px` border `#E7E5E4` (`stone-200`).
-- **Text Primary:** `#1C1917` (`stone-900`) — high legibility for step instructions.
-- **Text Secondary:** `#57534E` (`stone-600`) — prep times, units, and subtle metadata.
-- **Primary Accent (Terracotta / Chili):** `#C2410C` (`orange-700`, hover `#9A3412`) — primary actions, active filters, "Start Cook Mode".
-- **Secondary Accent (Herb / Pandan Green):** `#15803D` (`green-700`) — checked ingredients, completed steps, budget-friendly badges.
-- **Warning / Timer Active:** `#D97706` (`amber-600`) — running step timers and beginner safety tips.
+| Token | Value | Use |
+| --- | --- | --- |
+| `ink` | `#1c1c1a` | Text, selected options, running timers |
+| `muted` | `#5c5c57` | Secondary text |
+| `line` | `#dcdcd6` | Hairlines and control borders |
+| `wash` | `#f4f4f1` | Image placeholders, the featured dish |
+| `accent` | `#b32d1a` | The main action on a page, current page, timer ring, progress |
+| `leaf` | `#2c6a3d` | Finished timers, cooked dishes |
 
----
+Do not add a second accent.
 
-## 3. Typography & Hierarchy
-- **Font Stack:** Clean geometric sans-serif (`Plus Jakarta Sans` or system UI stack) paired with tabular numbers (`tabular-nums`) for ingredient quantities, prep times, and countdown timers.
-- **Page Title (Recipe Name):** `1.75rem`–`2.25rem` (`text-3xl font-bold tracking-tight`).
-- **Section Headings:** `1.25rem` (`text-xl font-semibold`).
-- **Standard Body / Ingredients:** `1rem` (`text-base leading-relaxed`).
-- **Cook Mode Step Text:** `1.25rem`–`1.375rem` (`text-xl leading-relaxed`) so users can read steps from arm's length without scrolling constantly.
+## 3. Type and shape
+- Libre Franklin throughout, with `tabular-nums` for amounts and timers. Bold for titles, semibold for names and labels, regular for everything else.
+- Recipe name: 30px on phones, 48px on desktop. Cook Mode step: 24px on phones, 32px on desktop. Body: 16px. Sentence case everywhere.
+- Corners are 5px (`rounded-ui`). Only the Cook Mode timer is round.
+- Separate things with space first, then a hairline. Avoid boxes inside boxes.
 
----
+## 4. Screens
 
-## 4. Key Screen Layouts & Components
+### Navigation
+- Desktop and tablet: Recipes and Saved in the top bar.
+- Phone: the same two links in a bottom tab bar. Recipe pages swap it for the Start cooking bar and move the links to the top.
+- Saved shows a live count.
 
-### A. Navigation Header (Minimal)
-- Sticky top bar (`h-14`), subtle backdrop blur, max-width `1120px`.
-- Left: App name + simple warm icon.
-- Right: Only 2 links — **Explore** (`/`) and **Saved** (`/saved` with live `localStorage` count badge).
+### Home (`/`)
+- Opens with "What's in your kitchen?" and the ingredient filters. Search, equipment and cuisine come second.
+- Desktop: filters are tick boxes in a left column that stays while the photo grid scrolls.
+- Phone: ingredients are chips, and the rest sits behind More filters, which shows how many are on. Recipes are a compact list.
+- The featured dish suggests what to cook next: a short series of beginner dishes, then the quickest one not yet cooked. It counts the dishes cooked so far.
+- No results: say so and offer one button that clears all filters.
 
-### B. Discovery & Filter Bar (`/`)
-- **Hero Strip (Compact):** One-line value prop (*"Simple, budget-friendly meals from around the world—made for your first kitchen."*) + search input.
-- **Filter Controls (Horizontal scroll on mobile):**
-  1. **Region Pills:** `All`, `Southeast Asian`, `East Asian`, `Mediterranean`, `Western`.
-  2. **Gear Filter:** `One-Pan`, `Rice Cooker`, `No Oven`, `Single Pot`.
-  3. **"What's in my kitchen?" Quick Chips:** Common staples (`Eggs`, `Rice`, `Garlic`, `Chicken`, `Noodles`, `Soy Sauce`, `Tomatoes`) that filter matching recipes live.
-- **Recipe Card Grid:** `1 col` mobile → `2 cols` tablet → `3 cols` desktop (`gap-6`).
-  - Card anatomy: `4:3` dish photo + top-left **Region badge** + top-right **Bookmark button** → Dish Title → Compact meta row (`20m` • `$` • `One-Pan`).
+### Recipe (`/recipes/[slug]`)
+- Photo, name, step count, facts and Start cooking.
+- Desktop: ingredients stay in view on the left while the method scrolls on the right.
+- Phone: full-width photo, then ingredients, then method. Start cooking stays at the bottom of the screen.
+- Ingredients have 1x, 2x and 3x portions and tick boxes that strike through.
+- Steps bold their first verb and may carry a tip and a timer.
 
-### C. Recipe Detail & Cook Mode (`/recipes/[slug]`)
-- **Header:** Title, Region & Cuisine tags, total time, budget tier, and primary CTA button: **"Enter Cook Mode"**.
-- **2-Column Split on Desktop (Stacked on Mobile):**
-  - **Left Column (Ingredients):** Sticky portion scaler (`1x`, `2x`, `3x`) updating amounts with `tabular-nums`, plus tappable checkboxes that strike through prepped items.
-  - **Right Column (Steps):** Numbered cards with bold action verbs, highlighted **Beginner Tip** callout boxes (soft amber tint), and interactive **Timer Pills** (e.g., `⏱ 3:00` → click to start/pause/reset with subtle visual pulse + Web Audio chime when done).
-- **Cook Mode Overlay / Toggle:** Hides site navigation and sidebars, enlarges step text, and provides `Previous Step` / `Next Step` bottom thumb buttons.
+### Cook Mode
+- Site navigation disappears. A thin line under the top bar shows progress.
+- The current step is the largest text on screen, with its timer as a round countdown.
+- Desktop: all steps on the left (click to jump), current step in the middle, ingredients on the right.
+- Phone: one step, with ingredients further down the page. Back and Next stay at the bottom.
+- Timers running on other steps show in the top bar.
+- The last button is "I cooked it". It opens a finish screen and marks the dish as cooked on this device. "I didn't cook it" undoes that.
 
----
+### Saved (`/saved`)
+- The same cards. When empty, suggest three easy first recipes.
 
-## 5. Micro-Interactions & States
-- **Empty Filter State:** Friendly message (*"No exact matches for that combo"*) with a single **"Reset all filters"** button.
-- **Saved State (`/saved`):** Clean grid of bookmarked dishes; if empty, show a helpful prompt linking back to quick starter recipes.
-- **Accessibility:** Visible focus rings (`focus-visible:ring-2 ring-orange-600`), semantic `<button>` elements for all toggles/timers, and `aria-live` updates when timers finish.
+## 5. Accessibility
+- Visible focus outline on every control.
+- Real `<button>` elements for toggles and timers, with `aria-pressed` or `aria-expanded`.
+- Finished timers are announced through a live region as well as a chime.
+- Respect `prefers-reduced-motion`.

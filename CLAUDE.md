@@ -24,7 +24,6 @@ src/content/recipes/      One JSON file per recipe
 src/lib/                  Schema, formatting and bookmark storage (no DOM queries)
 src/scripts/              Browser code, one file per feature
 src/components/, layouts/, pages/
-public/images/            Illustrations for the handcrafted recipes
 ```
 
 ## Recipe schema
@@ -32,21 +31,22 @@ public/images/            Illustrations for the handcrafted recipes
 Defined in `src/lib/recipe-schema.ts`, shared by the site and the seed script. Unknown keys are rejected.
 
 - `region`, `equipment`, `budgetTier` and `stapleIngredients` only accept the values listed there. Extend the constant first.
-- `equipment`: `no-oven` means no oven is needed. Leaving it out makes the UI show "Needs Oven". `pot` means everything happens in one pot.
+- `equipment`: `no-oven` means no oven is needed. Leaving it out makes the UI show "Needs oven". `pot` means everything happens in one pot.
 - `ingredients[].amount` is for 1x. Use `null` for "to taste". `unit` is singular (`clove`), or `""` for countable items. Plurals live in `src/lib/format.ts`.
 - `steps[].instruction` starts with an action verb, because the UI bolds the first word. Avoid quantities in steps: only the ingredient list is scaled.
-- `image` is a TheMealDB URL or a path under `public/`.
+- `image` is a TheMealDB photo URL, or a Wikimedia Commons one (960px thumbnail) with `imageCredit` filled in. Photos only, no drawings.
 
-To add a recipe, add a JSON file whose name matches its `slug`. Seeded recipes should also be changed in `scripts/seed-data.ts`, or `--force` will undo the edit.
+To add a recipe, add a JSON file whose name matches its `slug`. To import one from TheMealDB, add an entry to `scripts/seed-data.ts`, then run `npm run seed`. Seeded recipes should also be changed in `scripts/seed-data.ts`, or `--force` will undo the edit.
 
 ## Conventions
 
 - Render everything at build time. Client scripts only toggle attributes and text on existing HTML.
 - Scripts find elements by `data-*` attributes, never by class. State lives in `aria-pressed`, `hidden` and `data-status`, and CSS styles from those.
-- Cook Mode restyles the same step cards through `<html data-cooking>` and the `cooking:` variant. Do not render a second copy of the steps: timers would lose their state.
+- Cook Mode restyles the same step cards through `<html data-cooking>` and the `cooking:` variant. Do not render a second copy of the steps: timers would lose their state. The desktop step list is navigation only.
 - Timers store an end time instead of counting ticks, so throttled background tabs stay accurate.
-- `localStorage` access goes through `src/lib/bookmarks.ts`.
-- Colours come from the theme tokens in `src/styles/global.css`. Use dark text on `amber-600`: white fails contrast.
+- `localStorage` access goes through `src/lib/slug-lists.ts` (saved and cooked recipes).
+- Colours come from the theme tokens in `src/styles/global.css`. One accent, no textures or coloured cards: see `DESIGN.md`.
+- Phone layout is the default; `sm:` adds the card grid and top navigation, `lg:` the side-by-side columns. Check both when changing UI.
 - Tap targets are at least 44px. Toggles are real `<button>`s.
 - Files the seed script or tests import need explicit `.ts` import extensions, since Node runs them directly.
 

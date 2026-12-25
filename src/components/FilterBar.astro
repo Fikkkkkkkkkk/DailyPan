@@ -8,25 +8,52 @@ const kitchen: [Staple, string][] = [
   ['garlic', 'Garlic'],
   ['chicken', 'Chicken'],
   ['noodles', 'Noodles'],
-  ['soy sauce', 'Soy Sauce'],
+  ['soy sauce', 'Soy sauce'],
   ['tomatoes', 'Tomatoes'],
 ];
 
-const groups = [
-  { filter: 'region', label: 'Region', options: [['', 'All'], ...REGIONS.map((name) => [name, name])] },
-  { filter: 'gear', label: 'Gear', options: EQUIPMENT.map((name) => [name, EQUIPMENT_LABELS[name]]) },
-  { filter: 'have', label: "What's in my kitchen?", options: kitchen },
+const more: { filter: string; label: string; options: [string, string][] }[] = [
+  { filter: 'gear', label: 'Equipment', options: EQUIPMENT.map((name) => [name, EQUIPMENT_LABELS[name]]) },
+  { filter: 'region', label: 'Cuisine', options: [['', 'All'], ...REGIONS.map((name): [string, string] => [name, name])] },
 ];
 ---
 
-<div class="space-y-4">
+<h1 id="filter-have" class="text-2xl leading-tight font-bold tracking-tight">What's in your kitchen?</h1>
+<p class="mt-1 text-muted">Choose ingredients to see what you can make.</p>
+<div role="group" aria-labelledby="filter-have" class="mt-4 flex flex-wrap gap-2 lg:mt-3 lg:grid lg:grid-cols-2 lg:gap-x-4 lg:gap-y-0">
   {
-    groups.map(({ filter, label, options }) => (
-      <div role="group" aria-labelledby={`filter-${filter}`}>
-        <p id={`filter-${filter}`} class="text-sm font-semibold">{label}</p>
-        <div class="-mx-4 flex gap-2 overflow-x-auto px-4 py-2 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+    kitchen.map(([value, text]) => (
+      <button type="button" class="filter-option" data-filter="have" data-value={value} aria-pressed="false">{text}</button>
+    ))
+  }
+  <button
+    type="button"
+    data-filters-toggle
+    aria-expanded="false"
+    aria-controls="more-filters"
+    class="group inline-flex min-h-11 items-center gap-2 pr-2 font-semibold underline underline-offset-4 lg:hidden"
+  >
+    <span>More filters<span data-filters-count></span></span>
+    <svg viewBox="0 0 12 12" class="size-3 fill-none stroke-current stroke-2 group-aria-expanded:rotate-180" aria-hidden="true">
+      <path d="m1.5 4 4.5 4.5L10.5 4"></path>
+    </svg>
+  </button>
+</div>
+<div id="more-filters" data-filters-panel class="hidden data-open:block lg:block">
+  {
+    more.map(({ filter, label, options }) => (
+      <div role="group" aria-labelledby={`filter-${filter}`} class="mt-5 border-t border-line pt-4">
+        <h2 id={`filter-${filter}`} class="font-semibold max-lg:mb-2">{label}</h2>
+        <div class:list={['flex flex-wrap gap-2 lg:grid lg:gap-x-4 lg:gap-y-0', filter === 'gear' && 'lg:grid-cols-2']}>
           {options.map(([value, text]) => (
-            <button type="button" class="chip" data-filter={filter} data-value={value} aria-pressed={value === '' ? 'true' : 'false'}>
+            <button
+              type="button"
+              class="filter-option"
+              data-filter={filter}
+              data-value={value}
+              data-single={filter === 'region' ? '' : undefined}
+              aria-pressed={value === '' ? 'true' : 'false'}
+            >
               {text}
             </button>
           ))}

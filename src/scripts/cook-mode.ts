@@ -1,3 +1,5 @@
+import { cooked } from '../lib/slug-lists';
+
 /** Shows the recipe's own step cards one at a time. Styling hangs off <html data-cooking>. */
 const root = document.documentElement;
 const steps = [...document.querySelectorAll<HTMLElement>('[data-step]')];
@@ -6,7 +8,14 @@ const exitButton = document.querySelector<HTMLButtonElement>('[data-cook-exit]')
 const prevButton = document.querySelector<HTMLButtonElement>('[data-cook-prev]');
 const nextButton = document.querySelector<HTMLButtonElement>('[data-cook-next]');
 const progress = document.querySelector<HTMLElement>('[data-cook-progress]');
-const strip = document.querySelector<HTMLElement>('[data-timer-strip]');
+const outline = document.querySelectorAll<HTMLElement>('nav [data-goto-step]');
+
+const meter = document.querySelector<HTMLElement>('[data-cook-meter]');
+const body = document.querySelector<HTMLElement>('[data-cook-body]');
+const foot = document.querySelector<HTMLElement>('[data-cook-foot]');
+const done = document.querySelector<HTMLElement>('[data-cook-done]');
+const doneCount = document.querySelector<HTMLElement>('[data-cook-done-count]');
+const slug = nextButton?.dataset['slug'] ?? '';
 
 let current = 0;
 let wakeLock: WakeLockSentinel | undefined;
@@ -25,15 +34,33 @@ async function keepAwake(): Promise<void> {
   }
 }
 
+function cheer(index: number): string {
+  const left = steps.length - 1 - index;
+  if (left === 0) return ', last one';
+  return index >= steps.length / 2 ? ', past halfway' : '';
+}
+
+function showDone(visible: boolean): void {
+  if (body) body.hidden = visible;
+  if (foot) foot.hidden = visible;
+  if (done) done.hidden = !visible;
+}
+
 function showStep(index: number): void {
+  showDone(false);
   current = Math.min(Math.max(index, 0), steps.length - 1);
   steps.forEach((step, i) => {
     step.toggleAttribute('data-current', i === current);
     step.toggleAttribute('data-complete', i < current);
   });
-  if (progress) progress.textContent = `Step ${current + 1} of ${steps.length}`;
+  outline.forEach((button, i) => {
+    if (i === current) button.setAttribute('aria-current', 'step');
+    else button.removeAttribute('aria-current');
+  });
+  if (progress) progress.textContent = `Step ${current + 1} of ${steps.length}${cheer(current)}`;
+  meter?.style.setProperty('--done', String((current + 1) / steps.length));
   if (prevButton) prevButton.disabled = current === 0;
-  if (nextButton) nextButton.textContent = current === steps.length - 1 ? 'Finish' : 'Next Step';
+  if (nextButton) nextButton.textContent = current === steps.length - 1 ? 'I cooked it' : 'Next step';
   window.scrollTo(0, 0);
   steps[current]?.focus({ preventScroll: true });
 }
@@ -46,6 +73,7 @@ function open(): void {
 
 function close(): void {
   delete root.dataset['cooking'];
+  showDone(false);
   for (const step of steps) step.removeAttribute('data-current');
   void wakeLock?.release();
   wakeLock = undefined;
@@ -65,17 +93,40 @@ window.addEventListener('popstate', (event) => {
   else if (!cooking && isCooking()) close();
 });
 
+let cookedBefore = false;
+
+function finish(): void {
+  cookedBefore = cooked.get().includes(slug);
+  cooked.set(slug, true);
+  const count = cooked.get().length;
+  if (doneCount) {
+    doneCount.textContent =
+      count === 1 ? "That's your first dish. Enjoy it while it's hot." : `That makes ${count} dishes you've cooked yourself. Enjoy it while it's hot.`;
+  }
+  current = 0;
+  for (const step of steps) step.removeAttribute('data-complete');
+  if (progress) progress.textContent = 'Finished';
+  showDone(true);
+  window.scrollTo(0, 0);
+  done?.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
+  // Coming back to this page later should open the recipe, not Cook Mode.
+  history.replaceState(null, '');
+}
+
 prevButton?.addEventListener('click', () => showStep(current - 1));
 nextButton?.addEventListener('click', () => {
   if (current < steps.length - 1) {
     showStep(current + 1);
     return;
   }
-  current = 0;
-  for (const step of steps) step.removeAttribute('data-complete');
+  finish();
+});
+document.querySelector('[data-cook-undo]')?.addEventListener('click', () => {
+  if (!cookedBefore) cooked.set(slug, false);
   leave();
 });
-strip?.addEventListener('click', (event) => {
+// Buttons in the step list and in the running-timers strip.
+document.addEventListener('click', (event) => {
   const button = (event.target as Element).closest<HTMLElement>('[data-goto-step]');
   if (button) showStep(Number(button.dataset['gotoStep']) - 1);
 });
@@ -83,7 +134,8 @@ strip?.addEventListener('click', (event) => {
 document.addEventListener('keydown', (event) => {
   if (!isCooking() || event.altKey || event.ctrlKey || event.metaKey) return;
   if (event.key === 'Escape') leave();
-  else if (event.key === 'ArrowRight') showStep(current + 1);
+  if (done && !done.hidden) return;
+  if (event.key === 'ArrowRight') showStep(current + 1);
   else if (event.key === 'ArrowLeft') showStep(current - 1);
 });
 

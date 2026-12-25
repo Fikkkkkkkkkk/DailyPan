@@ -1,0 +1,105 @@
+{
+  "title": "Broccoli & Stilton Soup",
+  "slug": "broccoli-stilton-soup",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/tvvxpv1511191952.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "onion",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "rapeseed or vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "celery, sliced",
+      "amount": 1,
+      "unit": "stick"
+    },
+    {
+      "name": "leek, washed and sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "medium potato, diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "butter",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "hot vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "head of broccoli, stalk and florets chopped separately",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "Stilton or other blue cheese, crumbled",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat and cook the onion until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the celery, leek, potato and butter. Stir, cover and let them soften.",
+      "timerSeconds": 300,
+      "beginnerTip": "Leeks hide grit between their layers. Slice them first, then rinse in a bowl of water."
+    },
+    {
+      "instruction": "Pour in the stock, add the broccoli stalk and simmer until the potato is soft.",
+      "timerSeconds": 720,
+      "beginnerTip": "The stalk is sweet and full of flavour. There is no need to throw it away."
+    },
+    {
+      "instruction": "Add the broccoli florets and cook until just tender.",
+      "timerSeconds": 300,
+      "beginnerTip": "Adding the florets late keeps the soup bright green."
+    },
+    {
+      "instruction": "Blend until smooth.",
+      "beginnerTip": "Let the soup cool a little and only half fill a jug blender. Hold the lid down with a towel, because steam can push it off."
+    },
+    {
+      "instruction": "Stir in the cheese, leaving a few lumps, and season with pepper.",
+      "beginnerTip": "Not a blue cheese fan? Mature cheddar works well too."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52842"
+  }
+}

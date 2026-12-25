@@ -31,7 +31,7 @@ async function fetchMeal(id: string): Promise<Meal> {
 const FRACTIONS: Record<string, number> = { '½': 0.5, '¼': 0.25, '¾': 0.75, '⅓': 1 / 3, '⅔': 2 / 3 };
 
 const UNITS: Record<string, string> = {
-  tbsp: 'tbsp', tbs: 'tbsp', tblsp: 'tbsp', tablespoon: 'tbsp', tablespoons: 'tbsp',
+  tbsp: 'tbsp', tbs: 'tbsp', tblsp: 'tbsp', tbls: 'tbsp', tablespoon: 'tbsp', tablespoons: 'tbsp',
   tsp: 'tsp', teaspoon: 'tsp', teaspoons: 'tsp',
   cup: 'cup', cups: 'cup', g: 'g', kg: 'kg', ml: 'ml', oz: 'oz', lb: 'lb', pound: 'lb',
   clove: 'clove', cloves: 'clove', bunch: 'bunch', handful: 'handful', pinch: 'pinch',

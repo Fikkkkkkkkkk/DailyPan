@@ -1,0 +1,115 @@
+{
+  "title": "Pad Thai",
+  "slug": "pad-thai",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/rg9ze01763479093.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 8,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "seafood"
+  ],
+  "ingredients": [
+    {
+      "name": "flat rice noodles",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "name": "cayenne pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "raw peeled tiger prawns",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "spring onions, finely sliced",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "bean sprouts",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "roasted peanuts, chopped",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "sweet chilli sauce, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "limes, 3 juiced and 2 cut into wedges",
+      "amount": 5,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Soak the noodles in a large bowl of just-boiled water until bendy, then drain and rinse under cold water.",
+      "timerSeconds": 240,
+      "beginnerTip": "Stop while they still have some bite. They soften more in the pan."
+    },
+    {
+      "instruction": "Mix the lime juice, cayenne, sugar and fish sauce in a small bowl until the sugar dissolves.",
+      "beginnerTip": "Taste it. You want sour, salty and sweet all at once."
+    },
+    {
+      "instruction": "Heat the oil in a large pan over high heat and fry the prawns until pink on both sides.",
+      "timerSeconds": 180,
+      "beginnerTip": "Set everything else beside the stove first. The rest takes about two minutes."
+    },
+    {
+      "instruction": "Add the spring onions and noodles and toss to coat.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the sauce, then stir in the beansprouts and half the peanuts and coriander until steaming hot.",
+      "timerSeconds": 120,
+      "beginnerTip": "Noodles sticking? Add a splash of water, not more oil."
+    },
+    {
+      "instruction": "Scatter over the rest of the peanuts and coriander. Serve with lime wedges and chilli sauce.",
+      "beginnerTip": "Cooking for friends? Ask about peanut and shellfish allergies first."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53191"
+  }
+}

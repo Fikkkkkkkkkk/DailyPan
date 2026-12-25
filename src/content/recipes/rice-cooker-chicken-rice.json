@@ -3,7 +3,12 @@
   "slug": "rice-cooker-chicken-rice",
   "region": "Southeast Asian",
   "cuisine": "Malaysian",
-  "image": "/images/rice-cooker-chicken-rice.svg",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Home-cooked_Hainanese_chicken_rice.jpg/960px-Home-cooked_Hainanese_chicken_rice.jpg",
+  "imageCredit": {
+    "author": "David",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Home-cooked_Hainanese_chicken_rice.jpg"
+  },
   "prepMinutes": 10,
   "cookMinutes": 35,
   "servings": 2,

@@ -1,26 +1,26 @@
 @import 'tailwindcss';
 
-/* Palette from DESIGN.md, as exact hex values (Tailwind v4's defaults differ slightly). */
+/* Tokens from DESIGN.md. */
 @theme {
-  --color-stone-50: #faf8f5;
-  --color-stone-200: #e7e5e4;
-  --color-stone-600: #57534e;
-  --color-stone-900: #1c1917;
-  --color-orange-700: #c2410c;
-  --color-orange-800: #9a3412;
-  --color-green-700: #15803d;
-  --color-amber-600: #d97706;
+  --color-ink: #1c1c1a;
+  --color-muted: #5c5c57;
+  --color-line: #dcdcd6;
+  --color-wash: #f4f4f1;
+  --color-accent: #b32d1a;
+  --color-accent-dark: #8f2213;
+  --color-leaf: #2c6a3d;
 
-  --container-page: 1120px;
+  --radius-ui: 5px;
+  --container-page: 1360px;
 }
 
 @theme inline {
-  --font-sans: var(--font-jakarta);
+  --font-sans: var(--font-franklin);
 }
 
 @layer base {
   html {
-    scroll-padding-top: 5rem; /* Keep focused controls clear of the sticky header. */
+    scroll-padding-block: 5rem; /* Keep focused controls clear of the fixed bars. */
   }
 
   [hidden] {
@@ -35,24 +35,58 @@
   }
 
   :is(a, button, input, [tabindex]):focus-visible {
-    @apply ring-2 ring-orange-600 ring-offset-2 ring-offset-stone-50 outline-none;
+    @apply outline-2 outline-offset-2 outline-ink;
   }
 }
 
 @utility chip {
-  @apply inline-flex min-h-11 shrink-0 items-center rounded-full border border-stone-200 bg-white px-4 text-sm font-medium whitespace-nowrap text-stone-900 hover:border-stone-400 active:bg-stone-200;
+  @apply inline-flex min-h-11 shrink-0 items-center rounded-ui border border-line bg-white px-3.5 font-medium whitespace-nowrap hover:border-ink;
 
   &[aria-pressed='true'] {
-    @apply border-orange-700 bg-orange-700 text-white hover:bg-orange-800 active:bg-orange-800;
+    @apply border-ink bg-ink text-white;
   }
 }
 
-@utility btn-primary {
-  @apply inline-flex min-h-12 items-center justify-center rounded-xl bg-orange-700 px-6 font-semibold text-white hover:bg-orange-800 active:bg-orange-900;
+/* A filter: a chip on phones, a tick-box row in the desktop sidebar. */
+@utility filter-option {
+  @apply chip;
+
+  @variant lg {
+    @apply w-full gap-3 rounded-none border-0 bg-transparent px-0 font-normal hover:underline hover:underline-offset-4;
+
+    &::before {
+      @apply size-4.5 shrink-0 rounded-[3px] border border-muted bg-white bg-center bg-no-repeat content-[''];
+    }
+
+    &[data-single]::before {
+      @apply rounded-full;
+    }
+
+    &[aria-pressed='true'] {
+      @apply bg-transparent font-semibold text-ink;
+
+      &::before {
+        @apply border-ink bg-ink;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='white' stroke-width='2.2'%3E%3Cpath d='m4 9.5 3.2 3.2L14 5.8'/%3E%3C/svg%3E");
+      }
+
+      &[data-single]::before {
+        background-image: radial-gradient(white 0 3px, transparent 3.5px);
+      }
+    }
+  }
 }
 
-@utility btn-secondary {
-  @apply inline-flex min-h-12 items-center justify-center rounded-xl border border-stone-300 bg-white px-6 font-semibold text-stone-900 hover:border-stone-500 active:bg-stone-200 disabled:cursor-not-allowed disabled:opacity-40;
+@utility btn {
+  @apply inline-flex min-h-12 items-center justify-center rounded-ui px-6 font-semibold disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+@utility btn-accent {
+  @apply btn bg-accent text-white hover:bg-accent-dark active:bg-accent-dark;
+}
+
+@utility btn-outline {
+  @apply btn border border-line bg-white hover:border-ink;
 }
 
 /*

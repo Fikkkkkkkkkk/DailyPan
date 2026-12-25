@@ -1,0 +1,106 @@
+{
+  "title": "Thai Curry Noodle Soup",
+  "slug": "thai-curry-noodle-soup",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/118oj61763423896.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "seafood",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "Thai green curry paste",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "stir-fry vegetable mix",
+      "amount": 220,
+      "unit": "g"
+    },
+    {
+      "name": "raw peeled king prawns",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 225,
+      "unit": "ml"
+    },
+    {
+      "name": "ready-to-use udon noodles",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "basil leaves",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "red chilli, sliced",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "spring onion, sliced",
+      "amount": 1,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a pot over medium heat and fry the curry paste until it smells strong.",
+      "timerSeconds": 60,
+      "beginnerTip": "Frying the paste first wakes up the spices. Keep it moving so it does not burn."
+    },
+    {
+      "instruction": "Add the vegetables and prawns and stir until the prawns are mostly pink.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Pour in the coconut milk and stock, add the noodles and bring to a boil.",
+      "timerSeconds": 180,
+      "beginnerTip": "Shake the coconut milk tin before you open it. The cream settles on top."
+    },
+    {
+      "instruction": "Lower the heat and simmer until the noodles are hot and the vegetables still have some bite.",
+      "timerSeconds": 300,
+      "beginnerTip": "Check that every prawn is pink right through before serving."
+    },
+    {
+      "instruction": "Ladle into bowls and top with the herbs, chilli and spring onion."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53195"
+  }
+}
