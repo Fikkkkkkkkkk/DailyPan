@@ -1,0 +1,104 @@
+{
+  "title": "Thai Basil Chicken",
+  "slug": "thai-basil-chicken",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/el64dy1763483009.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "garlic",
+    "soy sauce",
+    "chilli",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chicken breast or thigh, cut into strips",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "shallots, chopped",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red chillies, sliced",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "basil leaves (Thai basil if you can find it)",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Heat half the oil in a wok or large pan until very hot. Stir-fry the chicken until browned all over, then move it to a plate.",
+      "timerSeconds": 480,
+      "beginnerTip": "Cook in two batches if the pan looks full. A crowded pan steams the meat instead of browning it."
+    },
+    {
+      "instruction": "Fry the garlic and shallots in the remaining oil until golden.",
+      "timerSeconds": 180,
+      "beginnerTip": "Garlic burns quickly. Lower the heat if it darkens early."
+    },
+    {
+      "instruction": "Return the chicken with the chillies, fish sauce, soy sauce and sugar. Stir-fry until the chicken is cooked through.",
+      "timerSeconds": 480,
+      "beginnerTip": "Wash your hands after cutting chillies, and before touching your eyes."
+    },
+    {
+      "instruction": "Stir in the basil until it wilts, then serve right away over rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53201"
+  }
+}

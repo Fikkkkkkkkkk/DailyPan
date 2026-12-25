@@ -1,0 +1,118 @@
+{
+  "title": "Thai Fried Rice with Prawns & Peas",
+  "slug": "thai-prawn-fried-rice",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/hblwvg1763478203.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "seafood",
+    "eggs",
+    "garlic",
+    "onion",
+    "soy sauce",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, sliced",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "raw peeled king prawns",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "brown rice, uncooked",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "frozen peas",
+      "amount": 75,
+      "unit": "g"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "bunch"
+    },
+    {
+      "name": "large eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "chilli sauce, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the brown rice in a rice cooker or pot until tender, then drain if needed.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Cold leftover rice works even better. Chill it within an hour of cooking and use it within a day."
+    },
+    {
+      "instruction": "Heat half the oil in a wok or large pan. Fry the onion, garlic and chilli until golden.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Add the prawns and stir-fry until they start to turn pink.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Tip in the rice and peas and keep tossing until everything is steaming hot.",
+      "timerSeconds": 240,
+      "beginnerTip": "Break up clumps of rice with the back of your spoon."
+    },
+    {
+      "instruction": "Stir in the soy sauce, fish sauce and most of the coriander. Check that every prawn is pink all the way through, then keep warm."
+    },
+    {
+      "instruction": "Fry the eggs in the remaining oil in a second pan, or wipe out the first one. Serve one on each bowl of rice with the rest of the coriander.",
+      "timerSeconds": 180
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53198"
+  }
+}

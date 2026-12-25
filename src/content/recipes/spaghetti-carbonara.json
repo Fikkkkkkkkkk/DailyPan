@@ -1,0 +1,84 @@
+{
+  "title": "Spaghetti Carbonara",
+  "slug": "spaghetti-carbonara",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/llcbn01574260722.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "eggs",
+    "pork",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "amount": 320,
+      "unit": "g"
+    },
+    {
+      "name": "egg yolks",
+      "amount": 6,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "bacon or pancetta, chopped",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "pecorino or Parmesan, finely grated",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a large pot of water to a boil and add salt.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Beat the egg yolks with most of the cheese and plenty of black pepper.",
+      "beginnerTip": "Freeze the leftover egg whites, or add them to an omelette or fried rice."
+    },
+    {
+      "instruction": "Cook the spaghetti until tender with a little bite.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Fry the bacon in a large dry pan over medium heat until golden and crisp.",
+      "timerSeconds": 360,
+      "beginnerTip": "Start in a cold pan. The fat melts out slowly, so you need no oil."
+    },
+    {
+      "instruction": "Save a mug of pasta water, then drain the spaghetti and toss it with the bacon. Take the pan off the heat.",
+      "timerSeconds": 60,
+      "beginnerTip": "Off the heat is the whole trick. If the pan is too hot, you get scrambled eggs."
+    },
+    {
+      "instruction": "Pour in the egg mixture and toss quickly, adding splashes of pasta water until glossy. Serve with the rest of the cheese.",
+      "beginnerTip": "The yolks are only gently cooked. Use fresh eggs, and skip this one if you are pregnant or unwell."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52982"
+  }
+}

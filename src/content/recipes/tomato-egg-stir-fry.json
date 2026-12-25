@@ -1,0 +1,104 @@
+{
+  "title": "Tomato & Egg Stir-Fry",
+  "slug": "tomato-egg-stir-fry",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/rwvw8q1765660071.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "servings": 3,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "tomatoes",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "plum tomatoes, cut into wedges",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "large eggs, beaten",
+      "amount": 5,
+      "unit": ""
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "chicken bouillon powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "white pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "spring onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cooked jasmine rice, to serve",
+      "amount": 2,
+      "unit": "cup"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Pour the oil and beaten eggs into a cold non-stick pan, then turn the heat to medium.",
+      "beginnerTip": "Starting cold gives you soft, silky eggs and more time to react."
+    },
+    {
+      "instruction": "Push the eggs gently across the pan as they set. Move them to a plate while still a little shiny.",
+      "timerSeconds": 180,
+      "beginnerTip": "They go back in the pan later, so stop before they look finished."
+    },
+    {
+      "instruction": "Add the sesame oil and tomatoes and stir-fry until softened but not mushy.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Sprinkle in the bouillon powder, sugar and white pepper. Stir until dissolved.",
+      "timerSeconds": 60,
+      "beginnerTip": "The sugar balances the sharp tomatoes. Do not skip it."
+    },
+    {
+      "instruction": "Return the eggs and stir until everything is hot and the eggs are set.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Taste, add the salt only if it needs it, then top with spring onion and serve over rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53372"
+  }
+}

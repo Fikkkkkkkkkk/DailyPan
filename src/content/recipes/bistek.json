@@ -1,0 +1,112 @@
+{
+  "title": "Bistek (Filipino Beef & Onions)",
+  "slug": "bistek",
+  "region": "Southeast Asian",
+  "cuisine": "Filipino",
+  "image": "https://www.themealdb.com/images/media/meals/4pqimk1683207418.jpg",
+  "prepMinutes": 70,
+  "cookMinutes": 45,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "onion",
+    "garlic",
+    "soy sauce",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "beef sirloin, very thinly sliced",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, juiced (or 4 calamansi)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "onions, sliced into rings",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "olive or vegetable oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "ground black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Marinate the beef in the soy sauce, lemon juice and a good grind of pepper, covered, in the fridge.",
+      "timerSeconds": 3600,
+      "beginnerTip": "Do this in the morning and dinner is mostly done. Overnight is fine too."
+    },
+    {
+      "instruction": "Fry half the onions in half the oil until soft, then set them aside for the topping.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Lift the beef out of the marinade and keep the liquid. Sear the beef on both sides, then set it aside.",
+      "timerSeconds": 120,
+      "beginnerTip": "Let the beef sit still in the pan. That is how it gets brown and tasty."
+    },
+    {
+      "instruction": "Add the remaining oil and cook the garlic and the rest of the onions until softened.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Pour in the saved marinade and the water, then bring to a full boil.",
+      "timerSeconds": 180,
+      "beginnerTip": "The marinade touched raw beef, so it must boil before you taste it."
+    },
+    {
+      "instruction": "Return the beef, cover and simmer on low until tender. Add a splash of water if it looks dry.",
+      "timerSeconds": 1800
+    },
+    {
+      "instruction": "Taste, season with pepper and salt if it needs it, and top with the fried onions. Serve with rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53069"
+  }
+}

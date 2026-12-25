@@ -1,0 +1,108 @@
+{
+  "title": "Chickpea Fajitas",
+  "slug": "chickpea-fajitas",
+  "region": "Western",
+  "cuisine": "Mexican",
+  "image": "https://www.themealdb.com/images/media/meals/tvtxpq1511464705.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "beans",
+    "tomatoes",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "tinned chickpeas, drained",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "small tomatoes, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "red onion, finely sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "red wine vinegar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "avocado",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "soured cream",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "harissa",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "corn tortillas",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "coriander, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "limes, 1 juiced and 1 cut into wedges",
+      "amount": 2,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan) and line a baking tray with foil."
+    },
+    {
+      "instruction": "Dry the chickpeas well, toss them on the tray with the oil and paprika, and roast until crisp. Shake the tray halfway.",
+      "timerSeconds": 1320,
+      "beginnerTip": "Dry chickpeas go crunchy and wet ones go soft, so be thorough with the kitchen paper."
+    },
+    {
+      "instruction": "Mix the tomatoes and onion with the vinegar and leave to pickle."
+    },
+    {
+      "instruction": "Mash the avocado with the lime juice and some salt. Stir the harissa into the soured cream.",
+      "beginnerTip": "A ripe avocado gives slightly when you press near the stem."
+    },
+    {
+      "instruction": "Char the tortillas one at a time in a very hot dry pan, about 30 seconds a side.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Build your fajitas with harissa cream, chickpeas, avocado, pickled tomatoes and coriander. Serve with lime wedges."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52870"
+  }
+}

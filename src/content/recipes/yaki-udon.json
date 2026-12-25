@@ -1,0 +1,98 @@
+{
+  "title": "Yaki Udon",
+  "slug": "yaki-udon",
+  "region": "East Asian",
+  "cuisine": "Japanese",
+  "image": "https://www.themealdb.com/images/media/meals/wrustq1511475474.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "onion",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "udon noodles",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "small cabbage, shredded",
+      "amount": 0.25,
+      "unit": ""
+    },
+    {
+      "name": "shiitake mushrooms, sliced",
+      "amount": 10,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "mirin",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "caster sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil the udon until just tender, then drain. Fresh or frozen takes about 2 minutes, dried takes 5 to 6.",
+      "timerSeconds": 120,
+      "beginnerTip": "Rinse the drained noodles briefly under cold water so they do not clump."
+    },
+    {
+      "instruction": "Mix the mirin, soy sauce, sugar and Worcestershire sauce in a small bowl."
+    },
+    {
+      "instruction": "Heat half the sesame oil in a large pan. Fry the onion and cabbage until softened.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the mushrooms and half the spring onions and keep frying.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Tip in the noodles, sauce and remaining oil. Stir-fry until sticky and piping hot, then top with the rest of the spring onions.",
+      "timerSeconds": 180,
+      "beginnerTip": "Turn the heat up at the end. The sauce should cling to the noodles, not pool in the pan."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52871"
+  }
+}

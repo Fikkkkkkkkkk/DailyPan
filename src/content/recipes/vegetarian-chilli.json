@@ -1,0 +1,60 @@
+{
+  "title": "Easy Vegetarian Chilli",
+  "slug": "vegetarian-chilli",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/wqurxy1511453156.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 30,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "frozen chargrilled or roasting vegetables",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "kidney beans in chilli sauce (400 g tin)",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "name": "microwave mixed grains (250 g pouch)",
+      "amount": 1,
+      "unit": "pouch"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan). Put the vegetables in a deep ovenproof dish and cook.",
+      "timerSeconds": 900,
+      "beginnerTip": "Give the oven about 10 minutes to heat up before the dish goes in."
+    },
+    {
+      "instruction": "Tip in the beans with their sauce and the tomatoes, season and stir. Return to the oven until piping hot.",
+      "timerSeconds": 900,
+      "beginnerTip": "The dish is very hot now. Use dry oven gloves, because heat goes straight through damp ones."
+    },
+    {
+      "instruction": "Microwave the grains following the packet and serve with the chilli.",
+      "timerSeconds": 60
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52867"
+  }
+}

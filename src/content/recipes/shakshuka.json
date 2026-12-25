@@ -1,0 +1,103 @@
+{
+  "title": "Shakshuka",
+  "slug": "shakshuka",
+  "region": "Mediterranean",
+  "cuisine": "Egyptian",
+  "image": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "tomatoes",
+    "onion",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red onions, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "red chilli, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, sliced",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "coriander, stalks and leaves chopped separately",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "tinned cherry tomatoes",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "caster sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "feta, crumbled",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a pan that has a lid. Soften the onions, chilli, garlic and coriander stalks.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Stir in the tomatoes and sugar and bubble until thick.",
+      "timerSeconds": 540,
+      "beginnerTip": "Drag a spoon through the sauce. If the gap stays open for a second, it is ready for the eggs."
+    },
+    {
+      "instruction": "Make a dip in the sauce for each egg with the back of a spoon, then crack one into each.",
+      "beginnerTip": "Crack each egg into a cup first, so a broken yolk or bit of shell never reaches the pan."
+    },
+    {
+      "instruction": "Cover and cook on low until the whites are set and the yolks are how you like them.",
+      "timerSeconds": 420,
+      "beginnerTip": "No lid? A baking tray or large plate on top works. Use a towel, it gets hot."
+    },
+    {
+      "instruction": "Scatter with coriander leaves and feta. Eat straight from the pan with bread."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52963"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Chickpea, Chorizo & Spinach Stew",
+  "slug": "chickpea-chorizo-stew",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/xvnx8j1763287209.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "pork",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "carrot, diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "celery, diced",
+      "amount": 1,
+      "unit": "stick"
+    },
+    {
+      "name": "thyme",
+      "amount": 3,
+      "unit": "sprig"
+    },
+    {
+      "name": "bay leaves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "chorizo, sliced",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "ground cinnamon",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "smoked paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "tinned chickpeas, drained",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "sherry vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spinach",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot and gently fry the onion until it starts to soften.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Stir in the carrot, celery, thyme and bay leaves with a pinch of salt.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Add the garlic, chorizo, cinnamon and paprika. Fry until the vegetables are soft and the chorizo is crisping.",
+      "timerSeconds": 360,
+      "beginnerTip": "Keep stirring once the paprika is in. Ground spices catch and burn easily."
+    },
+    {
+      "instruction": "Stir in the chickpeas, vinegar and water and simmer until hot.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Add the spinach a handful at a time, stirring until each one wilts.",
+      "timerSeconds": 120,
+      "beginnerTip": "It looks like far too much spinach. It shrinks to almost nothing."
+    },
+    {
+      "instruction": "Remove the bay leaves and thyme stalks, taste for salt and serve with bread."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53166"
+  }
+}

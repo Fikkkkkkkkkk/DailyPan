@@ -1,0 +1,74 @@
+{
+  "title": "Honey Teriyaki Salmon",
+  "slug": "honey-teriyaki-salmon",
+  "region": "East Asian",
+  "cuisine": "Japanese",
+  "image": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "salmon, cut into 4 fillets",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sake or mirin",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sesame seeds",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "honey",
+      "amount": 2,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Whisk the soy sauce, sake and honey into a glaze, then coat the salmon in it.",
+      "beginnerTip": "Pat the fish dry with kitchen paper first so the glaze sticks."
+    },
+    {
+      "instruction": "Heat the oil in a non-stick pan over medium-low heat. Lift the salmon out of the glaze and cook it on the first side.",
+      "timerSeconds": 240,
+      "beginnerTip": "Honey burns fast. Keep the heat gentle."
+    },
+    {
+      "instruction": "Flip the salmon, pour in the leftover glaze and let it bubble until thick and the fish is cooked through.",
+      "timerSeconds": 240,
+      "beginnerTip": "It is done when the thickest part flakes easily with a fork."
+    },
+    {
+      "instruction": "Spoon the glaze over the top, sprinkle with sesame seeds and serve."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52773"
+  }
+}

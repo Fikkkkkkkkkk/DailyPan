@@ -1,0 +1,37 @@
+---
+import { EQUIPMENT, REGIONS, type Staple } from '../lib/recipe-schema';
+import { EQUIPMENT_LABELS } from '../lib/format';
+
+const kitchen: [Staple, string][] = [
+  ['eggs', 'Eggs'],
+  ['rice', 'Rice'],
+  ['garlic', 'Garlic'],
+  ['chicken', 'Chicken'],
+  ['noodles', 'Noodles'],
+  ['soy sauce', 'Soy Sauce'],
+  ['tomatoes', 'Tomatoes'],
+];
+
+const groups = [
+  { filter: 'region', label: 'Region', options: [['', 'All'], ...REGIONS.map((name) => [name, name])] },
+  { filter: 'gear', label: 'Gear', options: EQUIPMENT.map((name) => [name, EQUIPMENT_LABELS[name]]) },
+  { filter: 'have', label: "What's in my kitchen?", options: kitchen },
+];
+---
+
+<div class="space-y-4">
+  {
+    groups.map(({ filter, label, options }) => (
+      <div role="group" aria-labelledby={`filter-${filter}`}>
+        <p id={`filter-${filter}`} class="text-sm font-semibold">{label}</p>
+        <div class="-mx-4 flex gap-2 overflow-x-auto px-4 py-2 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+          {options.map(([value, text]) => (
+            <button type="button" class="chip" data-filter={filter} data-value={value} aria-pressed={value === '' ? 'true' : 'false'}>
+              {text}
+            </button>
+          ))}
+        </div>
+      </div>
+    ))
+  }
+</div>

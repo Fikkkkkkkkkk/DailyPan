@@ -1,0 +1,102 @@
+{
+  "title": "Egg Drop Soup",
+  "slug": "egg-drop-soup",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/1529446137.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken stock",
+      "amount": 3,
+      "unit": "cup"
+    },
+    {
+      "name": "salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "white pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "peas",
+      "amount": 0.333,
+      "unit": "cup"
+    },
+    {
+      "name": "mushrooms, sliced",
+      "amount": 0.333,
+      "unit": "cup"
+    },
+    {
+      "name": "cornflour (cornstarch)",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 0.25,
+      "unit": "cup"
+    },
+    {
+      "name": "egg, beaten",
+      "amount": 1,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring the chicken stock to a boil in a pot.",
+      "timerSeconds": 300,
+      "beginnerTip": "A stock cube and hot water is perfectly fine here."
+    },
+    {
+      "instruction": "Stir in the salt, sugar, white pepper, sesame oil, peas and mushrooms. Simmer until the vegetables are tender.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Whisk the cornflour with the cold water until smooth, then slowly stir it into the soup until it thickens.",
+      "timerSeconds": 60,
+      "beginnerTip": "Always mix cornflour with cold water first. Straight into hot soup, it turns lumpy."
+    },
+    {
+      "instruction": "Drizzle in the beaten egg slowly while stirring in one direction to make ribbons.",
+      "beginnerTip": "Pour from a fork held over the pot for thin, wispy strands."
+    },
+    {
+      "instruction": "Ladle into bowls and scatter over the spring onions."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52955"
+  }
+}

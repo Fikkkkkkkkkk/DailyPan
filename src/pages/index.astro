@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import FilterBar from '../components/FilterBar.astro';
+import RecipeCard from '../components/RecipeCard.astro';
+import Layout from '../layouts/Layout.astro';
+
+// Quickest first: the friendliest order for a beginner.
+const recipes = (await getCollection('recipes'))
+  .map(({ data }) => data)
+  .sort((a, b) => a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes) || a.title.localeCompare(b.title));
+---
+
+<Layout title="DailyPan: easy recipes for beginners">
+  <section class="mb-6 max-w-2xl space-y-4">
+    <h1 class="text-2xl leading-snug font-bold tracking-tight sm:text-3xl">
+      Simple, budget-friendly meals from around the world—made for your first kitchen.
+    </h1>
+    <input
+      type="search"
+      data-search-input
+      aria-label="Search recipes or ingredients"
+      placeholder="Search recipes or ingredients"
+      autocomplete="off"
+      class="min-h-12 w-full rounded-xl border border-stone-300 bg-white px-4 text-base placeholder:text-stone-600"
+    />
+  </section>
+
+  <FilterBar />
+
+  <div class="mt-4 mb-3 flex min-h-11 items-center justify-between">
+    <p data-result-count role="status" class="text-stone-600 tabular-nums">{recipes.length} recipes</p>
+    <button type="button" data-reset hidden class="min-h-11 rounded-lg px-3 font-semibold text-orange-700 hover:text-orange-800">
+      Reset filters
+    </button>
+  </div>
+
+  <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {recipes.map((recipe, index) => <RecipeCard recipe={recipe} eager={index < 3} />)}
+  </ul>
+
+  <div data-empty hidden class="rounded-2xl border border-stone-200 bg-white px-6 py-12 text-center">
+    <h2 class="text-xl font-semibold">No exact matches for that combo</h2>
+    <p class="mt-2 mb-6 text-stone-600">Recipes must use every ingredient you pick. Try removing one.</p>
+    <button type="button" data-reset class="btn-primary">Reset all filters</button>
+  </div>
+</Layout>
+
+<script>
+  import '../scripts/filters';
+</script>

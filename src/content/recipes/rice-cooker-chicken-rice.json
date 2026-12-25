@@ -1,0 +1,104 @@
+{
+  "title": "Rice Cooker Chicken Rice",
+  "slug": "rice-cooker-chicken-rice",
+  "region": "Southeast Asian",
+  "cuisine": "Malaysian",
+  "image": "/images/rice-cooker-chicken-rice.svg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "rice",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "boneless chicken thighs",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "chicken stock",
+      "amount": 280,
+      "unit": "ml"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "fresh ginger",
+      "amount": 4,
+      "unit": "slice"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "cucumber, sliced, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "chilli sauce, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Rub the chicken with half the soy sauce and half the sesame oil."
+    },
+    {
+      "instruction": "Rinse the rice until the water is mostly clear, then drain it well.",
+      "beginnerTip": "Rinsing washes off loose starch, so the grains stay fluffy."
+    },
+    {
+      "instruction": "Put the rice, stock, garlic and ginger in the rice cooker. Lay the chicken on top in one layer.",
+      "beginnerTip": "Check the maximum fill line before you double or triple this."
+    },
+    {
+      "instruction": "Cook on the normal white rice setting until it switches off.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Rest with the lid closed and the cooker on warm.",
+      "timerSeconds": 600,
+      "beginnerTip": "Resting finishes the chicken and evens out the rice."
+    },
+    {
+      "instruction": "Check that the chicken is cooked with no pink in the middle, then slice it.",
+      "beginnerTip": "Still pink? Close the lid and run it for another 5 to 10 minutes."
+    },
+    {
+      "instruction": "Drizzle with the remaining soy sauce and sesame oil. Serve over the rice with spring onions, cucumber and chilli sauce."
+    }
+  ]
+}

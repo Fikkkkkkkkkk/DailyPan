@@ -1,0 +1,99 @@
+{
+  "title": "Spanish Rice & Prawn One-Pot",
+  "slug": "spanish-rice-and-prawns",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/sl6vqv1763335988.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 18,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "seafood",
+    "tomatoes",
+    "onion",
+    "garlic",
+    "pork"
+  ],
+  "ingredients": [
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "red pepper, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "green pepper, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chorizo, sliced",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "basmati rice",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "tinned chopped tomatoes",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "raw peeled prawns",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "boiling water",
+      "amount": 500,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the onion, peppers, chorizo and garlic in the oil over high heat, in a wide pan with a lid.",
+      "timerSeconds": 180,
+      "beginnerTip": "The chorizo releases red, smoky oil. That is most of the flavour, so keep it all in the pan."
+    },
+    {
+      "instruction": "Stir in the rice, tomatoes and boiling water. Cover and cook until the rice is almost tender.",
+      "timerSeconds": 720,
+      "beginnerTip": "Try not to lift the lid. The trapped steam is what cooks the rice."
+    },
+    {
+      "instruction": "Stir in the prawns, with a splash more water if it looks dry. Cook until they are pink all the way through.",
+      "timerSeconds": 180,
+      "beginnerTip": "Prawns curl into a C when done. A tight O means overcooked."
+    },
+    {
+      "instruction": "Taste, season and serve from the pan."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53184"
+  }
+}

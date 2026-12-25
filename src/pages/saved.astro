@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import RecipeCard from '../components/RecipeCard.astro';
+import Layout from '../layouts/Layout.astro';
+
+// Every card ships hidden; the script reveals the ones saved in this browser.
+const recipes = (await getCollection('recipes'))
+  .map(({ data }) => data)
+  .sort((a, b) => a.title.localeCompare(b.title));
+
+const starters = ['egg-fried-rice', 'tomato-egg-stir-fry', 'aglio-e-olio']
+  .map((slug) => recipes.find((recipe) => recipe.slug === slug))
+  .filter((recipe) => recipe !== undefined);
+---
+
+<Layout title="Saved recipes | DailyPan">
+  <h1 class="mb-6 text-3xl font-bold tracking-tight">Saved recipes</h1>
+
+  <ul data-saved-grid hidden class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {recipes.map((recipe) => <RecipeCard recipe={recipe} hidden />)}
+  </ul>
+
+  <div data-saved-empty hidden class="rounded-2xl border border-stone-200 bg-white px-6 py-12 text-center">
+    <h2 class="text-xl font-semibold">Nothing saved yet</h2>
+    <p class="mx-auto mt-2 max-w-md text-stone-600">
+      Tap the bookmark on any recipe to keep it here, on this device. These are good first cooks:
+    </p>
+    <ul class="mx-auto my-6 flex max-w-lg flex-wrap justify-center gap-2">
+      {starters.map(({ slug, title }) => <li><a href={`/recipes/${slug}`} class="chip">{title}</a></li>)}
+    </ul>
+    <a href="/" class="btn-primary">Explore all recipes</a>
+  </div>
+
+  <noscript><p>Saved recipes need JavaScript turned on.</p></noscript>
+</Layout>
+
+<script>
+  import '../scripts/saved';
+</script>

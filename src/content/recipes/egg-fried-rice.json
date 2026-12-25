@@ -1,0 +1,96 @@
+{
+  "title": "Egg Fried Rice",
+  "slug": "egg-fried-rice",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "/images/egg-fried-rice.svg",
+  "prepMinutes": 5,
+  "cookMinutes": 8,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "rice",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "cooked rice, cold",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "eggs, beaten",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "frozen peas",
+      "amount": 80,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "white pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Break up the cold rice with your fingers or a fork until there are no clumps.",
+      "beginnerTip": "Day-old rice is best because it is drier. Cool leftover rice within an hour, keep it in the fridge and use it within a day."
+    },
+    {
+      "instruction": "Heat half the oil in a large pan over high heat. Scramble the eggs until just set, then move them to a plate.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the remaining oil, the garlic and most of the spring onions. Stir until fragrant.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Tip in the rice and peas. Stir-fry, pressing out any lumps, until the rice is steaming hot throughout.",
+      "timerSeconds": 240,
+      "beginnerTip": "Let the rice sit for a few seconds between stirs so it toasts."
+    },
+    {
+      "instruction": "Pour the soy sauce around the edge of the pan and toss to coat.",
+      "beginnerTip": "Hitting the hot pan first gives the soy sauce a deeper, slightly smoky taste."
+    },
+    {
+      "instruction": "Return the eggs, add the sesame oil and white pepper, and toss. Top with the rest of the spring onions.",
+      "timerSeconds": 60
+    }
+  ]
+}

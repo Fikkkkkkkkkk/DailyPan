@@ -1,0 +1,89 @@
+{
+  "title": "Corned Beef Hash",
+  "slug": "corned-beef-hash",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/vz94r81760534692.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "beef",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "butter",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tinned corned beef, chopped",
+      "amount": 340,
+      "unit": "g"
+    },
+    {
+      "name": "medium potatoes, cut into 1 cm cubes",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Microwave the potatoes in a covered bowl with a splash of water until just tender, then drain.",
+      "timerSeconds": 300,
+      "beginnerTip": "No microwave? Boil the cubes for 6 to 8 minutes instead."
+    },
+    {
+      "instruction": "Melt the butter in a large pan over medium heat and cook the onion until see-through.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Mix in the potatoes and corned beef, spread out evenly and press down with a spatula. Turn the heat up a little."
+    },
+    {
+      "instruction": "Leave it alone until the underside is brown and crisp.",
+      "timerSeconds": 420,
+      "beginnerTip": "No stirring! Peek under one corner. The crust is the best part."
+    },
+    {
+      "instruction": "Flip in sections, press down again and brown the other side.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Take off the heat, stir in the parsley and season with lots of pepper.",
+      "beginnerTip": "Corned beef is salty, so taste before you add any salt."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53096"
+  }
+}

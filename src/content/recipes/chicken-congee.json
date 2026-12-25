@@ -1,0 +1,97 @@
+{
+  "title": "Chicken Congee",
+  "slug": "chicken-congee",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/1529446352.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 40,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken breast, cut into thin strips",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "white pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "ginger juice, or grated ginger",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ginger, thinly sliced",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "white rice",
+      "amount": 0.5,
+      "unit": "cup"
+    },
+    {
+      "name": "water",
+      "amount": 8,
+      "unit": "cup"
+    },
+    {
+      "name": "coriander, to serve",
+      "amount": 1,
+      "unit": "handful",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the chicken with the ginger juice and half the salt and white pepper. Set aside in the fridge."
+    },
+    {
+      "instruction": "Rinse the rice in a pot a couple of times, draining off the cloudy water."
+    },
+    {
+      "instruction": "Add the measured water and bring to a boil over high heat.",
+      "timerSeconds": 480,
+      "beginnerTip": "Use a bigger pot than you think you need. Rice water foams up and boils over easily."
+    },
+    {
+      "instruction": "Lower the heat and simmer, stirring every 8 minutes or so, until the grains break down.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Scrape along the bottom as you stir. That is where it sticks."
+    },
+    {
+      "instruction": "Stir in the chicken and cook gently until it is white all the way through.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Stir in the spring onions, sliced ginger and remaining salt and pepper. Serve with coriander.",
+      "beginnerTip": "Too thick? Add hot water. Too thin? Simmer a few minutes more."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52956"
+  }
+}

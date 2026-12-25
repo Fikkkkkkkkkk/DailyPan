@@ -1,0 +1,86 @@
+{
+  "title": "Spaghetti Aglio e Olio",
+  "slug": "aglio-e-olio",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "/images/aglio-e-olio.svg",
+  "prepMinutes": 5,
+  "cookMinutes": 18,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "garlic",
+    "chilli",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, thinly sliced",
+      "amount": 5,
+      "unit": "clove"
+    },
+    {
+      "name": "olive oil",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "Parmesan, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a pot of water to a boil and salt it well.",
+      "timerSeconds": 480,
+      "beginnerTip": "The dish has so few ingredients that well-salted water really matters."
+    },
+    {
+      "instruction": "Cook the spaghetti until almost tender, a minute less than the packet says.",
+      "timerSeconds": 540
+    },
+    {
+      "instruction": "Warm the oil and garlic in a large pan over low heat until the garlic is pale gold.",
+      "timerSeconds": 240,
+      "beginnerTip": "Start with cold oil and go slowly. If the garlic turns brown it tastes bitter, and it is worth starting again."
+    },
+    {
+      "instruction": "Stir in the chilli flakes, then add a ladle of the pasta water to stop the garlic cooking.",
+      "beginnerTip": "It will hiss and spit for a moment, so stand back."
+    },
+    {
+      "instruction": "Move the spaghetti into the pan and toss hard until the sauce turns glossy and clings.",
+      "timerSeconds": 120,
+      "beginnerTip": "Starchy pasta water and oil make the sauce. Add another splash if it looks dry."
+    },
+    {
+      "instruction": "Toss in the parsley and serve with Parmesan."
+    }
+  ]
+}

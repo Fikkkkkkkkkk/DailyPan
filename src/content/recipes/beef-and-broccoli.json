@@ -1,0 +1,119 @@
+{
+  "title": "Beef & Broccoli Stir-Fry",
+  "slug": "beef-and-broccoli",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/m0p0j81765568742.jpg",
+  "prepMinutes": 20,
+  "cookMinutes": 10,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "garlic",
+    "soy sauce",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "black pepper",
+      "amount": 0.125,
+      "unit": "tsp"
+    },
+    {
+      "name": "sirloin steak, thinly sliced",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "oyster sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chicken stock",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "broccoli, cut into florets",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "water",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 4,
+      "unit": "tsp"
+    },
+    {
+      "name": "dry sherry or Chinese rice wine",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "cornflour (cornstarch)",
+      "amount": 1.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Coat the beef in a quarter of the soy sauce, half the sherry, a third of the cornflour and the black pepper. Leave to marinate.",
+      "timerSeconds": 600,
+      "beginnerTip": "Slice the beef across the grain, the lines you see in the meat. It makes it far more tender."
+    },
+    {
+      "instruction": "Mix the oyster sauce, stock, remaining soy sauce and remaining sherry in a small bowl. In a cup, stir the rest of the cornflour into the water."
+    },
+    {
+      "instruction": "Boil the broccoli until bright green and just tender, then drain well.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Heat the oil in a large pan over high heat. Spread out the beef in one layer and leave it alone to brown.",
+      "timerSeconds": 60,
+      "beginnerTip": "A drop of water should sizzle away at once when the pan is ready."
+    },
+    {
+      "instruction": "Flip the beef, add the garlic and fry until the meat is no longer pink.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the sauce and the cornflour mix. Stir until it bubbles and thickens, then toss in the broccoli and serve.",
+      "timerSeconds": 30
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53366"
+  }
+}

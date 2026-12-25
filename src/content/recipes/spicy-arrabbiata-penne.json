@@ -1,0 +1,96 @@
+{
+  "title": "Spicy Arrabbiata Penne",
+  "slug": "spicy-arrabbiata-penne",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "tomatoes",
+    "garlic",
+    "chilli",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "penne",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 60,
+      "unit": "ml"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": "tin"
+    },
+    {
+      "name": "red chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "Italian seasoning",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "basil",
+      "amount": 6,
+      "unit": "leaf"
+    },
+    {
+      "name": "Parmesan, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a large pot of water to a boil and salt it well.",
+      "timerSeconds": 480,
+      "beginnerTip": "Put the lid on. It boils much faster."
+    },
+    {
+      "instruction": "Cook the penne until tender with a little bite. Save a mug of the cooking water before draining.",
+      "timerSeconds": 540
+    },
+    {
+      "instruction": "Heat the oil in a large pan while the pasta cooks. Fry the garlic until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Pull the pan off the heat if the garlic starts to brown. Burnt garlic turns bitter."
+    },
+    {
+      "instruction": "Add the tomatoes, chilli flakes, Italian seasoning and a pinch of salt. Bubble until slightly thick.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Toss the drained penne and basil through the sauce, loosening it with pasta water. Serve with Parmesan."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52771"
+  }
+}

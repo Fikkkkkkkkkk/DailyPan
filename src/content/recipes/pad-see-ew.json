@@ -1,0 +1,111 @@
+{
+  "title": "Pad See Ew",
+  "slug": "pad-see-ew",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/uuuspp1468263334.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "chicken",
+    "eggs",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "wide rice stick noodles",
+      "amount": 180,
+      "unit": "g"
+    },
+    {
+      "name": "dark soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "oyster sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "white vinegar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "peanut or vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "chicken thigh, thinly sliced",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "Chinese broccoli, stems and leaves separated",
+      "amount": 4,
+      "unit": "cup"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Soak or boil the noodles following the packet, then drain and rinse under cold water.",
+      "beginnerTip": "Take them out while still slightly firm. They finish cooking in the sauce."
+    },
+    {
+      "instruction": "Mix both soy sauces, the oyster sauce, vinegar, sugar and water in a small bowl.",
+      "beginnerTip": "Stir-fries move fast. Have everything chopped and next to the stove before you turn on the heat."
+    },
+    {
+      "instruction": "Heat the oil and garlic in a wok or large pan over high heat. Add the chicken and broccoli stems and stir-fry until the chicken is golden and cooked through.",
+      "timerSeconds": 300,
+      "beginnerTip": "Cut the biggest piece of chicken in half to check. No pink means it is done."
+    },
+    {
+      "instruction": "Push everything to one side, crack in the egg and scramble it in the empty space.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the noodles, broccoli leaves and sauce. Toss gently until the noodles are dark and the leaves have wilted, then serve.",
+      "timerSeconds": 120,
+      "beginnerTip": "Lift and fold instead of stirring hard, so the noodles stay whole."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52774"
+  }
+}

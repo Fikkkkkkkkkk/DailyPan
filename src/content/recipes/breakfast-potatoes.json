@@ -1,0 +1,96 @@
+{
+  "title": "Breakfast Potatoes",
+  "slug": "breakfast-potatoes",
+  "region": "Western",
+  "cuisine": "Canadian",
+  "image": "https://www.themealdb.com/images/media/meals/1550441882.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "pork",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "medium potatoes, cut into 1 cm cubes",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "bacon, chopped",
+      "amount": 2,
+      "unit": "slice"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "maple syrup",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "pepper",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "allspice",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Soak the potato cubes in cold water while you prep everything else, then drain and dry them well.",
+      "beginnerTip": "Water makes hot oil spit. Dry the potatoes thoroughly before they go in."
+    },
+    {
+      "instruction": "Heat the oil in a large pan over medium-high heat. Add the potatoes, salt, pepper and allspice and cook, turning now and then, until browned.",
+      "timerSeconds": 600,
+      "beginnerTip": "Poke one with a fork. It should slide in easily before you move on."
+    },
+    {
+      "instruction": "Add the bacon and cook until crisp.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Lower the heat, stir in the garlic and parsley and cook until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Drizzle over the maple syrup and toss until sticky. Serve hot.",
+      "timerSeconds": 60
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52965"
+  }
+}

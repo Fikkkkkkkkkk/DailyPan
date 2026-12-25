@@ -1,0 +1,106 @@
+{
+  "title": "Nasi Goreng",
+  "slug": "nasi-goreng",
+  "region": "Southeast Asian",
+  "cuisine": "Indonesian",
+  "image": "/images/nasi-goreng.svg",
+  "prepMinutes": 10,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "eggs",
+    "chicken",
+    "garlic",
+    "soy sauce",
+    "onion",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "cooked rice, cold",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "chicken thigh, cut into small pieces",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "shallots, chopped",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "shrimp paste (belacan)",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    },
+    {
+      "name": "kecap manis (sweet soy sauce)",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "cucumber, sliced, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the eggs in a third of the oil until the edges are crisp, then set them aside.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Add the remaining oil and fry the shallots, garlic, chilli and shrimp paste until fragrant.",
+      "timerSeconds": 120,
+      "beginnerTip": "Shrimp paste smells very strong in the pan and turns savoury once cooked. Open a window."
+    },
+    {
+      "instruction": "Stir in the chicken and cook until no pink is left.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Add the rice, kecap manis and soy sauce. Stir-fry over high heat until steaming hot and evenly brown.",
+      "timerSeconds": 240,
+      "beginnerTip": "No kecap manis? Use the same amount of soy sauce with an equal amount of brown sugar, and skip the extra soy."
+    },
+    {
+      "instruction": "Serve topped with the fried eggs, with cucumber on the side."
+    }
+  ]
+}

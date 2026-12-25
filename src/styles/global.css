@@ -1,0 +1,63 @@
+@import 'tailwindcss';
+
+/* Palette from DESIGN.md, as exact hex values (Tailwind v4's defaults differ slightly). */
+@theme {
+  --color-stone-50: #faf8f5;
+  --color-stone-200: #e7e5e4;
+  --color-stone-600: #57534e;
+  --color-stone-900: #1c1917;
+  --color-orange-700: #c2410c;
+  --color-orange-800: #9a3412;
+  --color-green-700: #15803d;
+  --color-amber-600: #d97706;
+
+  --container-page: 1120px;
+}
+
+@theme inline {
+  --font-sans: var(--font-jakarta);
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem; /* Keep focused controls clear of the sticky header. */
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  button,
+  label,
+  summary {
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  :is(a, button, input, [tabindex]):focus-visible {
+    @apply ring-2 ring-orange-600 ring-offset-2 ring-offset-stone-50 outline-none;
+  }
+}
+
+@utility chip {
+  @apply inline-flex min-h-11 shrink-0 items-center rounded-full border border-stone-200 bg-white px-4 text-sm font-medium whitespace-nowrap text-stone-900 hover:border-stone-400 active:bg-stone-200;
+
+  &[aria-pressed='true'] {
+    @apply border-orange-700 bg-orange-700 text-white hover:bg-orange-800 active:bg-orange-800;
+  }
+}
+
+@utility btn-primary {
+  @apply inline-flex min-h-12 items-center justify-center rounded-xl bg-orange-700 px-6 font-semibold text-white hover:bg-orange-800 active:bg-orange-900;
+}
+
+@utility btn-secondary {
+  @apply inline-flex min-h-12 items-center justify-center rounded-xl border border-stone-300 bg-white px-6 font-semibold text-stone-900 hover:border-stone-500 active:bg-stone-200 disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+/*
+ * Cook Mode restyles the existing recipe page instead of rendering a second copy
+ * of the steps, so running timers survive entering and leaving it.
+ * `data-cooking` is set on <html> by src/scripts/cook-mode.ts.
+ */
+@custom-variant cooking (&:is([data-cooking] *));
