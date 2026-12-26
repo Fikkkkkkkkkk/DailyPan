@@ -1,0 +1,97 @@
+{
+  "title": "Huevos Rancheros",
+  "slug": "huevos-rancheros",
+  "region": "Western",
+  "cuisine": "Mexican",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Huevos_Rancheros_%2811494813583%29.jpg/960px-Huevos_Rancheros_%2811494813583%29.jpg",
+  "imageCredit": {
+    "author": "Luca Nebuloni",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Huevos_Rancheros_(11494813583).jpg"
+  },
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "tomatoes",
+    "onion",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "corn tortillas",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "small onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "green chilli, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "coriander, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat half the oil in a pan over medium heat. Cook the onion, garlic and chilli until soft.",
+      "timerSeconds": 240,
+      "beginnerTip": "Take out the chilli seeds for a milder sauce."
+    },
+    {
+      "instruction": "Add the tomatoes and simmer until thick, then season with salt.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Warm the tortillas in a dry frying pan until soft with a few brown spots, then wrap them in a clean tea towel.",
+      "timerSeconds": 120,
+      "beginnerTip": "The towel traps steam and keeps them bendy."
+    },
+    {
+      "instruction": "Fry the eggs in the remaining oil until the whites are set.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Lay the tortillas on plates and top with the eggs and hot sauce. Scatter with coriander."
+    }
+  ]
+}

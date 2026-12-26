@@ -1,0 +1,113 @@
+{
+  "title": "Spicy Pork Bulgogi",
+  "slug": "spicy-pork-bulgogi",
+  "region": "East Asian",
+  "cuisine": "Korean",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Spicy_Pork_Bulgogi%2C_L%27Arbre_de_Sel%2C_Montparnasse%2C_Paris_002.jpg/960px-Spicy_Pork_Bulgogi%2C_L%27Arbre_de_Sel%2C_Montparnasse%2C_Paris_002.jpg",
+  "imageCredit": {
+    "author": "Guilhem Vellut",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Spicy_Pork_Bulgogi,_L%27Arbre_de_Sel,_Montparnasse,_Paris_002.jpg"
+  },
+  "prepMinutes": 35,
+  "cookMinutes": 10,
+  "servings": 3,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pork",
+    "onion",
+    "garlic",
+    "soy sauce",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "pork shoulder or loin, very thinly sliced",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "gochujang (Korean chilli paste)",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "fresh ginger, finely chopped",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, cut into short lengths",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the gochujang, soy sauce, sugar, sesame oil, garlic and ginger in a bowl."
+    },
+    {
+      "instruction": "Add the pork, coat it well and marinate in the fridge.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Put the meat in the freezer for 20 minutes first and it is much easier to slice thinly."
+    },
+    {
+      "instruction": "Cook the rice while you wait."
+    },
+    {
+      "instruction": "Heat the vegetable oil in a wide pan over high heat. Spread out the pork and leave it to brown before stirring.",
+      "timerSeconds": 180,
+      "beginnerTip": "Cook in two batches if your pan is small. The sauce burns easily, so lower the heat if it smokes."
+    },
+    {
+      "instruction": "Add the onion and stir-fry until the pork is cooked through and the sauce is sticky.",
+      "timerSeconds": 300,
+      "beginnerTip": "Cut a thick piece in half to check. There should be no pink."
+    },
+    {
+      "instruction": "Toss in the spring onions and serve with the rice.",
+      "timerSeconds": 60
+    }
+  ]
+}

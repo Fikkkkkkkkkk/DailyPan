@@ -1,0 +1,88 @@
+{
+  "title": "Fettuccine Alfredo",
+  "slug": "fettuccine-alfredo",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/0jv5gx1661040802.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "fettuccine",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "double cream",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "butter",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Parmesan, finely grated",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a large pot of water to a boil and salt it well.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Cook the fettuccine until just tender. Save a mug of the cooking water, then drain.",
+      "timerSeconds": 600,
+      "beginnerTip": "Put the mug next to the sink before you start, so you do not forget it."
+    },
+    {
+      "instruction": "Melt the butter with the double cream in a large pan over medium heat until it just bubbles.",
+      "timerSeconds": 120,
+      "beginnerTip": "Start this when the pasta has about three minutes left."
+    },
+    {
+      "instruction": "Lower the heat and whisk in the Parmesan until smooth.",
+      "timerSeconds": 60,
+      "beginnerTip": "Grate it finely and keep the heat low. High heat makes cheese clump."
+    },
+    {
+      "instruction": "Toss the pasta in the sauce, adding splashes of the cooking water until it is glossy.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Finish with black pepper and parsley, and serve right away.",
+      "beginnerTip": "The sauce thickens as it cools. A splash of hot water loosens it again."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53064"
+  }
+}

@@ -18,6 +18,8 @@ const TERMS: [RegExp, string, string][] = [
   [/\bzest\b/i, 'Zest', 'The thin coloured skin of a lemon or lime, grated off. Stop at the white part, which is bitter.'],
   [/\bknob\b/i, 'Knob', 'A small lump of butter, about 1 tablespoon.'],
   [/\bsplash\b/i, 'Splash', 'A quick pour, about 1 to 2 tablespoons.'],
+  [/\bskim(ming)?\b/i, 'Skim', 'Lift foam or fat off the surface with a spoon and throw it away.'],
+  [/\bhot grill\b/i, 'Grill', 'The heating element at the top of the oven. Some ovens call it the broiler.'],
   [/\bfold\b/i, 'Fold', 'Lift one side over the other gently, without pressing.'],
 ];
 

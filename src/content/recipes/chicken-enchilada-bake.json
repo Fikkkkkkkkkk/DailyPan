@@ -1,0 +1,68 @@
+{
+  "title": "Chicken Enchilada Bake",
+  "slug": "chicken-enchilada-bake",
+  "region": "Western",
+  "cuisine": "Mexican",
+  "image": "https://www.themealdb.com/images/media/meals/qtuwxu1468233098.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 45,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "chicken",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "enchilada sauce",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "Cheddar, grated (or Monterey Jack)",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "corn tortillas",
+      "amount": 6,
+      "unit": ""
+    },
+    {
+      "name": "chicken breasts, each cut into 3 pieces",
+      "amount": 2,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Put the chicken in a small pan with the enchilada sauce. Cover and simmer on low, stirring now and then, until cooked through.",
+      "timerSeconds": 1200,
+      "beginnerTip": "Cut the thickest piece in half to check. There should be no pink."
+    },
+    {
+      "instruction": "Heat the oven to 190°C (170°C fan) while the chicken cooks."
+    },
+    {
+      "instruction": "Lift out the chicken and shred it with two forks.",
+      "beginnerTip": "Hold it still with one fork and pull with the other. It falls apart while warm."
+    },
+    {
+      "instruction": "Spread a little of the sauce over the base of a baking dish. Layer up the tortillas, chicken, sauce and Cheddar three times, ending with cheese.",
+      "beginnerTip": "Tear the tortillas to fill the gaps. Nobody sees the lower layers."
+    },
+    {
+      "instruction": "Bake without a cover until bubbling and golden on top.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Rest it before cutting, so the slices hold together.",
+      "timerSeconds": 300
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52765"
+  }
+}

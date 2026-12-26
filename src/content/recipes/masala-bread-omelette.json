@@ -1,0 +1,93 @@
+{
+  "title": "Masala Bread Omelette",
+  "slug": "masala-bread-omelette",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://www.themealdb.com/images/media/meals/hqaejl1695738653.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 6,
+  "servings": 1,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "onion",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "bread",
+      "amount": 2,
+      "unit": "slice"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "small onion, finely chopped",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "green chilli, finely chopped",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground turmeric",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "butter",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Beat the eggs with the onion, chilli, coriander, turmeric and salt.",
+      "beginnerTip": "Chop the onion very small so it cooks as fast as the egg."
+    },
+    {
+      "instruction": "Melt the butter in a frying pan over medium heat and pour in the egg mixture."
+    },
+    {
+      "instruction": "Lay the bread on the wet egg, then flip each slice so both sides are coated.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Cook until the egg underneath is set and golden.",
+      "timerSeconds": 120,
+      "beginnerTip": "Lift a corner to check the colour before you turn it."
+    },
+    {
+      "instruction": "Turn the whole thing over and toast the other side until the egg is set all the way through.",
+      "timerSeconds": 120,
+      "beginnerTip": "Too big to flip? Cut it in half in the pan and turn one piece at a time."
+    },
+    {
+      "instruction": "Fold the bread together like a sandwich, cut it in half and serve."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53076"
+  }
+}

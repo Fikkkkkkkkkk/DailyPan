@@ -3,6 +3,8 @@ import { defineConfig, fontProviders } from 'astro/config';
 
 export default defineConfig({
   output: 'static',
+  // GitHub Pages serves the site from /DailyPan. Everywhere else it sits at the root.
+  base: process.env['BASE_PATH'] || '/',
   devToolbar: { enabled: false }, // It covers the bottom buttons on phone sizes.
   vite: { plugins: [tailwindcss()] },
   // Self-hosted; Astro generates metric-matched fallbacks so text doesn't shift.

@@ -1,0 +1,132 @@
+{
+  "title": "Chana Masala",
+  "slug": "chana-masala",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg",
+  "imageCredit": {
+    "author": "Johan Bichel Lindegaard",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg"
+  },
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "onion",
+    "tomatoes",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "chickpeas (400 g tin), drained",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "fresh ginger, grated",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "green chilli, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground coriander",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground turmeric",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "cooked rice, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pan over medium heat and fry the cumin seeds until they crackle.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Add the onion and cook until golden brown.",
+      "timerSeconds": 480,
+      "beginnerTip": "Let it brown properly. Pale onions make a flat-tasting curry."
+    },
+    {
+      "instruction": "Stir in the garlic, ginger and green chilli.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the ground coriander and turmeric and stir.",
+      "timerSeconds": 30,
+      "beginnerTip": "If the spices stick, add a splash of water so they do not burn."
+    },
+    {
+      "instruction": "Pour in the tomatoes and cook until thick, with oil showing at the edges.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Add the chickpeas and a splash of water, then simmer.",
+      "timerSeconds": 600,
+      "beginnerTip": "Crush a few chickpeas against the side of the pan to thicken the sauce."
+    },
+    {
+      "instruction": "Stir in the garam masala, lemon juice and salt. Serve with rice or naan."
+    }
+  ]
+}

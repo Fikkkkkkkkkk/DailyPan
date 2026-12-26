@@ -1,0 +1,94 @@
+{
+  "title": "Sichuan Green Beans",
+  "slug": "sichuan-green-beans",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/i0610h1765659464.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 10,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chilli",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "green beans, trimmed",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "dried red chillies",
+      "amount": 6,
+      "unit": ""
+    },
+    {
+      "name": "Sichuan peppercorns",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 2,
+      "unit": "clove"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Dry the beans very well after washing them.",
+      "beginnerTip": "Water makes the oil spit and stops the beans blistering."
+    },
+    {
+      "instruction": "Heat the vegetable oil in a wok or large pan over high heat. Fry the beans, stirring now and then, until wrinkled and browned in spots.",
+      "timerSeconds": 420,
+      "beginnerTip": "Leave them alone for a few seconds at a time. The brown spots are the flavour."
+    },
+    {
+      "instruction": "Lower the heat to medium. Stir in the chillies, peppercorns and garlic until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Open a window, since frying chillies can make you cough. They are there for flavour, so leave them on the plate."
+    },
+    {
+      "instruction": "Add the soy sauce, sugar and salt and toss until the beans are coated.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Drizzle with the sesame oil and serve with rice, or next to another dish."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53371"
+  }
+}

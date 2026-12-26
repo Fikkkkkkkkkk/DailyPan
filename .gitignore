@@ -5,6 +5,10 @@ dist/
 .env.*
 .DS_Store
 
-# Third-party skills, installed locally
-.claude/skills/
-.claude/settings.local.json
+*.log
+
+# Personal: local assistant setup, and backups downloaded from the Saved page (they hold your notes)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+dailypan-*.json

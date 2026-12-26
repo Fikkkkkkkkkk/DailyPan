@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import RecipeCard from '../components/RecipeCard.astro';
 import Layout from '../layouts/Layout.astro';
+import { url } from '../lib/url';
 import { formatMinutes } from '../lib/format';
 
 // Every card ships hidden; the script reveals the ones saved in this browser.
@@ -28,7 +29,7 @@ const starters = ['egg-fried-rice', 'tomato-egg-stir-fry', 'aglio-e-olio']
         {
           starters.map(({ slug, title, prepMinutes, cookMinutes }) => (
             <li class="border-b border-line">
-              <a href={`/recipes/${slug}`} class="flex min-h-14 items-center justify-between gap-4 font-semibold underline-offset-4 hover:underline">
+              <a href={url(`/recipes/${slug}`)} class="flex min-h-14 items-center justify-between gap-4 font-semibold underline-offset-4 hover:underline">
                 {title}
                 <span class="font-normal text-muted tabular-nums">{formatMinutes(prepMinutes + cookMinutes)}</span>
               </a>
@@ -36,7 +37,7 @@ const starters = ['egg-fried-rice', 'tomato-egg-stir-fry', 'aglio-e-olio']
           ))
         }
       </ul>
-      <a href="/" class="btn-accent mt-8">See all recipes</a>
+      <a href={url('/')} class="btn-accent mt-8">See all recipes</a>
     </div>
 
     <section id="keep" aria-labelledby="keep-title" class="mt-14 max-w-xl border-t border-line pt-6">

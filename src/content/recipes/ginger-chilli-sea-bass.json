@@ -1,0 +1,98 @@
+{
+  "title": "Crispy Sea Bass with Ginger & Chilli",
+  "slug": "ginger-chilli-sea-bass",
+  "region": "East Asian",
+  "cuisine": "Chinese-style",
+  "image": "https://www.themealdb.com/images/media/meals/tqd7s21763780609.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 10,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "garlic",
+    "chilli",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "sea bass fillets, skin on",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "sunflower oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fresh ginger, cut into matchsticks",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, thinly sliced",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, shredded",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Pat the fish dry, cut three shallow slashes in the skin and season with salt and pepper.",
+      "beginnerTip": "Dry skin is the secret to crisp skin. The slashes stop the fish curling up."
+    },
+    {
+      "instruction": "Heat half the oil in a frying pan over medium-high heat. Lay the sea bass in skin side down, away from you, and leave it still until the skin is crisp.",
+      "timerSeconds": 300,
+      "beginnerTip": "Press gently with a spatula for the first few seconds. If the fish sticks, it is not ready to turn."
+    },
+    {
+      "instruction": "Turn the fish and cook until it flakes easily and is no longer see-through, then move it to plates.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Fry the ginger, garlic and chilli in the remaining oil until lightly golden.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Take the pan off the heat and stir in the spring onions."
+    },
+    {
+      "instruction": "Splash the fish with the soy sauce and spoon everything from the pan over the top.",
+      "beginnerTip": "Check for small bones as you eat."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53247"
+  }
+}

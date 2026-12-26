@@ -1,0 +1,99 @@
+{
+  "title": "French Lentils with Garlic & Thyme",
+  "slug": "french-lentils",
+  "region": "Western",
+  "cuisine": "French",
+  "image": "https://www.themealdb.com/images/media/meals/vwwspt1487394060.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "carrot, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "green lentils, rinsed (Puy if you can find them)",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "dried thyme",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "bay leaves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "celery, finely chopped",
+      "amount": 2,
+      "unit": "stick"
+    },
+    {
+      "name": "water",
+      "amount": 1,
+      "unit": "litre"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat. Cook the onion, carrot and celery until soft.",
+      "timerSeconds": 480,
+      "beginnerTip": "Chop them to about the same size so they soften together."
+    },
+    {
+      "instruction": "Stir in the garlic and thyme until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the lentils, bay leaves and water, then bring to a boil.",
+      "beginnerTip": "Add the salt at the end. The water shrinks as it cooks, so early salt can end up too strong."
+    },
+    {
+      "instruction": "Simmer gently without a lid until the lentils are tender but still hold their shape.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Taste a few. They should be soft, with no chalky middle."
+    },
+    {
+      "instruction": "Drain off any extra liquid, take out the bay leaves and season with salt.",
+      "beginnerTip": "Lentils keep for three days in the fridge. They are good warm, or cold as a salad."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52815"
+  }
+}

@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Icon from '../components/Icon.astro';
 import UnitToggle from '../components/UnitToggle.astro';
 import Layout from '../layouts/Layout.astro';
+import { url } from '../lib/url';
 import { AISLES, type Aisle, type Quantity, shopItem } from '../lib/ingredients';
 
 // Every item any recipe needs ships hidden. src/scripts/shopping.ts reveals the ones to buy and adds up amounts.
@@ -33,7 +34,7 @@ for (const { slug, ingredients } of recipes) {
             recipes.map(({ slug, title, servings }) => (
               <li data-planned={slug} data-title={title} data-servings={servings} hidden class="flex items-center gap-3 border-b border-line py-1">
                 <div class="min-w-0 flex-1 py-2 leading-snug">
-                  <a href={`/recipes/${slug}`} class="font-medium underline-offset-4 hover:underline">{title}</a>
+                  <a href={url(`/recipes/${slug}`)} class="font-medium underline-offset-4 hover:underline">{title}</a>
                   <p data-planned-serves class="text-sm text-muted tabular-nums" />
                 </div>
                 <button type="button" data-unplan={slug} aria-label={`Remove ${title}`} class="text-link shrink-0 px-2 text-sm print:hidden">Remove</button>
@@ -84,7 +85,7 @@ for (const { slug, ingredients } of recipes) {
         Open a recipe and choose Add to shopping list. Ingredients from all your recipes are added together and sorted by aisle.
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-2">
-        <a href="/" class="btn-accent"><Icon name="recipes" /> Choose a recipe</a>
+        <a href={url('/')} class="btn-accent"><Icon name="recipes" /> Choose a recipe</a>
         <button type="button" data-shop-undo hidden class="btn-outline">Undo clear</button>
       </div>
     </div>

@@ -1,0 +1,98 @@
+{
+  "title": "Gyudon (Japanese Beef Bowl)",
+  "slug": "gyudon",
+  "region": "East Asian",
+  "cuisine": "Japanese",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gyuu-don_001.jpg/960px-Gyuu-don_001.jpg",
+  "imageCredit": {
+    "author": "Ocdp",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg"
+  },
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "rice",
+    "onion",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "Japanese short-grain rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "beef sirloin, very thinly sliced",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "beef stock or dashi",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "mirin",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fresh ginger, grated",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "pickled ginger, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the rice in a rice cooker or pot.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Simmer the stock, soy sauce, mirin, sugar and fresh ginger in a wide pan.",
+      "timerSeconds": 60,
+      "beginnerTip": "Start this when the rice has about fifteen minutes left."
+    },
+    {
+      "instruction": "Add the onion and cook until soft and see-through.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Add the beef, pulling the slices apart, and simmer until no pink is left.",
+      "timerSeconds": 240,
+      "beginnerTip": "Freeze the beef for 20 minutes before slicing. Firm meat is easier to cut paper-thin."
+    },
+    {
+      "instruction": "Spoon the beef, onion and plenty of sauce over bowls of rice. Top with pickled ginger if you like."
+    }
+  ]
+}

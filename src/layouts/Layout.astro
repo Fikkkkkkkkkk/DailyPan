@@ -3,6 +3,7 @@ import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import { Font } from 'astro:assets';
 import Icon from '../components/Icon.astro';
+import { url } from '../lib/url';
 
 interface Props {
   title: string;
@@ -18,10 +19,12 @@ const {
 
 const slugs = (await getCollection('recipes')).map(({ data }) => data.slug).join(' ');
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const home = url('/');
+const onHome = path === (home.replace(/\/$/, '') || '/');
 const links = [
-  { href: '/', label: 'Recipes', icon: 'recipes' },
-  { href: '/saved', label: 'Saved', icon: 'bookmark', count: 'saved' },
-  { href: '/shopping', label: 'Shopping list', icon: 'list', count: 'shopping' },
+  { href: home, label: 'Recipes', icon: 'recipes' },
+  { href: url('/saved'), label: 'Saved', icon: 'bookmark', count: 'saved' },
+  { href: url('/shopping'), label: 'Shopping list', icon: 'list', count: 'shopping' },
 ] as const;
 const badge = 'grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1.5 text-xs font-bold text-white tabular-nums';
 const creditLink = 'underline underline-offset-4 hover:text-accent';
@@ -35,7 +38,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     <meta name="theme-color" content="#ffffff" />
     <meta name="description" content={description} />
     <title>{title}</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
     <Font cssVariable="--font-source-serif" preload />
     <Font cssVariable="--font-source-sans" preload />
   </head>
@@ -44,14 +47,14 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
       Skip to content
     </a>
     {/* On Home, phones keep only the search in view: the logo row scrolls away. */}
-    <header class:list={['sticky top-0 z-30 border-b border-line bg-white cooking:hidden print:hidden', path === '/' && 'max-sm:-top-16']}>
+    <header class:list={['sticky top-0 z-30 border-b border-line bg-white cooking:hidden print:hidden', onHome && 'max-sm:-top-16']}>
       <div class="mx-auto flex max-w-page flex-wrap items-center gap-x-6 px-4 sm:h-18 sm:flex-nowrap sm:px-8">
-        <a href="/" class="title flex h-16 items-center text-[1.75rem] font-bold">DailyPan</a>
+        <a href={home} class="title flex h-16 items-center text-[1.75rem] font-bold">DailyPan</a>
         {/* Filters as you type on Home; elsewhere Enter opens Home with the search. */}
         <form
-          action="/"
+          action={home}
           role="search"
-          class:list={['relative sm:max-w-sm sm:flex-1', path === '/' ? 'max-sm:order-last max-sm:w-full max-sm:py-2' : 'max-sm:hidden']}
+          class:list={['relative sm:max-w-sm sm:flex-1', onHome ? 'max-sm:order-last max-sm:w-full max-sm:py-2' : 'max-sm:hidden']}
         >
           <Icon name="search" class="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" />
           <input
@@ -69,7 +72,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
             links.map(({ href, label, icon, ...link }) => (
               <a
                 href={href}
-                aria-current={path === href ? 'page' : undefined}
+                aria-current={(href === home ? onHome : path === href) ? 'page' : undefined}
                 class="relative inline-flex min-h-11 min-w-11 items-center justify-center gap-2 px-3 underline-offset-[10px] hover:underline max-md:aria-[current=page]:text-accent md:aria-[current=page]:underline"
               >
                 <Icon name={icon} class="size-5.5 md:hidden" />
@@ -88,7 +91,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
       <div class="mx-auto max-w-page px-4 py-10 sm:px-8">
         <p class="title text-xl">Free, with no account and no ads.</p>
         <p class="mt-2 max-w-prose text-sm text-muted">
-          Your recipes, notes and shopping list stay in this browser, and you can <a href="/saved#keep" class={creditLink}>keep a copy</a>. Recipes and photos from
+          Your recipes, notes and shopping list stay in this browser, and you can <a href={url('/saved#keep')} class={creditLink}>keep a copy</a>. Recipes and photos from
           <a href="https://www.themealdb.com" rel="noopener" class={creditLink}>TheMealDB</a>
           and <a href="https://commons.wikimedia.org" rel="noopener" class={creditLink}>Wikimedia Commons</a>.
         </p>
@@ -100,7 +103,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
           {links.map(({ href, label, icon, ...link }) => (
             <a
               href={href}
-              aria-current={path === href ? 'page' : undefined}
+              aria-current={(href === home ? onHome : path === href) ? 'page' : undefined}
               class="relative flex min-h-15 flex-1 flex-col items-center justify-center gap-0.5 text-sm text-muted aria-[current=page]:font-semibold aria-[current=page]:text-accent"
             >
               <Icon name={icon} class="size-6" />

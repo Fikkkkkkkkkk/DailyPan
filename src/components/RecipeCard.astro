@@ -2,6 +2,7 @@
 import type { RecipeData } from '../lib/recipe-schema';
 import { formatMinutes, gearLabels } from '../lib/format';
 import { contains } from '../lib/ingredients';
+import { url } from '../lib/url';
 import BookmarkButton from './BookmarkButton.astro';
 import CookedBadge from './CookedBadge.astro';
 
@@ -47,7 +48,7 @@ const minutes = recipe.prepMinutes + recipe.cookMinutes;
   />
   <BookmarkButton slug={slug} title={title} class="absolute top-2 right-2 z-10 bg-white" />
   <h2 class="title mt-3 text-lg sm:text-[1.375rem]">
-    <a href={`/recipes/${slug}`} class="decoration-1 underline-offset-4 group-hover/card:underline after:absolute after:inset-0">{title}</a>
+    <a href={url(`/recipes/${slug}`)} class="decoration-1 underline-offset-4 group-hover/card:underline after:absolute after:inset-0">{title}</a>
   </h2>
   <p data-match hidden class="mt-1 text-sm data-ready:font-semibold data-ready:text-accent"></p>
   <p class="mt-1 text-sm text-muted tabular-nums">

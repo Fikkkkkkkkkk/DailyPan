@@ -1,5 +1,6 @@
 /** "You've cooked this" labels on every page, and the next dish to try on Home. */
 import { cooked, cookLog } from '../lib/slug-lists';
+import { url } from '../lib/url';
 
 const labels = document.querySelectorAll<HTMLElement>('[data-cooked]');
 const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
@@ -32,7 +33,7 @@ function render(): void {
   next.hidden = !card;
   if (!card) return;
   const slug = card.dataset['card'] ?? '';
-  link.href = `/recipes/${slug}`;
+  link.href = url(`/recipes/${slug}`);
   link.textContent = card.querySelector('h2')?.textContent?.trim() ?? '';
   facts.textContent = [card.querySelector('[data-time]'), card.querySelector('[data-facts]')].map((el) => el?.textContent?.trim()).join(', ');
   const src = card.dataset['image'] ?? '';

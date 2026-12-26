@@ -1,0 +1,96 @@
+{
+  "title": "Kimchi Fried Rice",
+  "slug": "kimchi-fried-rice",
+  "region": "East Asian",
+  "cuisine": "Korean",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kimchi_fried_rice.jpg/960px-Kimchi_fried_rice.jpg",
+  "imageCredit": {
+    "author": "Sharon Ang",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg"
+  },
+  "prepMinutes": 5,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "eggs",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "kimchi, chopped",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "kimchi juice, from the jar",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "cooked rice, cold",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "gochujang (Korean chilli paste)",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 2,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the eggs in half the vegetable oil until the whites are set, then move them to a plate.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Heat the remaining vegetable oil over medium-high heat. Fry the kimchi until it darkens at the edges.",
+      "timerSeconds": 240,
+      "beginnerTip": "Older, sourer kimchi is best here. Frying mellows it."
+    },
+    {
+      "instruction": "Stir in the gochujang and soy sauce.",
+      "timerSeconds": 30,
+      "beginnerTip": "Brands vary a lot in heat. Start with half if you are not sure."
+    },
+    {
+      "instruction": "Add the rice and kimchi juice. Stir-fry, pressing out lumps, until the rice is evenly red and steaming hot.",
+      "timerSeconds": 240,
+      "beginnerTip": "Cool leftover rice within an hour of cooking, keep it in the fridge and use it within a day."
+    },
+    {
+      "instruction": "Drizzle in the sesame oil, then top with the eggs and spring onions."
+    }
+  ]
+}

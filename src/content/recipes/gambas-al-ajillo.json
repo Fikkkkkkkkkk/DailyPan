@@ -1,0 +1,82 @@
+{
+  "title": "Garlic Prawns (Gambas al Ajillo)",
+  "slug": "gambas-al-ajillo",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/ze8uwg1763196123.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 6,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "raw peeled king prawns",
+      "amount": 12,
+      "unit": ""
+    },
+    {
+      "name": "garlic, thinly sliced",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "olive oil",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "dried red chillies",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Pat the prawns dry with kitchen paper and season with salt.",
+      "beginnerTip": "Wet prawns make hot oil spit. Thaw frozen ones in the fridge first."
+    },
+    {
+      "instruction": "Warm the oil, garlic and chillies in a frying pan over medium heat until the garlic starts to turn golden.",
+      "timerSeconds": 180,
+      "beginnerTip": "Stay with the pan. Garlic goes from golden to burnt in seconds."
+    },
+    {
+      "instruction": "Add the prawns in one layer and cook, turning once, until pink all the way through.",
+      "timerSeconds": 180,
+      "beginnerTip": "A cooked prawn curls into a C shape. A tight O means it is overcooked."
+    },
+    {
+      "instruction": "Scatter with the parsley and serve straight away with bread for the garlicky oil.",
+      "beginnerTip": "The pan and oil stay very hot, so let them settle before you dip."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53144"
+  }
+}

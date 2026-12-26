@@ -1,0 +1,127 @@
+{
+  "title": "Spaghetti Bolognese",
+  "slug": "spaghetti-bolognese",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/sutysw1468247559.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 45,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "beef",
+    "tomatoes",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "onions, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "lean beef mince",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "mushrooms, sliced",
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "name": "dried oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "beef stock",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "tomato purée",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spaghetti",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "Parmesan, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pan over medium heat and soften the onions.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Turn up the heat, add the garlic and beef mince and fry until no pink is left.",
+      "timerSeconds": 360,
+      "beginnerTip": "Break up lumps with a wooden spoon. Let the mince sit now and then so it browns."
+    },
+    {
+      "instruction": "Stir in the mushrooms and oregano.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Add the tomatoes, stock, tomato purée and Worcestershire sauce. Bring to a boil, then cover and simmer, stirring now and then.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Still watery at the end? Take the lid off for the last few minutes."
+    },
+    {
+      "instruction": "Boil the spaghetti in salted water following the packet, then drain it.",
+      "timerSeconds": 600,
+      "beginnerTip": "Start it when the sauce has about fifteen minutes left."
+    },
+    {
+      "instruction": "Season the sauce with salt and pepper, toss it with the spaghetti and serve with Parmesan.",
+      "beginnerTip": "Freeze leftover sauce in portions. It keeps for three months."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52770"
+  }
+}

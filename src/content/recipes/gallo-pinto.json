@@ -1,0 +1,121 @@
+{
+  "title": "Gallo Pinto (Costa Rican Rice & Beans)",
+  "slug": "gallo-pinto",
+  "region": "Western",
+  "cuisine": "Costa Rican",
+  "image": "https://www.themealdb.com/images/media/meals/ytogg31784397116.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "beans",
+    "eggs",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "black beans (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cooked rice, cold",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "small onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "ground cumin",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "red pepper, diced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "lime wedges, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat half the oil in a large pan over medium-high heat. Cook the onion and red pepper until soft.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Stir in the garlic and cumin until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the beans and Worcestershire sauce and cook until most of the liquid has gone.",
+      "timerSeconds": 180,
+      "beginnerTip": "Costa Ricans use Salsa Lizano, a mild brown sauce. Worcestershire sauce is the closest easy swap."
+    },
+    {
+      "instruction": "Tip in the rice and stir until steaming hot throughout.",
+      "timerSeconds": 300,
+      "beginnerTip": "Leave it still for the last minute if you like crispy bits. Cool leftover rice within an hour, chill it and use it within a day."
+    },
+    {
+      "instruction": "Stir in the coriander and season with salt and pepper, then divide between plates."
+    },
+    {
+      "instruction": "Fry the eggs in the remaining oil until the whites are set. Serve on the rice with lime.",
+      "timerSeconds": 180
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53541"
+  }
+}

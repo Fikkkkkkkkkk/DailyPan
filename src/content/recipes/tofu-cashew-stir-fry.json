@@ -1,0 +1,109 @@
+{
+  "title": "Tofu, Greens & Cashew Stir-Fry",
+  "slug": "tofu-cashew-stir-fry",
+  "region": "East Asian",
+  "cuisine": "Chinese-style",
+  "image": "https://www.themealdb.com/images/media/meals/minfsc1763766806.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 12,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "garlic",
+    "chilli",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "head of broccoli, cut into small florets",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, sliced",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 1,
+      "unit": "bunch"
+    },
+    {
+      "name": "frozen edamame",
+      "amount": 140,
+      "unit": "g"
+    },
+    {
+      "name": "pak choi, leaves separated",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "marinated tofu, cubed",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "hoisin sauce",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "roasted cashew nuts",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "carrot, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a wok or large pan over high heat. Stir-fry the broccoli and carrot until almost tender.",
+      "timerSeconds": 300,
+      "beginnerTip": "Add a splash of water if they start to catch. The steam helps them cook."
+    },
+    {
+      "instruction": "Add the garlic and chilli.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Toss in the spring onions, edamame, pak choi and tofu. Stir-fry until the leaves wilt and the edamame is hot.",
+      "timerSeconds": 240,
+      "beginnerTip": "Only plain tofu in the shop? Press it dry with kitchen paper and fry it on its own first."
+    },
+    {
+      "instruction": "Stir in the hoisin sauce, soy sauce and cashew nuts until everything is glossy.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Serve straight away, with rice or noodles if you like."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53240"
+  }
+}

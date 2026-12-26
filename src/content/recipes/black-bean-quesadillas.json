@@ -1,0 +1,89 @@
+{
+  "title": "Cheese & Black Bean Quesadillas",
+  "slug": "black-bean-quesadillas",
+  "region": "Western",
+  "cuisine": "Mexican",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Quesadilla_2.jpg/960px-Quesadilla_2.jpg",
+  "imageCredit": {
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Quesadilla_2.jpg"
+  },
+  "prepMinutes": 5,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "flour tortillas",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "Cheddar, grated",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "black beans (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "ground cumin",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "salsa, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "soured cream, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mash the beans roughly with the cumin.",
+      "beginnerTip": "Mashed beans act like glue and stay inside the tortilla."
+    },
+    {
+      "instruction": "Spread the beans over one side of each tortilla. Top with the Cheddar and spring onions, then fold.",
+      "beginnerTip": "Go easy on the filling, or it spills out when you turn it."
+    },
+    {
+      "instruction": "Heat a dry frying pan over medium heat. Cook two quesadillas until golden underneath.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Turn them over and cook until crisp and the cheese has melted.",
+      "timerSeconds": 180,
+      "beginnerTip": "Browning too fast? Lower the heat so the cheese has time to melt."
+    },
+    {
+      "instruction": "Repeat with the other two.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Cut into wedges and serve with salsa and soured cream."
+    }
+  ]
+}

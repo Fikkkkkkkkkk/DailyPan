@@ -17,7 +17,7 @@ const SAME: Record<string, string> = {
   carrot: 'carrots', potato: 'potatoes', leek: 'leeks', lemon: 'lemons', lime: 'limes', avocado: 'avocados', aubergine: 'aubergines',
   'fresh ginger': 'ginger', 'ginger juice': 'ginger', 'fresh coriander': 'coriander', 'basil leaves': 'basil', 'sage leaves': 'sage',
   'tarragon leaves': 'tarragon', 'red chilli': 'red chillies', 'green chilli': 'green chillies', 'head of broccoli': 'broccoli',
-  'baby spinach': 'spinach', 'cabbage': 'cabbage', 'butter beans': 'tinned butter beans', 'knobs of butter': 'butter',
+  'baby spinach': 'spinach', 'cabbage': 'cabbage', 'butter beans': 'tinned butter beans', 'knobs of butter': 'butter', 'butter or ghee': 'butter',
   'ground black pepper': 'black pepper', pepper: 'black pepper', 'chilli flakes': 'chilli flakes', 'red chilli flakes': 'chilli flakes',
   'smoked paprika': 'smoked paprika', 'sweet smoked paprika': 'smoked paprika', harissa: 'harissa paste', cornflour: 'cornflour',
   oil: 'vegetable oil', 'olive or vegetable oil': 'vegetable oil', 'peanut or vegetable oil': 'vegetable oil',
@@ -27,7 +27,7 @@ const SAME: Record<string, string> = {
   'chicken thigh': 'boneless chicken thighs', bacon: 'bacon', 'bacon or pancetta': 'bacon', 'hot chicken stock': 'chicken stock',
   'hot vegetable stock': 'vegetable stock', 'vegetable stock cube': 'vegetable stock cubes', 'udon noodles': 'udon noodles',
   'ready-to-use udon noodles': 'udon noodles', 'pecorino or Parmesan': 'Parmesan', 'beef fillet or sirloin': 'beef steak',
-  'beef sirloin': 'beef steak', 'sirloin steak': 'beef steak', 'Thai basil or basil leaves': 'Thai basil',
+  'beef sirloin': 'beef steak', 'chicken stock or dashi': 'chicken stock', 'beef stock or dashi': 'beef stock', 'sirloin steak': 'beef steak', 'Thai basil or basil leaves': 'Thai basil',
 };
 /** Shops sell whole ones, so chopped amounts become a rough count: [unit to buy, how many per spoon or cup]. */
 const WHOLE: Record<string, { unit: string; per: Record<string, number> }> = {
@@ -40,11 +40,11 @@ const TAP_WATER = new Set(['water', 'boiling water']);
 
 /** First match wins. Anything unmatched is a tin, sauce or jar. */
 const AISLE_RULES: [RegExp, Aisle][] = [
-  [/^tinned|stock|sauce|passata|purée|coconut|peanut butter|olives|paste|salsa|mustard|\bbeans in\b|treacle|syrup|honey|vinegar|mirin|sake|sherry|kecap/i, 'Tins, sauces and jars'],
-  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|apricots|dried chillies/i, 'Spices, oils and baking'],
-  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|couscous|bread|breads|tortillas|grains)\b/i, 'Rice, pasta and bread'],
-  [/chicken|beef|pork|bacon|sausages|chorizo|pudding|prawns|salmon|fish/i, 'Meat and fish'],
-  [/eggs|butter$|milk|cream|crème|yogurt|cheese|cheddar|feta|parmesan|mozzarella|paneer|tofu/i, 'Dairy and eggs'],
+  [/^tinned|stock|sauce|passata|purée|coconut|peanut butter|olives|paste|salsa|mustard|\bbeans in\b|treacle|syrup|honey|vinegar|mirin|sake|sherry|kecap|\bwine$|capers|sun-dried|kimchi|gochujang|pickled/i, 'Tins, sauces and jars'],
+  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|cashew|apricots|dried (red )?chillies|peppercorns|dried thyme/i, 'Spices, oils and baking'],
+  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|fettuccine|couscous|lentils|bread|breads|tortillas|grains)\b/i, 'Rice, pasta and bread'],
+  [/chicken|beef|pork|bacon|sausages|chorizo|pudding|prawns|salmon|fish|sea bass/i, 'Meat and fish'],
+  [/eggs|butter$|milk|cream|crème|yogurt|cheese|cheddar|feta|parmesan|mozzarella|gruyère|paneer|tofu/i, 'Dairy and eggs'],
   [/./, 'Fruit and vegetables'],
 ];
 
@@ -117,7 +117,7 @@ const CUTS = new Set(['fillet', 'thigh', 'breast', 'drumstick', 'steak', 'sirloi
 /** One word in the method that stands for several ingredients. */
 const GROUPS: Record<string, RegExp> = {
   season: /^(salt|(ground )?black pepper|pepper)$/, salted: /^salt$/, herb: /basil|coriander|parsley|chives|tarragon/,
-  spice: /cumin|masala|turmeric|chilli powder/, pasta: /spaghetti|penne|linguine|pasta\)/, cheese: /Parmesan|Stilton|Cheddar/,
+  spice: /cumin|masala|turmeric|chilli powder/, pasta: /spaghetti|penne|linguine|fettuccine|pasta\)/, cheese: /Parmesan|Stilton|Cheddar|Gruyère/,
   toast: /^bread/, beef: /^beef (?!stock)|sirloin/, vegetable: /vegetables?( mix)?$/, beansprout: /^bean sprouts/,
 };
 const PORTION = /^(half|third|quarter|remaining|rest|last|most|some|little|knob)$/;
@@ -199,18 +199,18 @@ export function inOrderOfUse(recipe: Pick<RecipeData, 'ingredients' | 'steps'>):
 
 /**
  * What people ask to leave out. Sauces and stocks count too: oyster sauce is seafood, and most
- * Worcestershire sauces and Thai curry pastes contain fish or shrimp.
+ * Worcestershire sauces, Thai curry pastes and kimchi contain fish or shrimp.
  */
 const CONTAINS: Record<string, RegExp> = {
   pork: /pork|bacon|pancetta|chorizo|black pudding/i,
   beef: /beef|sirloin|steak/i,
   chicken: /chicken/i,
-  seafood: /prawn|shrimp|salmon|fish|tuna|pilchard|oyster|worcestershire|thai (red|green) curry paste/i,
+  seafood: /prawn|shrimp|salmon|fish|tuna|pilchard|sea bass|dashi|kimchi|oyster|worcestershire|thai (red|green) curry paste/i,
   eggs: /\beggs?\b|egg yolk/i,
-  dairy: /\bmilk\b|butter\b|cheese|cheddar|parmesan|pecorino|mozzarella|feta|paneer|yogurt|soured cream|crème|stilton|naan/i,
+  dairy: /\bmilk\b|butter\b|cheese|cheddar|parmesan|pecorino|mozzarella|feta|paneer|yogurt|\bcream\b|ghee|gruyère|crème|stilton|naan/i,
   nuts: /\b(peanut|cashew|almond|walnut|hazelnut|pistachio)s?\b/i,
 };
-const NOT_DAIRY = /coconut milk|peanut butter|butter beans/i;
+const NOT_DAIRY = /coconut (milk|cream)|peanut butter|butter beans/i;
 export const LEAVE_OUT = Object.keys(CONTAINS);
 
 export function contains({ ingredients }: Pick<RecipeData, 'ingredients'>): string[] {

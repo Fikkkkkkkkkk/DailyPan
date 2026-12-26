@@ -1,0 +1,103 @@
+{
+  "title": "Oyakodon (Chicken & Egg Rice Bowl)",
+  "slug": "oyakodon",
+  "region": "East Asian",
+  "cuisine": "Japanese",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Oyakodon_003.jpg/960px-Oyakodon_003.jpg",
+  "imageCredit": {
+    "author": "Ocdp",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg"
+  },
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "eggs",
+    "rice",
+    "onion",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "Japanese short-grain rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "boneless chicken thighs, cut into bite-size pieces",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "onion, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "chicken stock or dashi",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "mirin",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "spring onion, sliced",
+      "amount": 1,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the rice in a rice cooker or pot.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Any plain rice works. Short-grain rice is stickier and easier to pick up with chopsticks."
+    },
+    {
+      "instruction": "Beat the eggs lightly with a fork.",
+      "beginnerTip": "Stop while you can still see streaks of white and yellow. That gives the soft, marbled look."
+    },
+    {
+      "instruction": "Simmer the stock, soy sauce, mirin, sugar and onion in a wide pan until the onion softens.",
+      "timerSeconds": 240,
+      "beginnerTip": "Start this when the rice has about fifteen minutes left."
+    },
+    {
+      "instruction": "Add the chicken and simmer, turning the pieces, until cooked through with no pink.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Pour the eggs evenly over the top, cover and cook on low until set.",
+      "timerSeconds": 180,
+      "beginnerTip": "Restaurants serve it runny. Cooking the egg until set is safer unless you know your eggs are safe to eat soft."
+    },
+    {
+      "instruction": "Slide everything over bowls of rice, sauce included, and scatter with spring onion."
+    }
+  ]
+}

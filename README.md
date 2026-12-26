@@ -7,7 +7,7 @@ DailyPan is a fast, mobile-first recipe site for young adults learning to cook. 
 ## Features
 
 - **Cook with what you have:** choose the ingredients in your kitchen. The dishes you're closest to making come first, with what's still missing.
-- **Find something to cook:** search 58 recipes, filter by time, equipment and cuisine, or leave out meat, seafood, eggs, dairy or nuts.
+- **Find something to cook:** search 81 recipes, filter by time, equipment and cuisine, or leave out meat, seafood, eggs, dairy or nuts.
 - **Any number of servings:** from 1 to 20, in metric or US units.
 - **Cooking words explained:** tap an underlined word such as "simmer" to see what it means.
 - **Amounts in every step:** no scrolling back to the ingredient list halfway through.
@@ -44,12 +44,11 @@ The build is plain static files, so it can be hosted on any static host.
 
 [Astro](https://astro.build), TypeScript and [Tailwind CSS](https://tailwindcss.com).
 
-- [DESIGN.md](DESIGN.md) covers the visual and interaction design.
-- [CLAUDE.md](CLAUDE.md) covers the code structure, recipe schema and conventions.
+[DESIGN.md](DESIGN.md) covers the visual and interaction design.
 
 ## Adding a recipe
 
-Add a JSON file to `src/content/recipes/`, using an existing one as a template. The build checks it against the schema and points out anything missing.
+Add a JSON file to `src/content/recipes/`, using an existing one as a template. The build checks it against the [recipe schema](src/lib/recipe-schema.ts) and points out anything missing.
 
 ## Credits
 

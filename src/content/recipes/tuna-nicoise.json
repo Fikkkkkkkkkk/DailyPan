@@ -1,0 +1,104 @@
+{
+  "title": "Tuna Niçoise Salad",
+  "slug": "tuna-nicoise",
+  "region": "Western",
+  "cuisine": "French",
+  "image": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [],
+  "stapleIngredients": [
+    "potatoes",
+    "eggs",
+    "seafood",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "baby potatoes, halved",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "red wine vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "capers",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sun-dried tomatoes, chopped",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "red onion, thinly sliced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "baby spinach",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "tinned tuna, drained",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan)."
+    },
+    {
+      "instruction": "Toss the potatoes with a third of the oil on a baking tray and season with salt and pepper. Roast, stirring halfway, until golden.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Spread them out cut side down. That side gets the crispest."
+    },
+    {
+      "instruction": "Lower the eggs into a small pan of boiling water and simmer until hard-boiled.",
+      "timerSeconds": 540,
+      "beginnerTip": "Start them when the potatoes have about ten minutes left."
+    },
+    {
+      "instruction": "Cool the eggs under cold running water, then peel and halve them."
+    },
+    {
+      "instruction": "Whisk the vinegar, capers, tomatoes and the remaining oil in a large bowl."
+    },
+    {
+      "instruction": "Add the red onion, spinach, tuna and hot potatoes and toss gently. Top with the eggs.",
+      "beginnerTip": "Warm potatoes soak up the dressing much better than cold ones."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52852"
+  }
+}

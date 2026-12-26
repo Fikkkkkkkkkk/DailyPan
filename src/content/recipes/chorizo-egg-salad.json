@@ -1,0 +1,102 @@
+{
+  "title": "Warm Chorizo & Egg Salad",
+  "slug": "chorizo-egg-salad",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/v8eaed1763257313.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "eggs",
+    "pork",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "baby potatoes, halved",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "green beans, trimmed",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "chorizo, sliced",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, sliced",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "sherry vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil the potatoes in a large pan of salted water.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Lower in the eggs with a spoon and keep boiling.",
+      "timerSeconds": 300,
+      "beginnerTip": "One pan cooks everything here, so watch the timers."
+    },
+    {
+      "instruction": "Add the green beans to the same pan. Boil until the potatoes are tender, then drain everything and cool the eggs under cold running water.",
+      "timerSeconds": 180,
+      "beginnerTip": "Push a knife into the biggest potato. It should slide in easily."
+    },
+    {
+      "instruction": "Fry the chorizo in a dry frying pan until crisp at the edges, then lift it out and leave the red oil behind.",
+      "timerSeconds": 180,
+      "beginnerTip": "No oil needed. Chorizo makes plenty of its own."
+    },
+    {
+      "instruction": "Cook the garlic gently in that oil.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Take the pan off the heat and stir in the vinegar and parsley. Toss with the potatoes, beans and chorizo and season with salt and pepper."
+    },
+    {
+      "instruction": "Peel the eggs, cut them into wedges and put them on top."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53157"
+  }
+}
