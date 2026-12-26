@@ -1,0 +1,103 @@
+{
+  "title": "Thai Prawn Curry",
+  "slug": "thai-prawn-curry",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/qqlwv91763501559.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "tomatoes",
+    "onion",
+    "rice",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "ginger, grated",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "Thai red curry paste",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "coconut cream",
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "name": "raw peeled prawns, defrosted",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful",
+      "optional": true
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Heat the oil in a saucepan over medium heat. Cook the onion and ginger until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Stir in the curry paste until it smells fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Curry pastes vary a lot. If yours is new to you, start with half and add more at the end."
+    },
+    {
+      "instruction": "Add the tomatoes and coconut cream. Bring to a boil, then simmer.",
+      "timerSeconds": 300,
+      "beginnerTip": "Too thick? Loosen it with a splash of hot water."
+    },
+    {
+      "instruction": "Add the prawns and simmer until they are pink all over and firm.",
+      "timerSeconds": 300,
+      "beginnerTip": "Large prawns may need a few minutes more. Any grey means they are not ready."
+    },
+    {
+      "instruction": "Scatter with coriander and serve with the rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53205"
+  }
+}

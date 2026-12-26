@@ -65,7 +65,7 @@ function renderStrip(): void {
       button = document.createElement('button');
       button.type = 'button';
       button.className =
-        'min-h-11 shrink-0 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-leaf data-[status=done]:bg-leaf data-[status=done]:text-white';
+        'min-h-11 shrink-0 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-accent data-[status=done]:bg-accent data-[status=done]:text-white';
       strip.append(button);
     }
     button.dataset['gotoStep'] = String(timer.step);

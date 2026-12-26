@@ -1,0 +1,93 @@
+{
+  "title": "French Omelette with Herbs & Cheese",
+  "slug": "french-omelette",
+  "region": "Western",
+  "cuisine": "French",
+  "image": "https://www.themealdb.com/images/media/meals/yvpuuy1511797244.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 5,
+  "servings": 1,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "eggs",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "small knobs of butter",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "Parmesan, finely grated",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "tarragon leaves, chopped",
+      "amount": 3,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chives, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Gruyère or Cheddar, grated",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Beat the eggs lightly with the Parmesan, a little salt and pepper.",
+      "beginnerTip": "Get the herbs and cheese ready too. The cooking takes about two minutes."
+    },
+    {
+      "instruction": "Melt one knob of butter in a small non-stick frying pan over medium heat until it bubbles.",
+      "timerSeconds": 60,
+      "beginnerTip": "If the butter turns brown, the pan is too hot. Wipe it out and start again."
+    },
+    {
+      "instruction": "Pour in the eggs. Draw the edges into the middle a few times so the runny egg fills the gaps.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Stop while the top is still soft and moist. Scatter over the herbs and Gruyère.",
+      "beginnerTip": "It keeps cooking on the plate. Cook it until fully set if you are pregnant or unwell."
+    },
+    {
+      "instruction": "Fold it over, slide it onto a plate and rub the top with the remaining butter."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52915"
+  }
+}

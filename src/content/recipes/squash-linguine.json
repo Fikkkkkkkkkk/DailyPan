@@ -1,0 +1,83 @@
+{
+  "title": "Squash Linguine with Crispy Sage",
+  "slug": "squash-linguine",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/wxswxy1511452625.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 50,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "pasta",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "butternut squash, peeled and cubed",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, peeled",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "linguine",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "sage leaves",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan)."
+    },
+    {
+      "instruction": "Toss the squash and garlic with most of the oil on a baking tray. Roast until soft.",
+      "timerSeconds": 2100,
+      "beginnerTip": "Ready-chopped or frozen squash saves the hardest part."
+    },
+    {
+      "instruction": "Cook the linguine in salted boiling water for the last part of the roasting. Save two mugs of the water before draining.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Blend or mash the squash and garlic with enough pasta water to make a smooth sauce. Season well.",
+      "beginnerTip": "No blender? A fork and some patience gives a chunkier sauce that is just as good."
+    },
+    {
+      "instruction": "Fry the sage in the remaining oil in a large pan until crisp, then lift it onto kitchen paper.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Tip the pasta and sauce into the pan and warm through. Top with the sage.",
+      "timerSeconds": 120
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52866"
+  }
+}

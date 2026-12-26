@@ -1,0 +1,80 @@
+{
+  "title": "Thai Beef Stir-Fry",
+  "slug": "thai-beef-stir-fry",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/kyuxew1763479470.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "rice",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "beef steak, cut into thin strips",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "red chilli, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "oyster sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "basil leaves",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Heat a wok or large frying pan until very hot, then swirl in the oil.",
+      "timerSeconds": 120,
+      "beginnerTip": "Have everything sliced and next to the stove first. This is over in five minutes."
+    },
+    {
+      "instruction": "Add the beef and chilli. Stir-fry until the beef is lightly browned.",
+      "timerSeconds": 180,
+      "beginnerTip": "Dry the beef with kitchen paper first, so it browns and does not stew."
+    },
+    {
+      "instruction": "Pour in the oyster sauce and toss until it is hot and coats the meat.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Stir in the basil off the heat and serve with the rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53199"
+  }
+}

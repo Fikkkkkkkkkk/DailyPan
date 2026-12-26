@@ -1,0 +1,124 @@
+{
+  "title": "Beef Stroganoff",
+  "slug": "beef-stroganoff",
+  "region": "Western",
+  "cuisine": "Russian",
+  "image": "https://www.themealdb.com/images/media/meals/svprys1511176755.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "butter",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "mushrooms, sliced",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "beef fillet or sirloin, cut into thin strips",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "plain flour",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "crème fraîche",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "English mustard",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "beef stock",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large frying pan over medium heat. Cook the onion until completely soft.",
+      "timerSeconds": 720,
+      "beginnerTip": "Add a splash of water if it starts to stick."
+    },
+    {
+      "instruction": "Add the garlic.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Melt in the butter, add the mushrooms and cook until soft. Tip everything onto a plate.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Toss the beef in the flour with a big pinch of salt and pepper.",
+      "beginnerTip": "The flour helps the beef brown and thickens the sauce later."
+    },
+    {
+      "instruction": "Fry the beef over high heat until well browned, adding a little more oil if the pan is dry.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Whisk the crème fraîche, mustard and stock together."
+    },
+    {
+      "instruction": "Return the onion and mushrooms to the pan, pour in the sauce and simmer gently.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Scatter with parsley and serve with rice, pasta or mashed potato."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52834"
+  }
+}

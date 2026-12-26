@@ -1,26 +1,74 @@
 ---
-import type { Step } from '../lib/recipe-schema';
-import { formatClock } from '../lib/format';
+import type { Ingredient, Step } from '../lib/recipe-schema';
+import { formatClock, formatMinutes, formatQuantity } from '../lib/format';
+import type { Part } from '../lib/glossary';
+import { baseName } from '../lib/ingredients';
 
 interface Props {
   step: Step;
   number: number;
+  /** What goes in at this step. `part` means only some of the listed amount. */
+  uses: { ingredient: Ingredient; part: boolean }[];
+  /** The instruction, split by src/lib/glossary.ts. */
+  parts: Part[];
 }
-const { step, number } = Astro.props;
-const [verb = '', ...rest] = step.instruction.split(' ');
+const { step, number, uses, parts } = Astro.props;
+const formatTimer = (seconds: number): string => (seconds % 60 ? `${formatClock(seconds)} min` : formatMinutes(seconds / 60));
 ---
 
 <li
   data-step={number}
   tabindex="-1"
   aria-label={`Step ${number}`}
-  class="group flex gap-4 border-b border-line py-6 outline-none last:border-0 cooking:hidden cooking:border-0 cooking:py-0 cooking:data-current:block"
+  class="group flex gap-4 border-t border-line py-6 outline-none sm:gap-6 cooking:hidden cooking:border-0 cooking:py-0 cooking:data-current:block print:break-inside-avoid print:py-3"
 >
-  <span aria-hidden="true" class="w-6 shrink-0 text-lg leading-relaxed font-bold tabular-nums cooking:hidden">{number}</span>
-  <div class="min-w-0 flex-1 space-y-4 cooking:space-y-6">
-    <p class="text-lg leading-relaxed cooking:text-2xl cooking:leading-snug cooking:font-medium cooking:text-pretty lg:cooking:text-[2rem] lg:cooking:leading-snug">
-      <strong class="font-bold">{verb}</strong>{` ${rest.join(' ')}`}
+  <span aria-hidden="true" class="w-7 shrink-0 font-serif text-[1.75rem] leading-8 text-accent tabular-nums sm:w-9 cooking:hidden">{number}</span>
+  <div class="min-w-0 flex-1 space-y-4 cooking:space-y-6 print:space-y-1">
+    <p class="text-lg leading-relaxed cooking:font-serif cooking:text-[1.625rem] cooking:leading-snug cooking:text-pretty lg:cooking:text-4xl lg:cooking:leading-snug">
+      {
+        parts.map((part, index) => {
+          if (part.kind === 'temperature') return <span data-celsius={part.celsius}>{part.text}</span>;
+          if (part.kind === 'term')
+            return (
+              <button
+                type="button"
+                popovertarget={`word-${number}-${index}`}
+                aria-label={`${part.text}: what does this mean?`}
+                class:list={['cursor-help underline decoration-muted decoration-dotted decoration-1 underline-offset-4 hover:text-accent print:no-underline', index === 0 && 'font-semibold']}
+              >{part.text}</button>
+            );
+          // The first word is the action to take.
+          const [verb = '', ...rest] = index === 0 ? part.text.split(' ') : [''];
+          return index === 0 ? <><strong class="font-semibold">{verb}</strong>{rest.length ? ` ${rest.join(' ')}` : ''}</> : part.text;
+        })
+      }
     </p>
+    {
+      parts.map((part, index) => part.kind === 'term' && (
+        <div popover id={`word-${number}-${index}`} class="sheet">
+          <p class="title text-2xl">{part.term}</p>
+          <p class="mt-2 text-lg leading-relaxed">{part.meaning}</p>
+          <button type="button" popovertarget={`word-${number}-${index}`} popovertargetaction="hide" class="btn-accent mt-5 w-full">Got it</button>
+        </div>
+      ))
+    }
+    {
+      uses.length > 0 && (
+        <ul aria-label={`Ingredients for step ${number}`} class="flex flex-wrap gap-x-5 gap-y-1 text-muted cooking:text-lg print:hidden">
+          {uses.map(({ ingredient: { name, amount, unit }, part }) => (
+            <li class="leading-snug">
+              {amount !== null && (
+                <>
+                  {part && 'some of '}
+                  <span data-amount={amount} data-unit={unit} class="font-semibold text-ink tabular-nums">{formatQuantity(amount, unit)}</span>{' '}
+                </>
+              )}
+              {name.includes(' tin)') ? name.replace(/,.*$/, '') : baseName(name)}
+            </li>
+          ))}
+        </ul>
+      )
+    }
     {
       step.beginnerTip && (
         <p class="leading-relaxed text-muted cooking:max-w-prose cooking:text-lg">
@@ -28,24 +76,26 @@ const [verb = '', ...rest] = step.instruction.split(' ');
         </p>
       )
     }
+    {/* Paper has no timer, and the method leaves the time to it. */}
+    {step.timerSeconds && <p class="hidden font-semibold print:block">Time: {formatTimer(step.timerSeconds)}</p>}
     {
       step.timerSeconds && (
-        <div data-timer={step.timerSeconds} data-timer-step={number} class="flex flex-wrap items-center gap-2 cooking:flex-col cooking:pt-2 lg:cooking:items-start">
+        <div data-timer={step.timerSeconds} data-timer-step={number} class="flex flex-wrap items-center gap-2 print:hidden cooking:flex-col cooking:pt-2 lg:cooking:items-start">
           <button
             type="button"
             data-timer-toggle
             data-status="idle"
             aria-label={`Start step ${number} timer, ${formatClock(step.timerSeconds)} left`}
-            class="group/timer relative inline-flex min-h-11 items-center gap-2 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-leaf data-[status=done]:bg-leaf data-[status=done]:text-white data-[status=running]:border-ink data-[status=running]:bg-ink data-[status=running]:text-white cooking:size-52 cooking:flex-col cooking:justify-center cooking:gap-1 cooking:rounded-full cooking:border-0 cooking:px-0 cooking:hover:bg-wash cooking:data-[status=done]:bg-leaf cooking:data-[status=running]:bg-white cooking:data-[status=running]:text-ink"
+            class="group/timer relative inline-flex min-h-11 items-center gap-2 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-accent data-[status=done]:bg-accent data-[status=done]:text-white data-[status=running]:border-ink data-[status=running]:bg-ink data-[status=running]:text-white cooking:size-52 cooking:flex-col cooking:justify-center cooking:gap-1 cooking:rounded-full cooking:border-0 cooking:px-0 cooking:hover:bg-wash cooking:data-[status=running]:bg-white cooking:data-[status=running]:text-ink cooking:data-[status=done]:bg-accent"
           >
             <svg viewBox="0 0 24 24" class="size-5 fill-none stroke-current stroke-[1.75] group-data-[status=running]/timer:animate-pulse motion-reduce:animate-none! cooking:hidden" aria-hidden="true">
               <circle cx="12" cy="13.5" r="7.5" />
               <path d="M12 9.5v4l2.5 1.5M9.5 2.5h5" stroke-linecap="round" />
             </svg>
             {/* Cook Mode's countdown ring. src/scripts/timers.ts sets --spent from 0 to 1. */}
-            <svg viewBox="0 0 100 100" class="absolute inset-0 hidden -rotate-90 fill-none stroke-[3] group-data-[status=done]/timer:hidden! cooking:block" aria-hidden="true">
-              <circle cx="50" cy="50" r="48" class="stroke-line" />
-              <circle cx="50" cy="50" r="48" class="stroke-accent" pathLength="100" stroke-dasharray="101" style="stroke-dashoffset: calc(var(--spent, 0) * 101)" />
+            <svg viewBox="0 0 100 100" class="absolute inset-0 hidden -rotate-90 fill-none stroke-[4] group-data-[status=done]/timer:hidden! cooking:block" aria-hidden="true">
+              <circle cx="50" cy="50" r="46" class="stroke-line" />
+              <circle cx="50" cy="50" r="46" class="stroke-accent" pathLength="100" stroke-dasharray="101" style="stroke-dashoffset: calc(var(--spent, 0) * 101)" />
             </svg>
             <span data-timer-label class="cooking:text-[2.75rem] cooking:leading-none cooking:font-semibold cooking:tracking-tight">{formatClock(step.timerSeconds)}</span>
             <span data-timer-action class="hidden font-medium cooking:block">Start</span>

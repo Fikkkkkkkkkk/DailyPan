@@ -1,0 +1,128 @@
+{
+  "title": "Easy Spanish Chicken",
+  "slug": "easy-spanish-chicken",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/pqulvm1763282839.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "tomatoes",
+    "onion",
+    "garlic",
+    "beans"
+  ],
+  "ingredients": [
+    {
+      "name": "extra virgin olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chorizo, sliced",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "red pepper, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "yellow pepper, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "sweet smoked paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "green olives, pitted",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "butter beans (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "bone-in chicken thighs",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan).",
+      "beginnerTip": "Use a pan that can go in the oven. If yours has a plastic handle, move everything to an oven dish before baking."
+    },
+    {
+      "instruction": "Heat the oil in a large ovenproof pan over medium heat. Cook the onion, chorizo and peppers with a pinch of salt until soft.",
+      "timerSeconds": 900,
+      "beginnerTip": "The chorizo turns the oil red. That is where much of the flavour comes from."
+    },
+    {
+      "instruction": "Add the paprika and garlic and cook until fragrant.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Tip in the tomatoes, olives and butter beans. Stir and season.",
+      "beginnerTip": "Go easy on the salt. The chorizo and olives are already salty."
+    },
+    {
+      "instruction": "Nestle in the chicken thighs, skin side up, and season the tops.",
+      "beginnerTip": "Keep the skin above the sauce so it turns crisp."
+    },
+    {
+      "instruction": "Bake until the skin is crisp and the chicken is cooked through.",
+      "timerSeconds": 2400,
+      "beginnerTip": "Pierce the thickest thigh. The juices should run clear, not pink."
+    },
+    {
+      "instruction": "Scatter with the parsley and serve with bread or rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53143"
+  }
+}

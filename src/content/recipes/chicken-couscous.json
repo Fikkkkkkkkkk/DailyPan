@@ -1,0 +1,105 @@
+{
+  "title": "One-Pan Chicken Couscous",
+  "slug": "chicken-couscous",
+  "region": "Mediterranean",
+  "cuisine": "Moroccan",
+  "image": "https://www.themealdb.com/images/media/meals/qxytrx1511304021.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 3,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "onion",
+    "beans",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chicken breast, cut into chunks",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "ginger, grated",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "harissa paste",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "dried apricots",
+      "amount": 10,
+      "unit": ""
+    },
+    {
+      "name": "tinned chickpeas, drained",
+      "amount": 220,
+      "unit": "g"
+    },
+    {
+      "name": "couscous",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "hot chicken stock",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large frying pan over medium heat. Cook the onion until it starts to soften.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Add the chicken and fry until golden and cooked through.",
+      "timerSeconds": 540,
+      "beginnerTip": "Cut the biggest piece in half to check. No pink means it is done."
+    },
+    {
+      "instruction": "Stir in the ginger and harissa.",
+      "timerSeconds": 60,
+      "beginnerTip": "Harissa can be hot. Use half if you are not sure."
+    },
+    {
+      "instruction": "Tip in the apricots, chickpeas and couscous, pour over the hot stock and stir once."
+    },
+    {
+      "instruction": "Take the pan off the heat, cover tightly and leave it alone.",
+      "timerSeconds": 300,
+      "beginnerTip": "No lid? A baking tray or foil works."
+    },
+    {
+      "instruction": "Fluff the couscous with a fork and scatter with coriander.",
+      "beginnerTip": "Still a bit hard? Add a splash of hot water and cover it again for two minutes."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52850"
+  }
+}

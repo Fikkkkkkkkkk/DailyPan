@@ -1,0 +1,119 @@
+{
+  "title": "Matar Paneer",
+  "slug": "matar-paneer",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://www.themealdb.com/images/media/meals/xxpqsy1511452222.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "cheese",
+    "tomatoes",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "sunflower oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "paneer, cubed",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "thumb-sized piece of ginger, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "turmeric",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "green chilli, finely sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "large tomatoes, chopped",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "frozen peas",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "naan breads, to serve",
+      "amount": 2,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "ground coriander",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "fresh coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a frying pan over medium-high heat. Fry the paneer until brown on each side, then move it to a plate.",
+      "timerSeconds": 300,
+      "beginnerTip": "It browns faster than you expect, so stay with it."
+    },
+    {
+      "instruction": "Add the ginger, chilli, cumin, turmeric and ground coriander to the pan.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Tip in the tomatoes and mash them with the back of a spoon. Simmer until saucy.",
+      "timerSeconds": 360,
+      "beginnerTip": "Tomatoes not very juicy? Add a splash of water."
+    },
+    {
+      "instruction": "Stir in the peas and a good pinch of salt.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Return the paneer, sprinkle in the garam masala and warm through.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Scatter with fresh coriander and serve with naan."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52865"
+  }
+}

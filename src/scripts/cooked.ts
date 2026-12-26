@@ -1,5 +1,5 @@
 /** "You've cooked this" labels on every page, and the next dish to try on Home. */
-import { cooked } from '../lib/slug-lists';
+import { cooked, cookLog } from '../lib/slug-lists';
 
 const labels = document.querySelectorAll<HTMLElement>('[data-cooked]');
 const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
@@ -9,9 +9,18 @@ const link = document.querySelector<HTMLAnchorElement>('[data-next-link]');
 const image = document.querySelector<HTMLImageElement>('[data-next-image]');
 const facts = document.querySelector<HTMLElement>('[data-next-facts]');
 
+const day = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
+
 function render(): void {
   const slugs = new Set(cooked.get());
-  for (const label of labels) label.hidden = !slugs.has(label.dataset['cooked'] ?? '');
+  for (const label of labels) {
+    const slug = label.dataset['cooked'] ?? '';
+    label.hidden = !slugs.has(slug);
+    const times = cookLog.get(slug);
+    const last = times.at(-1);
+    const text = label.querySelector('[data-cooked-text]');
+    if (text && last) text.textContent = `Cooked ${times.length === 1 ? 'once' : `${times.length} times`}, last on ${day.format(last)}`;
+  }
   if (!next || !message || !link || !image || !facts) return;
 
   const count = cards.filter((card) => slugs.has(card.dataset['card'] ?? '')).length;
@@ -25,7 +34,7 @@ function render(): void {
   const slug = card.dataset['card'] ?? '';
   link.href = `/recipes/${slug}`;
   link.textContent = card.querySelector('h2')?.textContent?.trim() ?? '';
-  facts.textContent = card.querySelector('[data-facts]')?.textContent?.trim() ?? '';
+  facts.textContent = [card.querySelector('[data-time]'), card.querySelector('[data-facts]')].map((el) => el?.textContent?.trim()).join(', ');
   const src = card.dataset['image'] ?? '';
   if (image.src !== src) image.src = src;
   message.textContent =
@@ -33,4 +42,5 @@ function render(): void {
 }
 
 cooked.onChange(render);
+cookLog.onChange(render);
 render();

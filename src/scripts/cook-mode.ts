@@ -1,4 +1,4 @@
-import { cooked } from '../lib/slug-lists';
+import { cooked, cookLog } from '../lib/slug-lists';
 
 /** Shows the recipe's own step cards one at a time. Styling hangs off <html data-cooking>. */
 const root = document.documentElement;
@@ -98,6 +98,7 @@ let cookedBefore = false;
 function finish(): void {
   cookedBefore = cooked.get().includes(slug);
   cooked.set(slug, true);
+  cookLog.add(slug);
   const count = cooked.get().length;
   if (doneCount) {
     doneCount.textContent =
@@ -122,6 +123,7 @@ nextButton?.addEventListener('click', () => {
   finish();
 });
 document.querySelector('[data-cook-undo]')?.addEventListener('click', () => {
+  cookLog.undo(slug);
   if (!cookedBefore) cooked.set(slug, false);
   leave();
 });

@@ -1,0 +1,72 @@
+{
+  "title": "Tortang Talong (Aubergine Omelette)",
+  "slug": "tortang-talong",
+  "region": "Southeast Asian",
+  "cuisine": "Filipino",
+  "image": "https://www.themealdb.com/images/media/meals/va668f1683209318.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "eggs"
+  ],
+  "ingredients": [
+    {
+      "name": "long thin aubergines",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 4,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Prick the aubergines all over with a fork and put them on a baking tray.",
+      "beginnerTip": "The holes let steam out, so they do not burst."
+    },
+    {
+      "instruction": "Grill under high heat, turning once or twice, until the skin is black and the inside is soft.",
+      "timerSeconds": 900,
+      "beginnerTip": "Black skin is right here. It peels off and leaves a smoky taste."
+    },
+    {
+      "instruction": "Cool until you can touch them, then peel off the skin. Keep the stems on.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Flatten each aubergine with a fork."
+    },
+    {
+      "instruction": "Beat the eggs with the salt in a wide dish, then dip in the aubergines to coat both sides."
+    },
+    {
+      "instruction": "Heat the oil in a frying pan over medium heat. Fry the aubergines until golden underneath, spooning any spare egg on top.",
+      "timerSeconds": 240,
+      "beginnerTip": "Cook two at a time so there is room to turn them."
+    },
+    {
+      "instruction": "Turn and cook the other side until the egg is set.",
+      "timerSeconds": 240,
+      "beginnerTip": "Slide it onto a plate and flip it back into the pan if a spatula feels risky."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53075"
+  }
+}

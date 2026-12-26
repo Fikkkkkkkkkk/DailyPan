@@ -6,12 +6,18 @@ DailyPan is a fast, mobile-first recipe site for young adults learning to cook. 
 
 ## Features
 
-- **Find something to cook:** filter 34 recipes by region, gear or what's already in your kitchen, or search by name and ingredient.
-- **Portion scaling:** switch ingredient amounts between 1x, 2x and 3x, and tick items off as you prep.
+- **Cook with what you have:** choose the ingredients in your kitchen. The dishes you're closest to making come first, with what's still missing.
+- **Find something to cook:** search 58 recipes, filter by time, equipment and cuisine, or leave out meat, seafood, eggs, dairy or nuts.
+- **Any number of servings:** from 1 to 20, in metric or US units.
+- **Cooking words explained:** tap an underlined word such as "simmer" to see what it means.
+- **Amounts in every step:** no scrolling back to the ingredient list halfway through.
+- **Shopping list:** add several recipes and get one list, added up and sorted by aisle, to share or copy.
 - **Cook Mode:** one large step at a time, with big buttons and a screen that stays awake where the browser supports it.
 - **Step timers:** start, pause and reset, with a chime at the end. Several can run at once.
-- **Dishes you've cooked:** finish a recipe to mark it as cooked. The home page keeps count and suggests what to try next.
-- **Saved recipes:** bookmarks stay in your browser. Nothing is sent to a server.
+- **Dishes you've cooked:** finish a recipe to mark it as cooked. DailyPan keeps count and suggests what to try next.
+- **Notes:** write down what to change next time.
+- **Print:** recipes and the shopping list print cleanly.
+- **Saved recipes:** bookmarks, notes and your shopping list stay in your browser, and nothing is sent to a server. Download a copy to keep them safe or move them to another device.
 
 ## Getting started
 

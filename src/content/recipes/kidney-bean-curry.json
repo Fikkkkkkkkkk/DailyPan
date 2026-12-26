@@ -1,0 +1,116 @@
+{
+  "title": "Kidney Bean Curry",
+  "slug": "kidney-bean-curry",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://www.themealdb.com/images/media/meals/sywrsu1511463066.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 30,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "tomatoes",
+    "onion",
+    "garlic",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "thumb-sized piece of ginger, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "coriander, stalks and leaves chopped separately",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "garam masala",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "kidney beans in water (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "basmati rice, to serve",
+      "amount": 150,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Heat the oil in a large frying pan over medium-low heat. Cook the onion with a pinch of salt until soft and starting to colour.",
+      "timerSeconds": 480,
+      "beginnerTip": "Do not rush the onion. It gives the curry most of its sweetness."
+    },
+    {
+      "instruction": "Add the garlic, ginger and coriander stalks.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Stir in the cumin, paprika and garam masala until they smell toasted.",
+      "timerSeconds": 60,
+      "beginnerTip": "Spices burn quickly. Add a splash of water if they stick."
+    },
+    {
+      "instruction": "Tip in the tomatoes and the beans with their liquid. Bring to a boil, then simmer until thick.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Taste and add salt if it needs it. Top with the coriander leaves and serve with the rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52868"
+  }
+}

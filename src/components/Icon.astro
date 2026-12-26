@@ -1,0 +1,20 @@
+---
+const PATHS = {
+  recipes: 'M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5ZM20 5.5C20 4.7 19.3 4 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5Z',
+  bookmark: 'M6 4h12v16l-6-4.5L6 20Z',
+  list: 'M9.5 6H20M9.5 12H20M9.5 18H20M4 6l1 1 1.8-2M4 12l1 1 1.8-2M4 18l1 1 1.8-2',
+  clock: 'M12 7.5V12l3 2M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0Z',
+  search: 'm20 20-4.5-4.5M17.5 10.5a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z',
+  print: 'M7 9V4h10v5M7 17H4.5V9h15v8H17M7 14h10v6H7Z',
+  filters: 'M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4',
+};
+interface Props {
+  name: keyof typeof PATHS;
+  class?: string;
+}
+const { name, class: className = 'size-5' } = Astro.props;
+---
+
+<svg viewBox="0 0 24 24" class:list={['shrink-0 fill-none stroke-current stroke-[1.8]', className]} stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d={PATHS[name]}></path>
+</svg>

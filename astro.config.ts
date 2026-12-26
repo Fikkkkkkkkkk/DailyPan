@@ -5,20 +5,33 @@ export default defineConfig({
   output: 'static',
   devToolbar: { enabled: false }, // It covers the bottom buttons on phone sizes.
   vite: { plugins: [tailwindcss()] },
+  // Self-hosted; Astro generates metric-matched fallbacks so text doesn't shift.
   fonts: [
     {
-      // Self-hosted; Astro generates a metric-matched fallback so text doesn't shift.
       provider: fontProviders.local(),
-      name: 'Libre Franklin',
-      cssVariable: '--font-franklin',
+      name: 'Source Serif 4',
+      cssVariable: '--font-source-serif',
+      fallbacks: ['Georgia', 'serif'],
+      options: {
+        variants: [
+          {
+            src: ['./node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-opsz-normal.woff2'],
+            weight: '200 900',
+            style: 'normal',
+          },
+        ],
+      },
+    },
+    {
+      provider: fontProviders.local(),
+      name: 'Source Sans 3',
+      cssVariable: '--font-source-sans',
       fallbacks: ['system-ui', 'sans-serif'],
       options: {
         variants: [
           {
-            src: [
-              './node_modules/@fontsource-variable/libre-franklin/files/libre-franklin-latin-wght-normal.woff2',
-            ],
-            weight: '100 900',
+            src: ['./node_modules/@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2'],
+            weight: '200 900',
             style: 'normal',
           },
         ],

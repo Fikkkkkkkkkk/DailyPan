@@ -1,4 +1,6 @@
 ---
+import Icon from './Icon.astro';
+
 interface Props {
   slug: string;
   title: string;
@@ -12,9 +14,7 @@ const { slug, title, class: className } = Astro.props;
   data-bookmark={slug}
   aria-pressed="false"
   aria-label={`Save ${title}`}
-  class:list={['group grid size-11 shrink-0 place-items-center rounded-ui text-muted hover:text-ink aria-pressed:text-accent', className]}
+  class:list={['group grid size-11 shrink-0 place-items-center rounded-ui text-ink hover:text-accent aria-pressed:text-accent print:hidden', className]}
 >
-  <svg viewBox="0 0 24 24" class="size-5.5 fill-none stroke-current stroke-[1.75] group-aria-pressed:fill-current" aria-hidden="true">
-    <path d="M6 4h12v16l-6-4.5L6 20Z" stroke-linejoin="round"></path>
-  </svg>
+  <Icon name="bookmark" class="size-5.5 group-aria-pressed:fill-current" />
 </button>

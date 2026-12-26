@@ -1,0 +1,99 @@
+---
+import { getCollection } from 'astro:content';
+import Icon from '../components/Icon.astro';
+import UnitToggle from '../components/UnitToggle.astro';
+import Layout from '../layouts/Layout.astro';
+import { AISLES, type Aisle, type Quantity, shopItem } from '../lib/ingredients';
+
+// Every item any recipe needs ships hidden. src/scripts/shopping.ts reveals the ones to buy and adds up amounts.
+type Part = Quantity & { slug: string; optional?: true };
+
+const recipes = (await getCollection('recipes')).map(({ data }) => data).sort((a, b) => a.title.localeCompare(b.title));
+const aisles = new Map<Aisle, Map<string, Part[]>>(AISLES.map((aisle) => [aisle, new Map<string, Part[]>()]));
+for (const { slug, ingredients } of recipes) {
+  for (const ingredient of ingredients) {
+    const item = shopItem(ingredient);
+    if (!item) continue;
+    const parts = aisles.get(item.aisle);
+    const part: Part = { slug, amount: item.amount, unit: item.unit, ...(ingredient.optional && { optional: true }) };
+    parts?.set(item.label, [...(parts.get(item.label) ?? []), part]);
+  }
+}
+---
+
+<Layout title="Shopping list | DailyPan" description="One shopping list for all the recipes you want to cook, sorted by aisle.">
+  <div class="mx-auto min-h-[60dvh] max-w-page px-4 pt-6 sm:px-8 lg:pt-10">
+    <h1 class="title text-4xl lg:text-5xl">Shopping list</h1>
+
+    <div data-shop-full hidden class="mt-6 lg:grid lg:grid-cols-[22rem_minmax(0,1fr)] lg:gap-x-16">
+      <section aria-labelledby="planned" class="lg:sticky lg:top-26 lg:self-start">
+        <h2 id="planned" class="font-semibold">You're cooking</h2>
+        <ul class="mt-2">
+          {
+            recipes.map(({ slug, title, servings }) => (
+              <li data-planned={slug} data-title={title} data-servings={servings} hidden class="flex items-center gap-3 border-b border-line py-1">
+                <div class="min-w-0 flex-1 py-2 leading-snug">
+                  <a href={`/recipes/${slug}`} class="font-medium underline-offset-4 hover:underline">{title}</a>
+                  <p data-planned-serves class="text-sm text-muted tabular-nums" />
+                </div>
+                <button type="button" data-unplan={slug} aria-label={`Remove ${title}`} class="text-link shrink-0 px-2 text-sm print:hidden">Remove</button>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="mt-5 flex flex-wrap items-center gap-2 print:hidden">
+          <button type="button" data-shop-share class="btn-accent">Share list</button>
+          <button type="button" data-shop-print class="btn-outline">Print</button>
+          <button type="button" data-shop-clear class="btn-outline">Clear list</button>
+        </div>
+      </section>
+
+      <div class="max-lg:mt-10">
+        <div class="flex items-center justify-between gap-4">
+          <p data-shop-left role="status" class="font-semibold tabular-nums"></p>
+          <UnitToggle />
+        </div>
+        {
+          [...aisles].map(([aisle, items]) => (
+            <section data-aisle={aisle} hidden class="mt-6">
+              <h2 class="title border-b border-ink pb-2 text-2xl">{aisle}</h2>
+              <ul>
+                {[...items]
+                  .sort(([a], [b]) => a.localeCompare(b))
+                  .map(([label, parts]) => (
+                    <li data-item={label} data-parts={JSON.stringify(parts)} hidden class="border-b border-line print:break-inside-avoid print:has-checked:hidden">
+                      <label class="group flex min-h-13 items-center gap-3 py-2 leading-snug has-checked:text-muted">
+                        <input type="checkbox" class="size-5.5 shrink-0 accent-accent" />
+                        <span class="min-w-0 flex-1">
+                          <span class="block font-medium first-letter:uppercase group-has-checked:line-through">{label}</span>
+                          <span data-item-for class="block text-sm text-muted" />
+                        </span>
+                        <span data-item-amount class="max-w-[45%] text-right font-semibold tabular-nums group-has-checked:line-through" />
+                      </label>
+                    </li>
+                  ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+    </div>
+
+    <div data-shop-empty hidden class="mt-4 max-w-xl">
+      <p class="text-lg text-muted">
+        Open a recipe and choose Add to shopping list. Ingredients from all your recipes are added together and sorted by aisle.
+      </p>
+      <div class="mt-6 flex flex-wrap items-center gap-2">
+        <a href="/" class="btn-accent"><Icon name="recipes" /> Choose a recipe</a>
+        <button type="button" data-shop-undo hidden class="btn-outline">Undo clear</button>
+      </div>
+    </div>
+
+    <noscript><p class="mt-4">The shopping list needs JavaScript turned on.</p></noscript>
+  </div>
+</Layout>
+
+<script>
+  import '../scripts/units';
+  import '../scripts/shopping';
+</script>

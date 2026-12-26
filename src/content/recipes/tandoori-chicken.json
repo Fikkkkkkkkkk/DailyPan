@@ -1,0 +1,120 @@
+{
+  "title": "Tandoori Chicken",
+  "slug": "tandoori-chicken",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://www.themealdb.com/images/media/meals/qptpvt1487339892.jpg",
+  "prepMinutes": 80,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [],
+  "stapleIngredients": [
+    "chicken",
+    "onion",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "lemon, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "paprika",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "red onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "skinless chicken thighs",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Greek yogurt",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "thumb-sized piece of ginger, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "chilli powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "turmeric",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the lemon juice, paprika and red onion in a large dish."
+    },
+    {
+      "instruction": "Slash each thigh three times, turn it in the juice and leave to soak.",
+      "timerSeconds": 600,
+      "beginnerTip": "The cuts let the flavour in and help the chicken cook evenly."
+    },
+    {
+      "instruction": "Stir the yogurt, ginger, garlic, spices and a good pinch of salt together, then coat the chicken in it."
+    },
+    {
+      "instruction": "Cover and chill in the fridge.",
+      "timerSeconds": 3600,
+      "beginnerTip": "You can do this the night before and cook it straight from the fridge."
+    },
+    {
+      "instruction": "Heat the grill to high and put the chicken on a rack over a baking tray. Brush with the oil.",
+      "beginnerTip": "Line the tray with foil. It saves a lot of scrubbing."
+    },
+    {
+      "instruction": "Grill until charred at the edges.",
+      "timerSeconds": 540
+    },
+    {
+      "instruction": "Turn and grill the other side until cooked through.",
+      "timerSeconds": 540,
+      "beginnerTip": "Cut into the thickest part to check. The juices should be clear and the meat not pink."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52806"
+  }
+}

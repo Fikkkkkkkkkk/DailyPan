@@ -2,20 +2,25 @@
 
 /* Tokens from DESIGN.md. */
 @theme {
-  --color-ink: #1c1c1a;
-  --color-muted: #5c5c57;
-  --color-line: #dcdcd6;
-  --color-wash: #f4f4f1;
-  --color-accent: #b32d1a;
-  --color-accent-dark: #8f2213;
-  --color-leaf: #2c6a3d;
+  --color-ink: #1d1d1b;
+  --color-muted: #62625c;
+  --color-line: #e2e2dd;
+  --color-wash: #f5f5f3;
+  --color-accent: #24523d;
+  --color-accent-dark: #173a2a;
 
-  --radius-ui: 5px;
-  --container-page: 1360px;
+  /* Source Sans runs small, so text sizes are a little larger than usual. */
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+
+  --radius-ui: 3px;
+  --container-page: 1320px;
 }
 
 @theme inline {
-  --font-sans: var(--font-franklin);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-source-serif);
 }
 
 @layer base {
@@ -34,51 +39,26 @@
     touch-action: manipulation;
   }
 
-  :is(a, button, input, [tabindex]):focus-visible {
-    @apply outline-2 outline-offset-2 outline-ink;
+  :is(a, button, input, textarea, summary, [tabindex]):focus-visible {
+    @apply outline-2 outline-offset-2 outline-accent;
   }
+}
+
+/* Serif headings, set the way a cookbook or food magazine would. */
+@utility title {
+  @apply font-serif leading-[1.15] font-semibold tracking-[-0.012em] text-balance;
 }
 
 @utility chip {
-  @apply inline-flex min-h-11 shrink-0 items-center rounded-ui border border-line bg-white px-3.5 font-medium whitespace-nowrap hover:border-ink;
+  @apply inline-flex min-h-11 shrink-0 items-center justify-center rounded-ui border border-line bg-white px-4 whitespace-nowrap hover:border-ink;
 
   &[aria-pressed='true'] {
-    @apply border-ink bg-ink text-white;
-  }
-}
-
-/* A filter: a chip on phones, a tick-box row in the desktop sidebar. */
-@utility filter-option {
-  @apply chip;
-
-  @variant lg {
-    @apply w-full gap-3 rounded-none border-0 bg-transparent px-0 font-normal hover:underline hover:underline-offset-4;
-
-    &::before {
-      @apply size-4.5 shrink-0 rounded-[3px] border border-muted bg-white bg-center bg-no-repeat content-[''];
-    }
-
-    &[data-single]::before {
-      @apply rounded-full;
-    }
-
-    &[aria-pressed='true'] {
-      @apply bg-transparent font-semibold text-ink;
-
-      &::before {
-        @apply border-ink bg-ink;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='white' stroke-width='2.2'%3E%3Cpath d='m4 9.5 3.2 3.2L14 5.8'/%3E%3C/svg%3E");
-      }
-
-      &[data-single]::before {
-        background-image: radial-gradient(white 0 3px, transparent 3.5px);
-      }
-    }
+    @apply border-accent bg-accent text-white;
   }
 }
 
 @utility btn {
-  @apply inline-flex min-h-12 items-center justify-center rounded-ui px-6 font-semibold disabled:cursor-not-allowed disabled:opacity-40;
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-ui px-6 font-semibold disabled:cursor-not-allowed disabled:opacity-40;
 }
 
 @utility btn-accent {
@@ -87,6 +67,34 @@
 
 @utility btn-outline {
   @apply btn border border-line bg-white hover:border-ink;
+}
+
+@utility text-link {
+  @apply min-h-11 font-semibold text-accent underline underline-offset-4 hover:text-accent-dark;
+}
+
+/* An explanation of a cooking word: a sheet at the bottom on phones, a card in the middle on desktop. */
+@utility sheet {
+  @apply fixed inset-x-0 top-auto bottom-0 m-0 w-full max-w-none bg-white p-6 text-left text-ink sm:inset-0 sm:m-auto sm:h-fit sm:w-96 sm:rounded-ui;
+
+  &::backdrop {
+    background: rgb(29 29 27 / 0.45);
+  }
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  /* Body text comes out at about 10pt, so most recipes fit on one page. */
+  html {
+    font-size: 12px;
+  }
+
+  a {
+    text-decoration: none !important;
+  }
 }
 
 /*

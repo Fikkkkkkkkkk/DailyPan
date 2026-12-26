@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { getCollection } from 'astro:content';
 import { Font } from 'astro:assets';
+import Icon from '../components/Icon.astro';
 
 interface Props {
   title: string;
@@ -18,13 +19,12 @@ const {
 const slugs = (await getCollection('recipes')).map(({ data }) => data.slug).join(' ');
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const links = [
-  { href: '/', label: 'Recipes' },
-  { href: '/saved', label: 'Saved' },
-];
-const navs = [
-  { bar: 'top', class: tabs ? 'hidden sm:flex' : 'flex' },
-  ...(tabs ? [{ bar: 'bottom', class: 'flex sm:hidden' }] : []),
-];
+  { href: '/', label: 'Recipes', icon: 'recipes' },
+  { href: '/saved', label: 'Saved', icon: 'bookmark', count: 'saved' },
+  { href: '/shopping', label: 'Shopping list', icon: 'list', count: 'shopping' },
+] as const;
+const badge = 'grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1.5 text-xs font-bold text-white tabular-nums';
+const creditLink = 'underline underline-offset-4 hover:text-accent';
 ---
 
 <!doctype html>
@@ -36,57 +36,85 @@ const navs = [
     <meta name="description" content={description} />
     <title>{title}</title>
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <Font cssVariable="--font-franklin" preload />
+    <Font cssVariable="--font-source-serif" preload />
+    <Font cssVariable="--font-source-sans" preload />
   </head>
-  <body class="min-h-dvh bg-white font-sans text-base text-ink antialiased">
-    <a href="#main" class="sr-only z-50 rounded-lg bg-white px-4 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2 cooking:hidden">
+  <body class="flex min-h-dvh flex-col bg-white font-sans text-base text-ink antialiased" data-slugs={slugs}>
+    <a href="#main" class="sr-only z-50 rounded-ui bg-white px-4 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2 cooking:hidden">
       Skip to content
     </a>
-    {
-      navs.map((nav) => {
-        const list = links.map(({ href, label }) => (
-          <a
-            href={href}
-            aria-current={path === href ? 'page' : undefined}
-            class:list={[
-              'inline-flex min-h-12 items-center justify-center gap-2 border-y-2 border-transparent font-medium text-muted hover:text-ink aria-[current=page]:text-ink',
-              nav.bar === 'bottom' ? 'flex-1 aria-[current=page]:border-t-accent' : 'h-16 aria-[current=page]:border-b-accent',
-            ]}
-          >
-            {label}
-            {href === '/saved' && <span data-saved-count data-slugs={slugs} hidden class="font-semibold text-accent tabular-nums" />}
-          </a>
-        ));
-        return nav.bar === 'top' ? (
-          <header class="sticky top-0 z-30 border-b border-line bg-white cooking:hidden">
-            <div class="mx-auto flex h-16 max-w-page items-center justify-between px-4 sm:px-8">
-              <a href="/" class="flex min-h-11 items-center text-xl font-bold tracking-tight">DailyPan</a>
-              <nav aria-label="Main" class:list={['gap-7', nav.class]}>{list}</nav>
-            </div>
-          </header>
-        ) : (
-          <nav
-            aria-label="Main"
-            class:list={['fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white pb-[env(safe-area-inset-bottom)]', nav.class]}
-          >
-            {list}
-          </nav>
-        );
-      })
-    }
-    <main id="main">
+    {/* On Home, phones keep only the search in view: the logo row scrolls away. */}
+    <header class:list={['sticky top-0 z-30 border-b border-line bg-white cooking:hidden print:hidden', path === '/' && 'max-sm:-top-16']}>
+      <div class="mx-auto flex max-w-page flex-wrap items-center gap-x-6 px-4 sm:h-18 sm:flex-nowrap sm:px-8">
+        <a href="/" class="title flex h-16 items-center text-[1.75rem] font-bold">DailyPan</a>
+        {/* Filters as you type on Home; elsewhere Enter opens Home with the search. */}
+        <form
+          action="/"
+          role="search"
+          class:list={['relative sm:max-w-sm sm:flex-1', path === '/' ? 'max-sm:order-last max-sm:w-full max-sm:py-2' : 'max-sm:hidden']}
+        >
+          <Icon name="search" class="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" />
+          <input
+            type="search"
+            name="q"
+            data-search-input
+            aria-label="Search recipes or ingredients"
+            placeholder="Search recipes or ingredients"
+            autocomplete="off"
+            class="h-11 w-full rounded-ui border border-transparent bg-wash pr-4 pl-11 text-base placeholder:text-muted hover:border-line"
+          />
+        </form>
+        <nav aria-label="Main" class:list={['ml-auto gap-1 lg:gap-3', tabs ? 'hidden sm:flex' : 'flex']}>
+          {
+            links.map(({ href, label, icon, ...link }) => (
+              <a
+                href={href}
+                aria-current={path === href ? 'page' : undefined}
+                class="relative inline-flex min-h-11 min-w-11 items-center justify-center gap-2 px-3 underline-offset-[10px] hover:underline max-md:aria-[current=page]:text-accent md:aria-[current=page]:underline"
+              >
+                <Icon name={icon} class="size-5.5 md:hidden" />
+                <span data-label class="max-md:sr-only">{label}</span>
+                {'count' in link && <span data-count={link.count} hidden class:list={[badge, 'max-md:absolute max-md:-top-0.5 max-md:-right-0.5']} />}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+    <main id="main" class="flex-1">
       <slot />
     </main>
-    <footer class:list={['mt-16 border-t border-line cooking:hidden', tabs ? 'pb-14 sm:pb-0' : 'pb-20 sm:pb-0']}>
-      <p class="mx-auto max-w-page px-4 py-8 text-sm text-muted sm:px-8">
-        Recipes and photos from <a href="https://www.themealdb.com" rel="noopener" class="underline underline-offset-4 hover:text-ink">TheMealDB</a>{' '}
-        and <a href="https://commons.wikimedia.org" rel="noopener" class="underline underline-offset-4 hover:text-ink">Wikimedia Commons</a>.
-        Saved and cooked recipes stay in this browser.
-      </p>
+    <footer class:list={['mt-20 border-t border-line cooking:hidden print:hidden', tabs ? 'max-sm:pb-16' : 'max-sm:pb-20']}>
+      <div class="mx-auto max-w-page px-4 py-10 sm:px-8">
+        <p class="title text-xl">Free, with no account and no ads.</p>
+        <p class="mt-2 max-w-prose text-sm text-muted">
+          Your recipes, notes and shopping list stay in this browser, and you can <a href="/saved#keep" class={creditLink}>keep a copy</a>. Recipes and photos from
+          <a href="https://www.themealdb.com" rel="noopener" class={creditLink}>TheMealDB</a>
+          and <a href="https://commons.wikimedia.org" rel="noopener" class={creditLink}>Wikimedia Commons</a>.
+        </p>
+      </div>
     </footer>
+    {
+      tabs && (
+        <nav aria-label="Main" class="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] sm:hidden print:hidden">
+          {links.map(({ href, label, icon, ...link }) => (
+            <a
+              href={href}
+              aria-current={path === href ? 'page' : undefined}
+              class="relative flex min-h-15 flex-1 flex-col items-center justify-center gap-0.5 text-sm text-muted aria-[current=page]:font-semibold aria-[current=page]:text-accent"
+            >
+              <Icon name={icon} class="size-6" />
+              <span data-label>{label}</span>
+              {'count' in link && <span data-count={link.count} hidden class:list={[badge, 'absolute top-0.5 left-[calc(50%+0.75rem)] border border-white']} />}
+            </a>
+          ))}
+        </nav>
+      )
+    }
     <script>
       import '../scripts/bookmarks';
       import '../scripts/cooked';
+      import '../scripts/counts';
     </script>
   </body>
 </html>

@@ -1,0 +1,95 @@
+{
+  "title": "Spanish Tortilla",
+  "slug": "spanish-tortilla",
+  "region": "Mediterranean",
+  "cuisine": "Spanish",
+  "image": "https://www.themealdb.com/images/media/meals/quuxsx1511476154.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 60,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "eggs",
+    "potatoes",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "large onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "butter",
+      "amount": 25,
+      "unit": "g"
+    },
+    {
+      "name": "waxy potatoes, thinly sliced",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "eggs, beaten",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "olive oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil and butter in a non-stick frying pan over low heat. Cook the onion until soft but not brown.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Add the potatoes and a good pinch of salt. Cover and cook until soft, stirring now and then.",
+      "timerSeconds": 1200,
+      "beginnerTip": "Slice the potatoes evenly, about as thick as a coin, so they cook at the same speed."
+    },
+    {
+      "instruction": "Stir in the garlic, then pour in the eggs. Cover and cook gently until the edges are set and the middle wobbles slightly.",
+      "timerSeconds": 1080,
+      "beginnerTip": "Keep the heat low. High heat burns the base before the middle sets."
+    },
+    {
+      "instruction": "Slide the tortilla onto a large plate, cover with a second plate and turn the whole thing over.",
+      "beginnerTip": "Hold both plates firmly with a tea towel, and do it over the sink the first time."
+    },
+    {
+      "instruction": "Slide it back into the pan to finish the other side.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Rest it for a few minutes, scatter with parsley and cut into wedges.",
+      "beginnerTip": "It is just as good cold the next day."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52872"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "title": "Kung Po Prawns",
+  "slug": "kung-po-prawns",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/1525873040.jpg",
+  "prepMinutes": 20,
+  "cookMinutes": 10,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "garlic",
+    "soy sauce",
+    "rice",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "raw peeled king prawns",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tomato purée",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "cornflour",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "sunflower oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "unsalted peanuts",
+      "amount": 85,
+      "unit": "g"
+    },
+    {
+      "name": "large dried chillies",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "brown sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "tinned water chestnuts, drained",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "thumb-sized piece of ginger, grated",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "rice vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Mix the cornflour with half the soy sauce. Toss in the prawns and leave them.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Stir the vinegar, water, tomato purée, sugar and remaining soy sauce together for the sauce."
+    },
+    {
+      "instruction": "Heat half the oil in a wok over high heat. Fry the prawns until pink and golden in places, then tip them onto a plate.",
+      "timerSeconds": 120,
+      "beginnerTip": "Spread them out and leave them alone for a minute so they colour."
+    },
+    {
+      "instruction": "Heat the remaining oil. Stir-fry the peanuts, chillies and water chestnuts until the peanuts start to colour.",
+      "timerSeconds": 120,
+      "beginnerTip": "The dried chillies are for flavour. Leave them on the side of your plate."
+    },
+    {
+      "instruction": "Add the ginger and garlic.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Return the prawns with the sauce and simmer until it thickens. Serve with the rice.",
+      "timerSeconds": 120
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52946"
+  }
+}

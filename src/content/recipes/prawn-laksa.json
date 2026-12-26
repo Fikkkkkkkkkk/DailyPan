@@ -1,0 +1,108 @@
+{
+  "title": "Prawn Laksa Noodles",
+  "slug": "prawn-laksa",
+  "region": "Southeast Asian",
+  "cuisine": "Malaysian",
+  "image": "https://www.themealdb.com/images/media/meals/rvypwy1503069308.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "seafood",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red chilli, finely sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "Thai red curry paste",
+      "amount": 2.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable stock cube",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "rice noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "limes, one juiced and one cut into wedges",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "cooked peeled king prawns",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "coriander",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "boiling water",
+      "amount": 700,
+      "unit": "ml"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Dissolve the stock cube in the boiling water."
+    },
+    {
+      "instruction": "Heat the oil in a large saucepan over medium heat. Cook the chilli, then stir in the curry paste until fragrant.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Pour in the stock and coconut milk and bring to a boil. Stir in the fish sauce.",
+      "timerSeconds": 300,
+      "beginnerTip": "Fish sauce smells strong in the bottle but mellows in the soup."
+    },
+    {
+      "instruction": "Add the noodles and simmer until just soft.",
+      "timerSeconds": 240,
+      "beginnerTip": "Thick noodles take longer. Check the packet."
+    },
+    {
+      "instruction": "Stir in the lime juice and prawns and simmer until the prawns are steaming hot.",
+      "timerSeconds": 180,
+      "beginnerTip": "Using raw prawns? Cook them until they are pink and firm all the way through."
+    },
+    {
+      "instruction": "Ladle into bowls and top with coriander and lime wedges."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52821"
+  }
+}

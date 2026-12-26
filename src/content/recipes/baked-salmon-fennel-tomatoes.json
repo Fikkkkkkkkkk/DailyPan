@@ -1,0 +1,88 @@
+{
+  "title": "Baked Salmon with Fennel & Tomatoes",
+  "slug": "baked-salmon-fennel-tomatoes",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/1548772327.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [],
+  "stapleIngredients": [
+    "seafood",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "medium fennel bulbs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, zest and juice",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cherry tomatoes",
+      "amount": 175,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salmon fillets",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "black olives, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan) and bring a pan of salted water to a boil."
+    },
+    {
+      "instruction": "Trim the leafy tops off the fennel and save them. Cut the bulbs into wedges.",
+      "beginnerTip": "Leave the root end on, so the wedges hold together."
+    },
+    {
+      "instruction": "Boil the fennel until nearly tender, then drain well.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Spread the fennel and tomatoes in a shallow oven dish, drizzle with the oil and bake.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Nestle in the salmon, squeeze over the lemon juice and bake until it is just cooked.",
+      "timerSeconds": 900,
+      "beginnerTip": "It is ready when it flakes easily with a fork."
+    },
+    {
+      "instruction": "Chop the fennel tops, mix with the parsley and lemon zest, and scatter over with the olives."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52959"
+  }
+}

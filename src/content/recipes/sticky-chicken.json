@@ -1,0 +1,78 @@
+{
+  "title": "Sticky Honey Soy Chicken",
+  "slug": "sticky-chicken",
+  "region": "Western",
+  "cuisine": "Australian",
+  "image": "https://www.themealdb.com/images/media/meals/cj56fs1762340001.jpg",
+  "prepMinutes": 40,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "chicken",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken drumsticks",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "soy sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tomato purée",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "Dijon mustard",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cut three slashes in each drumstick.",
+      "beginnerTip": "The cuts let the sauce in and help the meat cook evenly."
+    },
+    {
+      "instruction": "Mix the soy sauce, honey, oil, tomato purée and mustard, then coat the chicken in it."
+    },
+    {
+      "instruction": "Cover and leave in the fridge.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Overnight is even better, if you plan ahead."
+    },
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan) and tip the chicken into a shallow roasting tray.",
+      "beginnerTip": "Line the tray with baking paper. Honey burns on and is hard to scrub off."
+    },
+    {
+      "instruction": "Roast, turning halfway, until sticky and cooked through.",
+      "timerSeconds": 2100,
+      "beginnerTip": "Pierce the thickest part. The juices should run clear, not pink."
+    },
+    {
+      "instruction": "Spoon the sauce from the tray over the chicken and serve."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53110"
+  }
+}

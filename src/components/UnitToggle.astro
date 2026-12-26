@@ -1,0 +1,16 @@
+---
+interface Props {
+  class?: string;
+}
+const { class: className } = Astro.props;
+---
+
+<div role="group" aria-label="Units" class:list={['flex print:hidden', className]}>
+  {
+    [['metric', 'g, ml'], ['us', 'oz, cups']].map(([value, label]) => (
+      <button type="button" data-units={value} aria-pressed={value === 'metric' ? 'true' : 'false'} class="chip -ml-px rounded-none px-3 first:ml-0 first:rounded-l-ui last:rounded-r-ui">
+        {label}
+      </button>
+    ))
+  }
+</div>

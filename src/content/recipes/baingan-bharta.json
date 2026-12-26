@@ -1,0 +1,103 @@
+{
+  "title": "Baingan Bharta (Smoky Aubergine)",
+  "slug": "baingan-bharta",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://www.themealdb.com/images/media/meals/urtpqw1487341253.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 45,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [],
+  "stapleIngredients": [
+    "tomatoes",
+    "onion",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "large aubergine",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "small onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomatoes, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "green chilli, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chilli powder",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Prick the aubergine all over with a fork and rub it with a little of the oil.",
+      "beginnerTip": "The holes let steam out, so it does not burst."
+    },
+    {
+      "instruction": "Grill under high heat, turning now and then, until the skin is black and a knife slides in easily.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Cool it a little, then peel off the skin and mash the flesh with a fork.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Heat the remaining oil in a frying pan over medium heat. Cook the onion until soft and golden.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Add the garlic and green chilli.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Stir in the tomatoes, chilli powder and a pinch of salt. Cook until the tomatoes break down.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Mix in the aubergine and cook until thick.",
+      "timerSeconds": 240,
+      "beginnerTip": "It is ready when oil starts to show at the edges of the pan."
+    },
+    {
+      "instruction": "Top with coriander and eat with flatbread or rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52807"
+  }
+}

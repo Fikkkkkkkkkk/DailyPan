@@ -1,0 +1,95 @@
+{
+  "title": "Mediterranean Pasta Salad",
+  "slug": "mediterranean-pasta-salad",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "tomatoes",
+    "cheese",
+    "seafood"
+  ],
+  "ingredients": [
+    {
+      "name": "mini mozzarella balls, drained",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "baby plum tomatoes, quartered",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "basil",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "farfalle (bow-tie pasta)",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "extra virgin olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "green olives, sliced",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "tinned tuna, drained",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a large pot of salted water to a boil.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Cook the pasta until tender with a little bite.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Put the tomatoes in a large bowl, tear in the basil and stir in a third of the oil."
+    },
+    {
+      "instruction": "Drain the pasta and rinse it under cold water until cool. Shake it dry.",
+      "beginnerTip": "Rinsing is only for cold pasta dishes. It stops the pasta cooking and sticking."
+    },
+    {
+      "instruction": "Toss in the pasta, olives, mozzarella and tuna."
+    },
+    {
+      "instruction": "Season with salt and pepper and pour over the remaining oil.",
+      "beginnerTip": "It tastes better after half an hour in the fridge, and keeps for a day in a sealed box."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52777"
+  }
+}

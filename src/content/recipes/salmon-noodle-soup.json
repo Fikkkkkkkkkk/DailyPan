@@ -1,0 +1,100 @@
+{
+  "title": "Salmon Noodle Soup",
+  "slug": "salmon-noodle-soup",
+  "region": "Southeast Asian",
+  "cuisine": "Vietnamese",
+  "image": "https://www.themealdb.com/images/media/meals/ikizdm1763760862.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "seafood",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "Thai red curry paste",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "rice noodles",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "shiitake mushrooms, sliced",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "baby corn or sweetcorn",
+      "amount": 125,
+      "unit": "g"
+    },
+    {
+      "name": "skinless salmon fillets, cut into chunks",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "limes, juiced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "bunch"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring the stock to a boil in a large pot, then stir in the curry paste.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the noodles and simmer until nearly soft.",
+      "timerSeconds": 360,
+      "beginnerTip": "Check your packet. Thin noodles need only a few minutes."
+    },
+    {
+      "instruction": "Add the mushrooms and corn.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Lower in the salmon and simmer gently until it flakes when pressed.",
+      "timerSeconds": 180,
+      "beginnerTip": "Try not to stir now, or the salmon breaks up."
+    },
+    {
+      "instruction": "Take the pot off the heat. Stir in the lime juice, soy sauce and sugar, then top with coriander.",
+      "beginnerTip": "Lime tastes fresher when it is added at the end."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53234"
+  }
+}

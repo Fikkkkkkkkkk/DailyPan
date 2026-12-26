@@ -1,0 +1,106 @@
+{
+  "title": "Pilchard Puttanesca",
+  "slug": "pilchard-puttanesca",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/vvtvtr1511180578.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "seafood",
+    "onion",
+    "garlic",
+    "chilli",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomato purée",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tinned pilchards in tomato sauce",
+      "amount": 425,
+      "unit": "g"
+    },
+    {
+      "name": "black olives, pitted",
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "name": "Parmesan, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a large pot of salted water to a boil.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Cook the spaghetti until tender with a little bite. Save a mug of the water before draining.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Heat the oil in a frying pan while the pasta cooks. Soften the onion, garlic and chilli.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Stir in the tomato purée.",
+      "timerSeconds": 60,
+      "beginnerTip": "Frying the purée for a minute takes away its raw taste."
+    },
+    {
+      "instruction": "Add the pilchards with their sauce and the olives. Break up the fish and warm it through.",
+      "timerSeconds": 240,
+      "beginnerTip": "Tinned sardines work too. The soft bones are safe to eat."
+    },
+    {
+      "instruction": "Toss in the spaghetti with a splash of its water. Serve with Parmesan."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52837"
+  }
+}

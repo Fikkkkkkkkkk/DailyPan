@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 
 /** Shared by the content collection and the seed script, so both enforce the same shape. */
-export const REGIONS = ['Southeast Asian', 'East Asian', 'Mediterranean', 'Western'] as const;
+export const REGIONS = ['Southeast Asian', 'East Asian', 'South Asian', 'Mediterranean', 'Western'] as const;
 export const EQUIPMENT = ['one-pan', 'rice-cooker', 'no-oven', 'pot'] as const;
 export const BUDGET_TIERS = ['$', '$$'] as const;
 

@@ -21,7 +21,7 @@ scripts/seed-recipes.ts   Fetches TheMealDB, merges curation, validates, writes 
 scripts/seed-data.ts      Curated metadata, steps, source corrections, handcrafted recipes
 src/content.config.ts     Collection definition
 src/content/recipes/      One JSON file per recipe
-src/lib/                  Schema, formatting and bookmark storage (no DOM queries)
+src/lib/                  Schema, formatting, ingredient matching and browser storage (no DOM queries)
 src/scripts/              Browser code, one file per feature
 src/components/, layouts/, pages/
 ```
@@ -44,9 +44,13 @@ To add a recipe, add a JSON file whose name matches its `slug`. To import one fr
 - Scripts find elements by `data-*` attributes, never by class. State lives in `aria-pressed`, `hidden` and `data-status`, and CSS styles from those.
 - Cook Mode restyles the same step cards through `<html data-cooking>` and the `cooking:` variant. Do not render a second copy of the steps: timers would lose their state. The desktop step list is navigation only.
 - Timers store an end time instead of counting ticks, so throttled background tabs stay accurate.
-- `localStorage` access goes through `src/lib/slug-lists.ts` (saved and cooked recipes).
-- Colours come from the theme tokens in `src/styles/global.css`. One accent, no textures or coloured cards: see `DESIGN.md`.
-- Phone layout is the default; `sm:` adds the card grid and top navigation, `lg:` the side-by-side columns. Check both when changing UI.
+- `localStorage` access goes through `src/lib/slug-lists.ts` (saved and cooked recipes, notes, units, shopping list). Add any new list worth keeping to `backupLists` there, so it is included in backups.
+- `src/lib/ingredients.ts` matches ingredients to steps and to shopping items from their wording. `npm test` fails if a recipe has an ingredient its steps never mention: name it in the step, or extend the rules there. After adding recipes, read the amounts under each step and the item names on `/shopping`.
+- Cooking words are explained in `src/lib/glossary.ts`, and `contains()` in `src/lib/ingredients.ts` decides what "Leave out" hides. Check both after adding recipes: a new meat, fish, dairy or nut ingredient may need adding.
+- Write oven temperatures as `180°C`, so they convert.
+- Hide screen-only controls with `print:hidden`.
+- Colours come from the theme tokens in `src/styles/global.css`. One accent, no textures: see `DESIGN.md`.
+- Phone layout is the default; `sm:` adds the top navigation, `lg:` the side-by-side columns. Check both when changing UI.
 - Tap targets are at least 44px. Toggles are real `<button>`s.
 - Files the seed script or tests import need explicit `.ts` import extensions, since Node runs them directly.
 

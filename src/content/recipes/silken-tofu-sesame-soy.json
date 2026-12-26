@@ -1,0 +1,64 @@
+{
+  "title": "Silken Tofu with Sesame Soy Sauce",
+  "slug": "silken-tofu-sesame-soy",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/j9nray1765657692.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 0,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "silken tofu",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Chinese sesame paste",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "sesame seeds",
+      "amount": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Drain the tofu and tip it gently onto a large plate.",
+      "beginnerTip": "Cut a small slit in the bottom of the tub first. Air gets in and the block slides out whole."
+    },
+    {
+      "instruction": "Slice it into slabs, then press gently sideways so they fan out."
+    },
+    {
+      "instruction": "Stir the sesame paste until smooth and drizzle it over with the soy sauce.",
+      "beginnerTip": "Too thick to pour? Loosen it with a little warm water. Tahini also works."
+    },
+    {
+      "instruction": "Scatter with the spring onion and sesame seeds. Eat cold, with rice if you want a bigger meal."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53369"
+  }
+}

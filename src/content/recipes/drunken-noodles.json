@@ -1,0 +1,112 @@
+{
+  "title": "Drunken Noodles (Pad Kee Mao)",
+  "slug": "drunken-noodles",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/2wx8cm1763373419.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 10,
+  "servings": 3,
+  "budgetTier": "$$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "noodles",
+    "beef",
+    "garlic",
+    "soy sauce",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "flat rice noodles",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "bird's-eye chillies, chopped",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "sirloin steak, thinly sliced",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "broccoli, in small florets",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "Thai basil or basil leaves",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "oyster sauce",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Soak or boil the noodles following the packet, then drain and rinse under cold water.",
+      "beginnerTip": "Stop while they are slightly firm. They cook more in the pan."
+    },
+    {
+      "instruction": "Mix the soy sauce, oyster sauce, fish sauce and sugar in a small bowl."
+    },
+    {
+      "instruction": "Heat the oil in a wok or large frying pan over high heat. Stir-fry the garlic and chillies until they just start to colour.",
+      "timerSeconds": 30,
+      "beginnerTip": "Bird's-eye chillies are very hot. Use one if you are unsure, and wash your hands after chopping."
+    },
+    {
+      "instruction": "Add the steak and stir-fry until it starts to brown.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the broccoli and keep stir-frying until bright green.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Add the noodles and most of the sauce. Toss until everything is steaming hot.",
+      "timerSeconds": 120,
+      "beginnerTip": "The sauce is salty. Taste before you add the rest."
+    },
+    {
+      "instruction": "Stir in the basil and serve straight away."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53193"
+  }
+}
