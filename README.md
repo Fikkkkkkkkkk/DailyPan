@@ -38,10 +38,12 @@ There are 100+ recipes from around the world. Many take 30 minutes or less, and 
 **Choosing a dish**
 - Search by dish or ingredient, and filter by time, equipment and cuisine.
 - Leave out pork, beef, chicken, seafood, eggs, dairy or nuts.
+- See whether a dish is halal, going by its ingredients. It's a guide, not a certificate.
 - Compare dishes by cost, from 1 to 5. It's a rough guide worked out from the ingredients.
 
 **Cooking**
 - Change the servings from 1 to 20, in metric or US units.
+- Switch between light and dark mode from any page.
 - Open How to measure to see what a tablespoon, cup or pinch is.
 - Tap an underlined word, such as "simmer", to see what it means.
 - Run several timers at once, with a chime when each one ends.

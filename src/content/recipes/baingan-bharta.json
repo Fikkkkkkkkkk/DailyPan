@@ -7,7 +7,10 @@
   "prepMinutes": 10,
   "cookMinutes": 45,
   "servings": 2,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "grill"
+  ],
   "stapleIngredients": [
     "tomatoes",
     "onion",

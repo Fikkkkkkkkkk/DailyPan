@@ -7,7 +7,11 @@
   "prepMinutes": 15,
   "cookMinutes": 30,
   "servings": 2,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "oven",
+    "baking-tray"
+  ],
   "stapleIngredients": [
     "pork",
     "onion",

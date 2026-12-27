@@ -8,7 +8,8 @@
   "cookMinutes": 60,
   "servings": 4,
   "equipment": [
-    "one-pan"
+    "pan",
+    "oven"
   ],
   "stapleIngredients": [
     "chicken",

@@ -87,7 +87,7 @@ const formatTimer = (seconds: number): string => (seconds % 60 ? `${formatClock(
             data-timer-toggle
             data-status="idle"
             aria-label={`Start step ${number} timer, ${formatClock(step.timerSeconds)} left`}
-            class="group/timer relative inline-flex min-h-11 items-center gap-2 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-accent data-[status=done]:bg-accent data-[status=done]:text-white data-[status=running]:border-ink data-[status=running]:bg-ink data-[status=running]:text-white cooking:size-52 cooking:flex-col cooking:justify-center cooking:gap-1 cooking:rounded-full cooking:border-0 cooking:px-0 cooking:hover:bg-wash cooking:data-[status=running]:bg-white cooking:data-[status=running]:text-ink cooking:data-[status=done]:bg-accent"
+            class="group/timer relative inline-flex min-h-11 items-center gap-2 rounded-ui border border-line px-3.5 font-semibold tabular-nums hover:border-ink data-[status=done]:border-accent data-[status=done]:bg-accent data-[status=done]:text-page data-[status=running]:border-ink data-[status=running]:bg-ink data-[status=running]:text-page cooking:size-52 cooking:flex-col cooking:justify-center cooking:gap-1 cooking:rounded-full cooking:border-0 cooking:px-0 cooking:hover:bg-wash cooking:data-[status=running]:bg-page cooking:data-[status=running]:text-ink cooking:data-[status=done]:bg-accent"
           >
             <svg viewBox="0 0 24 24" class="size-5 fill-none stroke-current stroke-[1.75] group-data-[status=running]/timer:animate-pulse motion-reduce:animate-none! cooking:hidden" aria-hidden="true">
               <circle cx="12" cy="13.5" r="7.5" />

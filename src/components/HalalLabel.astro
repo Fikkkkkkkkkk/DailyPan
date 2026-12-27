@@ -1,0 +1,15 @@
+---
+/** Words first: the icon and colour only repeat them. See src/lib/halal.ts. */
+import { HALAL_LABELS, type Halal } from '../lib/halal';
+import Icon from './Icon.astro';
+
+interface Props {
+  status: Halal;
+}
+const { status } = Astro.props;
+const ICONS = { yes: 'check', meat: 'meat', no: 'cross' } as const;
+---
+
+<span data-halal={status} class:list={['inline-flex items-center gap-1', status === 'no' ? 'text-muted' : 'text-accent']}>
+  <Icon name={ICONS[status]} class="size-4" />{HALAL_LABELS[status]}
+</span>

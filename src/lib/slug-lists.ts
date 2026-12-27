@@ -80,6 +80,14 @@ export const units = {
   set: (value: Units): void => unitChoice.replace([value]),
 };
 
+const themeChoice = slugList('theme');
+/** `undefined` until someone chooses, so the device decides. Layout.astro reads the same key before the first paint. */
+export const theme = {
+  onChange: themeChoice.onChange,
+  get: (): string | undefined => themeChoice.get()[0],
+  set: (value: 'light' | 'dark'): void => themeChoice.replace([value]),
+};
+
 const intro = slugList('intro-seen');
 /** Whether the how-to has been shown in this browser. */
 export const introSeen = {

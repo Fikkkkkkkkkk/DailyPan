@@ -7,7 +7,11 @@
   "prepMinutes": 20,
   "cookMinutes": 20,
   "servings": 3,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "oven",
+    "baking-tray"
+  ],
   "stapleIngredients": [
     "beans",
     "garlic",

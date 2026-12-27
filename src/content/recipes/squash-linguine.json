@@ -7,7 +7,13 @@
   "prepMinutes": 10,
   "cookMinutes": 50,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "pot",
+    "oven",
+    "baking-tray",
+    "blender"
+  ],
   "stapleIngredients": [
     "pasta",
     "garlic"

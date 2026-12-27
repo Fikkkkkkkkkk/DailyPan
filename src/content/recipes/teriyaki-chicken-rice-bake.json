@@ -8,7 +8,10 @@
   "cookMinutes": 70,
   "servings": 4,
   "equipment": [
-    "rice-cooker"
+    "pan",
+    "rice-cooker",
+    "oven",
+    "baking-dish"
   ],
   "stapleIngredients": [
     "chicken",

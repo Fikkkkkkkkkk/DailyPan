@@ -8,7 +8,8 @@
   "cookMinutes": 10,
   "servings": 3,
   "equipment": [
-    "no-oven"
+    "pan",
+    "pot"
   ],
   "stapleIngredients": [
     "noodles",

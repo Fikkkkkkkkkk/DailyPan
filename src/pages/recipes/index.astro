@@ -1,10 +1,12 @@
 ---
 import { getCollection } from 'astro:content';
 import CostScale from '../../components/CostScale.astro';
+import HalalLabel from '../../components/HalalLabel.astro';
 import FilterBar from '../../components/FilterBar.astro';
 import RecipeCard from '../../components/RecipeCard.astro';
 import Layout from '../../layouts/Layout.astro';
 import { cost } from '../../lib/cost';
+import { halal } from '../../lib/halal';
 import { url } from '../../lib/url';
 import { formatMinutes } from '../../lib/format';
 
@@ -32,7 +34,7 @@ const first = recipes.find(({ slug }) => slug === ladder[0]);
             </h2>
             <p class="flex flex-wrap gap-x-3 mt-1 text-muted tabular-nums sm:mt-3 sm:text-lg">
               <span data-next-facts>{formatMinutes(first.prepMinutes + first.cookMinutes)}</span>
-              <span data-next-cost><CostScale cost={cost(first)} /></span>
+              <span data-next-labels class="flex flex-wrap gap-x-3"><CostScale cost={cost(first)} /><HalalLabel status={halal(first).status} /></span>
             </p>
             <span aria-hidden="true" class="btn-accent mt-6 group-hover/next:bg-accent-dark max-md:hidden">View recipe</span>
           </div>

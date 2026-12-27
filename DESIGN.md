@@ -31,7 +31,7 @@ From public reviews and articles about Allrecipes, NYT Cooking, BBC Good Food, C
 - **Motion explains, then stops.** Everything finishes within a quarter of a second and nothing loops except a running timer. Pages cross-fade while the bars stay put, and a dish's photo grows from its card into its recipe. Cook Mode steps slide in from the side they are on. Word explanations, filters and the finish screen fade in. No bounces, scroll effects or staggered lists.
 
 ## 3. Colour
-Tokens live in `src/styles/global.css`.
+Tokens live in `src/styles/global.css`. The values below are for light mode. Dark mode swaps the same tokens there, so always use a token (`bg-page`, never `bg-white`). It follows the device until someone uses the button in the header. Print is always light.
 
 | Token | Value | Use |
 | --- | --- | --- |
@@ -67,14 +67,16 @@ Do not add a second accent.
 ### Recipes (`/recipes`)
 - Opens with one large photo of the suggested dish: a short series of beginner dishes, then the quickest one not yet cooked.
 - "What's in your kitchen?" Any chosen ingredient counts. Dishes missing the fewest main ingredients come first, and each card says what it still needs.
-- Total time, Leave out, equipment and cuisine open from one link, which shows how many are on.
-- Square photo cards with the name, time, equipment and cost below: two columns on phones, three on tablets, four on desktop.
+- Gear names only what a recipe uses, never what it does without. The Gear you have filter shows dishes that need nothing else.
+- Total time, Leave out, gear and cuisine open from one link, which shows how many are on.
+- Square photo cards with the name, time, equipment, cost and halal label below: two columns on phones, three on tablets, four on desktop.
 - Searching scrolls to the results.
 - Phones: recipes must show on the first screen, so the top photo is shallow and the ingredients are one row that scrolls sideways. Only the search field and tab bar stay fixed. Dishes come 12 at a time, with a Show more button.
 
 ### Recipe (`/recipes/[slug]`)
 - Name, facts, Start cooking, Save and Print beside a large photo. On phones the photo comes first.
 - Cost is five dollar signs: green up to the score, grey after it. It is a rough price per serving worked out from the ingredients, so never show it as a real price.
+- Every dish says Halal, Halal with halal meat, or Not halal, and the recipe page names the reason. It goes by the ingredient list, so never call it certified.
 - How to measure opens a sheet explaining only the measures that recipe uses.
 - Ingredients in order of use, with icons, units, servings, tick boxes and Add to shopping list. A listed recipe opens at the servings on the list, and changing them updates the list.
 - Steps bold their first verb and show the amounts they use. "Some of" marks an ingredient that is split between steps, and "(optional)" one that can be left out.

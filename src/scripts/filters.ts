@@ -53,13 +53,13 @@ function render(): void {
 
   for (const card of cards) {
     const { region, equipment, staples, minutes, search: text = '' } = card.dataset;
-    const gear = list(equipment);
+    const gear = list(equipment).filter((item) => isChip('gear', item));
     const contains = list(staples);
     const missing = contains.filter((item) => !state.have.has(item));
     const show =
       (!state.region || region === state.region) &&
       (!state.time || Number(minutes) <= Number(state.time)) &&
-      [...state.gear].every((item) => gear.includes(item)) &&
+      (!state.gear.size || gear.every((item) => state.gear.has(item))) &&
       !list(card.dataset['contains']).some((item) => state.without.has(item)) &&
       (!state.have.size || missing.length < contains.length) &&
       words.every((word) => text.includes(word));

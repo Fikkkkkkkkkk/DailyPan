@@ -7,7 +7,11 @@
   "prepMinutes": 15,
   "cookMinutes": 25,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "pot",
+    "oven",
+    "baking-tray"
+  ],
   "stapleIngredients": [
     "potatoes",
     "eggs",

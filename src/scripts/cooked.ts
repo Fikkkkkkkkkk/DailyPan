@@ -35,9 +35,9 @@ function render(): void {
   const slug = card.dataset['card'] ?? '';
   link.href = url(`/recipes/${slug}`);
   link.textContent = card.querySelector('h2')?.textContent?.trim() ?? '';
-  facts.textContent = [card.querySelector('[data-time]'), card.querySelector('[data-facts]')].map((el) => el?.textContent?.trim()).join(', ');
-  const price = card.querySelector('[data-cost]');
-  if (price) document.querySelector('[data-next-cost]')?.replaceChildren(price.cloneNode(true));
+  facts.textContent = [card.querySelector('[data-time]'), card.querySelector('[data-facts]')].map((el) => el?.textContent?.trim()).filter(Boolean).join(', ');
+  const nextLabels = [...card.querySelectorAll('[data-cost], [data-halal]')].map((el) => el.cloneNode(true));
+  document.querySelector('[data-next-labels]')?.replaceChildren(...nextLabels);
   const src = card.dataset['image'] ?? '';
   if (image.src !== src) image.src = src;
   message.textContent =

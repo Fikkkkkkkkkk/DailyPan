@@ -27,7 +27,7 @@ const links = [
   { href: url('/saved'), label: 'Saved', icon: 'bookmark', count: 'saved' },
   { href: url('/shopping'), label: 'Shopping list', icon: 'list', count: 'shopping' },
 ] as const;
-const badge = 'grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1.5 text-xs font-bold text-white tabular-nums';
+const badge = 'grid h-5 min-w-5 place-items-center rounded-full bg-accent px-1.5 text-xs font-bold text-page tabular-nums';
 const creditLink = 'underline underline-offset-4 hover:text-accent';
 ---
 
@@ -40,6 +40,18 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     <meta name="description" content={description} />
     <title>{title}</title>
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    {/* Light or dark, before the first paint so nothing flashes. src/scripts/theme.ts takes over from here. */}
+    <script is:inline>
+      {
+        let choice;
+        try {
+          choice = JSON.parse(localStorage.getItem('theme') ?? '[]')[0];
+        } catch {
+          // Storage blocked: go by the device.
+        }
+        document.documentElement.dataset.theme = choice ?? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      }
+    </script>
     {/* Turns on page transitions. Inline because browsers read it before the stylesheet arrives. */}
     <style is:inline>
       @media (prefers-reduced-motion: no-preference) {
@@ -77,14 +89,14 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     <Font cssVariable="--font-source-serif" preload />
     <Font cssVariable="--font-source-sans" preload />
   </head>
-  <body class="flex min-h-dvh flex-col bg-white font-sans text-base text-ink antialiased" data-slugs={slugs}>
-    <a href="#main" class="sr-only z-50 rounded-ui bg-white px-4 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2 cooking:hidden">
+  <body class="flex min-h-dvh flex-col bg-page font-sans text-base text-ink antialiased" data-slugs={slugs}>
+    <a href="#main" class="sr-only z-50 rounded-ui bg-page px-4 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2 cooking:hidden">
       Skip to content
     </a>
     {/* On the recipe list, phones keep only the search in view: the logo row scrolls away. */}
-    <header class:list={['sticky top-0 z-30 border-b border-line bg-white [view-transition-name:top-bar] cooking:hidden print:hidden', onBrowse && 'max-sm:-top-16']}>
-      <div class="mx-auto flex max-w-page flex-wrap items-center gap-x-6 px-4 sm:h-18 sm:flex-nowrap sm:px-8">
-        <a href={home} class="title flex h-16 items-center text-[1.75rem] font-bold">DailyPan</a>
+    <header class:list={['sticky top-0 z-30 border-b border-line bg-page [view-transition-name:top-bar] cooking:hidden print:hidden', onBrowse && 'max-sm:-top-16']}>
+      <div class="mx-auto flex max-w-page flex-wrap items-center px-4 sm:gap-x-6 sm:h-18 sm:flex-nowrap sm:px-8">
+        <a href={home} class="title flex h-16 items-center text-[1.75rem] font-bold max-[22.5rem]:text-2xl">DailyPan</a>
         {/* Filters as you type on the recipe list; elsewhere Enter opens the list with the search. */}
         <form
           action={browse}
@@ -102,13 +114,13 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
             class="h-11 w-full rounded-ui border border-transparent bg-wash pr-4 pl-11 text-base placeholder:text-muted hover:border-line"
           />
         </form>
-        <nav aria-label="Main" class:list={['ml-auto gap-1 lg:gap-3', tabs ? 'hidden sm:flex' : 'flex']}>
+        <nav aria-label="Main" class:list={['ml-auto sm:gap-1 lg:gap-3', tabs ? 'hidden sm:flex' : 'flex']}>
           {
             links.map(({ href, label, icon, ...link }) => (
               <a
                 href={href}
                 aria-current={path === href ? 'page' : undefined}
-                class="relative inline-flex min-h-11 min-w-11 items-center justify-center gap-2 px-3 underline-offset-[10px] hover:underline max-md:aria-[current=page]:text-accent md:aria-[current=page]:underline"
+                class="relative inline-flex min-h-11 min-w-11 items-center justify-center gap-2 underline-offset-[10px] sm:px-3 hover:underline max-md:aria-[current=page]:text-accent md:aria-[current=page]:underline"
               >
                 <Icon name={icon} class="size-5.5 md:hidden" />
                 <span data-label class="max-md:sr-only">{label}</span>
@@ -117,6 +129,10 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
             ))
           }
         </nav>
+        <button type="button" data-theme-toggle aria-pressed="false" aria-label="Dark mode" class:list={['grid size-11 shrink-0 place-items-center hover:text-accent sm:-ml-3', tabs && 'max-sm:ml-auto']}>
+          <Icon name="moon" class="size-5.5 dark:hidden" />
+          <Icon name="sun" class="size-5.5 not-dark:hidden" />
+        </button>
       </div>
     </header>
     <main id="main" class="flex-1">
@@ -134,7 +150,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     </footer>
     {
       tabs && (
-        <nav aria-label="Main" class="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white [view-transition-name:tab-bar] pb-[env(safe-area-inset-bottom)] sm:hidden print:hidden">
+        <nav aria-label="Main" class="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-page [view-transition-name:tab-bar] pb-[env(safe-area-inset-bottom)] sm:hidden print:hidden">
           {links.map(({ href, label, icon, ...link }) => (
             <a
               href={href}
@@ -143,7 +159,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
             >
               <Icon name={icon} class="size-6" />
               <span data-label>{label}</span>
-              {'count' in link && <span data-count={link.count} hidden class:list={[badge, 'absolute top-0.5 left-[calc(50%+0.75rem)] border border-white']} />}
+              {'count' in link && <span data-count={link.count} hidden class:list={[badge, 'absolute top-0.5 left-[calc(50%+0.75rem)] border border-page']} />}
             </a>
           ))}
         </nav>
@@ -153,6 +169,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
       import '../scripts/bookmarks';
       import '../scripts/cooked';
       import '../scripts/counts';
+      import '../scripts/theme';
     </script>
   </body>
 </html>

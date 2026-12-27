@@ -1,12 +1,14 @@
 ---
 import type { RecipeData } from '../lib/recipe-schema';
-import { formatMinutes, gearLabels } from '../lib/format';
+import { EQUIPMENT_LABELS, formatMinutes } from '../lib/format';
 import { contains } from '../lib/ingredients';
 import { thumbnail, url } from '../lib/url';
 import { cost } from '../lib/cost';
+import { halal } from '../lib/halal';
 import BookmarkButton from './BookmarkButton.astro';
 import CookedBadge from './CookedBadge.astro';
 import CostScale from './CostScale.astro';
+import HalalLabel from './HalalLabel.astro';
 
 interface Props {
   recipe: RecipeData;
@@ -20,6 +22,7 @@ const { slug, title, region, cuisine, equipment, stapleIngredients, ingredients 
 const searchText = [title, region, cuisine, ...stapleIngredients, ...ingredients.map((item) => item.name)]
   .join(' ')
   .toLowerCase();
+const gear = equipment.map((item) => EQUIPMENT_LABELS[item].toLowerCase()).join(', ');
 const minutes = recipe.prepMinutes + recipe.cookMinutes;
 ---
 
@@ -44,14 +47,15 @@ const minutes = recipe.prepMinutes + recipe.cookMinutes;
     decoding="async"
     class="aspect-square w-full rounded-ui bg-wash object-cover"
   />
-  <BookmarkButton slug={slug} title={title} class="absolute top-2 right-2 z-10 bg-white" />
+  <BookmarkButton slug={slug} title={title} class="absolute top-2 right-2 z-10 bg-page" />
   <h2 class="title mt-3 text-lg sm:text-[1.375rem]">
     <a href={url(`/recipes/${slug}`)} class="decoration-1 underline-offset-4 group-hover/card:underline after:absolute after:inset-0">{title}</a>
   </h2>
   <p data-match hidden class="mt-1 text-sm data-ready:font-semibold data-ready:text-accent"></p>
   <p class="mt-1 flex flex-wrap gap-x-3 text-sm text-muted tabular-nums">
-    <span><span data-time>{formatMinutes(minutes)}</span>, <span data-facts>{gearLabels(equipment).join(', ')}</span></span>
+    <span><span data-time>{formatMinutes(minutes)}</span>{equipment.length > 0 && ', '}<span data-facts>{gear}</span></span>
     <CostScale cost={cost(recipe)} />
+    <HalalLabel status={halal(recipe).status} />
   </p>
   <CookedBadge slug={slug} class="mt-1" />
 </li>

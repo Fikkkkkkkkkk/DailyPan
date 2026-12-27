@@ -7,7 +7,12 @@
   "prepMinutes": 15,
   "cookMinutes": 70,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "pot",
+    "oven",
+    "baking-dish"
+  ],
   "stapleIngredients": [
     "beef",
     "potatoes",

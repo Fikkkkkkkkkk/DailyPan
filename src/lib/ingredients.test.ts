@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { cost } from './cost.ts';
+import { halal } from './halal.ts';
 import { ingredientIcon } from './ingredient-icons.ts';
 import { addUp, contains, inOrderOfUse, shopItem, stepIngredients } from './ingredients.ts';
 import type { RecipeData } from './recipe-schema.ts';
@@ -62,6 +63,27 @@ test('every ingredient has an icon', () => {
   assert.equal(ingredientIcon('chicken stock'), 'jug');
   assert.equal(ingredientIcon('fish sauce'), 'bottle');
   assert.equal(ingredientIcon('flour tortillas'), 'flatbread');
+});
+
+test('lists the gear the steps use', () => {
+  const words = { oven: /\bheat the oven/i, grill: /\bgrill\b/i, blender: /\bblend\b/i, 'rice-cooker': /rice cooker|start the rice|cook the rice/i, pan: /\b(frying|wide|non-stick) pan\b|\bwok\b/i };
+  for (const { slug, equipment, steps } of recipes) {
+    const text = steps.map((step) => `${step.instruction} ${step.beginnerTip?.includes('No rice cooker?') ? 'rice cooker' : ''}`).join(' ');
+    for (const [item, pattern] of Object.entries(words)) {
+      if (pattern.test(text)) assert.ok((equipment as string[]).includes(item), `${slug} uses a ${item}`);
+      else if (item !== 'pan') assert.ok(!(equipment as string[]).includes(item), `${slug} does not use a ${item}`);
+    }
+  }
+});
+
+test('labels dishes halal from their ingredients', () => {
+  const check = (...names: string[]) => halal({ ingredients: names.map((name) => ({ name, amount: 1, unit: '' })) });
+  assert.deepEqual(check('eggs', 'red wine vinegar', 'fish sauce', 'raw peeled prawns'), { status: 'yes', because: [] });
+  assert.deepEqual(check('rice', 'chicken stock'), { status: 'meat', because: ['chicken stock'] });
+  assert.deepEqual(check('beef sirloin, sliced', 'mirin'), { status: 'no', because: ['mirin'] });
+  for (const name of ['large pork sausages', 'smoked bacon', 'chorizo, sliced', 'dry white wine', 'sake or mirin', 'dry sherry']) assert.equal(check(name).status, 'no', name);
+  // Anything "Leave out pork" hides must never be called halal.
+  for (const recipe of recipes) if (contains(recipe).includes('pork')) assert.equal(halal(recipe).status, 'no', recipe.slug);
 });
 
 test('scores cost from cheap to expensive', () => {

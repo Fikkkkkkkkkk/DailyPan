@@ -2,6 +2,7 @@
 
 /* Tokens from DESIGN.md. */
 @theme {
+  --color-page: #ffffff;
   --color-ink: #1d1d1b;
   --color-muted: #62625c;
   --color-line: #e2e2dd;
@@ -17,6 +18,21 @@
   --radius-ui: 3px;
   --container-page: 1320px;
 }
+
+/* Dark mode swaps the same tokens. `data-theme` is set on <html> by Layout.astro and src/scripts/theme.ts. Paper stays light. */
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --color-page: #171816;
+    --color-ink: #ecece7;
+    --color-muted: #a8a9a1;
+    --color-line: #383a35;
+    --color-wash: #232521;
+    --color-accent: #8cc7a5;
+    --color-accent-dark: #abdabf;
+  }
+}
+@custom-variant dark (&:is([data-theme='dark'] *));
 
 @theme inline {
   --font-sans: var(--font-source-sans);
@@ -50,10 +66,10 @@
 }
 
 @utility chip {
-  @apply inline-flex min-h-11 shrink-0 items-center justify-center rounded-ui border border-line bg-white px-4 whitespace-nowrap transition-colors duration-150 hover:border-ink;
+  @apply inline-flex min-h-11 shrink-0 items-center justify-center rounded-ui border border-line bg-page px-4 whitespace-nowrap transition-colors duration-150 hover:border-ink;
 
   &[aria-pressed='true'] {
-    @apply border-accent bg-accent text-white;
+    @apply border-accent bg-accent text-page;
   }
 }
 
@@ -62,11 +78,11 @@
 }
 
 @utility btn-accent {
-  @apply btn bg-accent text-white hover:bg-accent-dark active:bg-accent-dark;
+  @apply btn bg-accent text-page hover:bg-accent-dark active:bg-accent-dark;
 }
 
 @utility btn-outline {
-  @apply btn border border-line bg-white hover:border-ink;
+  @apply btn border border-line bg-page hover:border-ink;
 }
 
 @utility text-link {
@@ -75,10 +91,10 @@
 
 /* An explanation of a cooking word: a sheet at the bottom on phones, a card in the middle on desktop. */
 @utility sheet {
-  @apply fixed inset-x-0 top-auto bottom-0 m-0 w-full max-w-none bg-white p-6 text-left text-ink sm:inset-0 sm:m-auto sm:h-fit sm:w-96 sm:rounded-ui;
+  @apply fixed inset-x-0 top-auto bottom-0 m-0 w-full max-w-none bg-page p-6 text-left text-ink sm:inset-0 sm:m-auto sm:h-fit sm:w-96 sm:rounded-ui;
 
   &::backdrop {
-    background: rgb(29 29 27 / 0.45);
+    background: rgb(0 0 0 / 0.5);
   }
 }
 

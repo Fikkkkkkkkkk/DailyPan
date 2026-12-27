@@ -2,7 +2,8 @@ import { z } from 'astro/zod';
 
 /** Shared by the content collection and the seed script, so both enforce the same shape. */
 export const REGIONS = ['Southeast Asian', 'East Asian', 'South Asian', 'Mediterranean', 'Western'] as const;
-export const EQUIPMENT = ['one-pan', 'rice-cooker', 'no-oven', 'pot'] as const;
+/** Shown in this order. */
+export const EQUIPMENT = ['pan', 'pot', 'rice-cooker', 'oven', 'grill', 'roasting-tin', 'baking-tray', 'baking-dish', 'blender', 'microwave', 'toaster'] as const;
 
 /** The only names allowed in `stapleIngredients`. Add here before using a new one. */
 export const STAPLES = [

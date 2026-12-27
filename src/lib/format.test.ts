@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { formatClock, formatMinutes, formatQuantity, formatTemperature, gearLabels } from './format.ts';
+import { formatClock, formatMinutes, formatQuantity, formatTemperature } from './format.ts';
 
 test('scales and formats quantities', () => {
   assert.equal(formatQuantity(1.5, 'tbsp', 3), '4 ½ tbsp');
@@ -39,10 +39,4 @@ test('formats times', () => {
   assert.equal(formatClock(185), '3:05');
   assert.equal(formatClock(3600), '1:00:00');
   assert.equal(formatMinutes(115), '1 h 55 min');
-});
-
-test('mentions the oven only when one is needed', () => {
-  assert.deepEqual(gearLabels(['one-pan', 'no-oven']), ['One pan']);
-  assert.deepEqual(gearLabels(['no-oven']), ['No oven']);
-  assert.deepEqual(gearLabels([]), ['Needs oven']);
 });

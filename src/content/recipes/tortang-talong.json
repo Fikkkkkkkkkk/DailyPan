@@ -7,7 +7,11 @@
   "prepMinutes": 15,
   "cookMinutes": 25,
   "servings": 2,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "grill",
+    "baking-tray"
+  ],
   "stapleIngredients": [
     "eggs"
   ],

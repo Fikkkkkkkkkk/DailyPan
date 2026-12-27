@@ -6,11 +6,14 @@ import Icon from './Icon.astro';
 
 const capital = (text: string): string => text.charAt(0).toUpperCase() + text.slice(1);
 
+/** Not worth a chip of their own: they go with the oven or grill. */
+const OVENWARE: Equipment[] = ['roasting-tin', 'baking-tray', 'baking-dish'];
+
 /** `single` groups hold one choice at a time; `''` means any. */
 const more: { filter: string; label: string; note?: string; single?: true; options: [string, string][] }[] = [
   { filter: 'time', label: 'Total time', single: true, options: [['', 'Any'], ['20', '20 min or less'], ['30', '30 min or less'], ['45', '45 min or less']] },
   { filter: 'without', label: 'Leave out', note: 'Goes by the ingredient list. For allergies, check every label too.', options: LEAVE_OUT.map((name) => [name, capital(name)]) },
-  { filter: 'gear', label: 'Equipment', options: EQUIPMENT.map((name) => [name, EQUIPMENT_LABELS[name]]) },
+  { filter: 'gear', label: 'Gear you have', note: 'Shows dishes that need nothing else.', options: EQUIPMENT.filter((name) => !OVENWARE.includes(name)).map((name) => [name, EQUIPMENT_LABELS[name]]) },
   { filter: 'region', label: 'Cuisine', single: true, options: [['', 'All'], ...REGIONS.map((name): [string, string] => [name, name])] },
 ];
 ---
@@ -36,7 +39,7 @@ const more: { filter: string; label: string; note?: string; single?: true; optio
   </div>
   <button type="button" data-filters-toggle aria-expanded="false" aria-controls="more-filters" class="text-link inline-flex items-center gap-2 lg:mt-2 lg:justify-self-start">
     <Icon name="filters" />
-    <span><span class="sm:hidden">Filters</span><span class="max-sm:hidden">Time, equipment and more</span><span data-filters-count></span></span>
+    <span><span class="sm:hidden">Filters</span><span class="max-sm:hidden">Time, gear and more</span><span data-filters-count></span></span>
   </button>
 </div>
 <div id="more-filters" data-filters-panel class="hidden gap-x-10 gap-y-6 pt-4 data-open:grid sm:grid-cols-2 xl:grid-cols-4">

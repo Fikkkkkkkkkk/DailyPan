@@ -8,8 +8,9 @@
   "cookMinutes": 10,
   "servings": 4,
   "equipment": [
-    "rice-cooker",
-    "no-oven"
+    "pan",
+    "pot",
+    "rice-cooker"
   ],
   "stapleIngredients": [
     "beef",

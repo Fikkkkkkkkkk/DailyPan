@@ -7,7 +7,13 @@
   "prepMinutes": 20,
   "cookMinutes": 45,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "pot",
+    "oven",
+    "baking-tray",
+    "baking-dish"
+  ],
   "stapleIngredients": [
     "chicken",
     "potatoes",

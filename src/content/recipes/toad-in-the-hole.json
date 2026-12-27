@@ -7,7 +7,11 @@
   "prepMinutes": 10,
   "cookMinutes": 45,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "pan",
+    "oven",
+    "roasting-tin"
+  ],
   "stapleIngredients": [
     "pork",
     "eggs",

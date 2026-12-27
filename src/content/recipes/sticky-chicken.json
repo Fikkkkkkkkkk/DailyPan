@@ -7,7 +7,10 @@
   "prepMinutes": 40,
   "cookMinutes": 35,
   "servings": 4,
-  "equipment": [],
+  "equipment": [
+    "oven",
+    "baking-tray"
+  ],
   "stapleIngredients": [
     "chicken",
     "soy sauce"

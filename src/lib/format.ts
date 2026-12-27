@@ -87,16 +87,15 @@ export function formatMinutes(minutes: number): string {
 }
 
 export const EQUIPMENT_LABELS: Record<Equipment, string> = {
-  'one-pan': 'One pan',
+  pan: 'Pan',
+  pot: 'Pot',
   'rice-cooker': 'Rice cooker',
-  'no-oven': 'No oven',
-  pot: 'One pot',
+  oven: 'Oven',
+  grill: 'Grill',
+  'roasting-tin': 'Roasting tin',
+  'baking-tray': 'Baking tray',
+  'baking-dish': 'Baking dish',
+  blender: 'Blender',
+  microwave: 'Microwave',
+  toaster: 'Toaster',
 };
-
-/** Gear worth showing, with the name of its icon: an oven is only mentioned when the recipe needs one. */
-export function gear(equipment: Equipment[]): { icon: Equipment | 'oven'; label: string }[] {
-  const items = equipment.filter((item) => item !== 'no-oven').map((icon) => ({ icon, label: EQUIPMENT_LABELS[icon] }));
-  if (!equipment.includes('no-oven')) return [...items, { icon: 'oven', label: 'Needs oven' }];
-  return items.length ? items : [{ icon: 'no-oven', label: EQUIPMENT_LABELS['no-oven'] }];
-}
-export const gearLabels = (equipment: Equipment[]): string[] => gear(equipment).map(({ label }) => label);
