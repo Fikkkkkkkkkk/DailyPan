@@ -1,0 +1,100 @@
+{
+  "title": "Chicken & Halloumi Burgers",
+  "slug": "chicken-halloumi-burgers",
+  "region": "Western",
+  "cuisine": "American",
+  "image": "https://www.themealdb.com/images/media/meals/vdwloy1713225718.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 15,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken breasts",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sweet chilli sauce",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "burger buns, halved",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "halloumi, cut into 8 slices",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "small white cabbage, finely shredded",
+      "amount": 0.25,
+      "unit": ""
+    },
+    {
+      "name": "mayonnaise",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lettuce",
+      "amount": 4,
+      "unit": "leaf"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Toss the cabbage with the mayonnaise and half the lemon juice."
+    },
+    {
+      "instruction": "Flatten the chicken between two sheets of baking paper with a rolling pin, then cut each piece in half.",
+      "beginnerTip": "Aim for about the thickness of a finger. Even pieces cook at the same speed."
+    },
+    {
+      "instruction": "Toast the buns cut side down in a dry frying pan, then set them aside.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Heat the oil in the pan over medium-high heat. Fry the chicken, turning once, until cooked through.",
+      "timerSeconds": 480,
+      "beginnerTip": "Cut into the thickest part to check. There should be no pink."
+    },
+    {
+      "instruction": "Pour in the chilli sauce and the remaining lemon juice and let it turn sticky, then move the chicken to a plate.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Wipe out the pan and fry the halloumi until golden on both sides.",
+      "timerSeconds": 240,
+      "beginnerTip": "Halloumi does not melt, so it needs no oil. Eat it hot, because it turns squeaky as it cools."
+    },
+    {
+      "instruction": "Fill the buns with the lettuce, chicken, halloumi and cabbage."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53085"
+  }
+}

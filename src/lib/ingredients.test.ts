@@ -59,5 +59,6 @@ test('finds what people leave out, including inside sauces', () => {
   assert.deepEqual(kinds('small knobs of butter', 'aubergine'), ['dairy']);
   assert.deepEqual(kinds('double cream'), ['dairy']);
   assert.deepEqual(kinds('coconut cream'), []);
+  assert.deepEqual(kinds('mayonnaise', 'halloumi, sliced', 'smoked haddock fillets'), ['seafood', 'eggs', 'dairy']);
   assert.deepEqual(kinds('kimchi, chopped'), ['seafood']); // Usually made with fish sauce or shrimp.
 });

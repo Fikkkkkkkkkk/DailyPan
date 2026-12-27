@@ -7,7 +7,7 @@ DailyPan is a fast, mobile-first recipe site for young adults learning to cook. 
 ## Features
 
 - **Cook with what you have:** choose the ingredients in your kitchen. The dishes you're closest to making come first, with what's still missing.
-- **Find something to cook:** search 81 recipes, filter by time, equipment and cuisine, or leave out meat, seafood, eggs, dairy or nuts.
+- **Find something to cook:** search 102 recipes, filter by time, equipment and cuisine, or leave out meat, seafood, eggs, dairy or nuts.
 - **Any number of servings:** from 1 to 20, in metric or US units.
 - **Cooking words explained:** tap an underlined word such as "simmer" to see what it means.
 - **Amounts in every step:** no scrolling back to the ingredient list halfway through.

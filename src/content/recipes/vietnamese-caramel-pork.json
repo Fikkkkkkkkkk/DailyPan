@@ -1,0 +1,111 @@
+{
+  "title": "Vietnamese-Style Caramel Pork",
+  "slug": "vietnamese-caramel-pork",
+  "region": "Southeast Asian",
+  "cuisine": "Vietnamese",
+  "image": "https://www.themealdb.com/images/media/meals/4mzt101763761546.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pork",
+    "rice",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "vegetable oil",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "pork shoulder, cut into small pieces",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "shallots, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "fresh ginger, finely chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red chilli, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "brown sugar",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "spring onions, sliced",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "pak choi, steamed, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "water",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Heat most of the oil in a wide pan over high heat. Brown the pork in two batches, then move it to a plate.",
+      "timerSeconds": 480,
+      "beginnerTip": "Crowded meat steams instead of browning, so leave gaps."
+    },
+    {
+      "instruction": "Lower the heat and add the remaining oil. Cook the shallots, ginger and chilli until soft.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Stir in the sugar, fish sauce and water until the sugar dissolves.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Return the pork and let it bubble, stirring often, until cooked through and coated in a sticky glaze.",
+      "timerSeconds": 600,
+      "beginnerTip": "The sauce thickens suddenly at the end. Stay with it, because hot sugar burns quickly."
+    },
+    {
+      "instruction": "Scatter with the spring onions and serve with the rice and pak choi."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53235"
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "title": "Aloo Gobi Matar (Potato, Cauliflower & Peas)",
+  "slug": "aloo-gobi-matar",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg",
+  "imageCredit": {
+    "author": "やましこ",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg"
+  },
+  "prepMinutes": 15,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "onion",
+    "tomatoes",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes, cut into small cubes",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "small cauliflower, cut into florets",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "frozen peas",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "fresh ginger, grated",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground coriander",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground turmeric",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "chilli powder",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "coriander, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large lidded pan over medium heat and fry the cumin seeds until they crackle.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Add the onion and cook until golden.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Stir in the garlic, ginger, ground coriander, turmeric and chilli powder.",
+      "timerSeconds": 60,
+      "beginnerTip": "If the spices stick, add a splash of water."
+    },
+    {
+      "instruction": "Pour in the tomatoes and cook until thick.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the potatoes, cauliflower and water and stir to coat. Cover and cook on low until tender.",
+      "timerSeconds": 1080,
+      "beginnerTip": "Stir gently now and then so the cauliflower stays in one piece. Add a splash of water if it looks dry."
+    },
+    {
+      "instruction": "Stir in the peas and cook without the lid.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Sprinkle in the garam masala, season with salt and scatter with coriander.",
+      "beginnerTip": "Eat it with rice, naan or any flatbread."
+    }
+  ]
+}

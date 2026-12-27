@@ -1,0 +1,112 @@
+{
+  "title": "Prawn Saganaki (Prawns with Tomato & Feta)",
+  "slug": "prawn-saganaki",
+  "region": "Mediterranean",
+  "cuisine": "Greek",
+  "image": "https://www.themealdb.com/images/media/meals/wuvryu1468232995.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "tomatoes",
+    "cheese",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "raw peeled king prawns",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "dry white wine",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "feta, cubed",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a wide pan over medium heat and cook the onion until soft.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Stir in the garlic until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the wine and let it bubble until reduced by about half.",
+      "timerSeconds": 180,
+      "beginnerTip": "Prefer to cook without wine? Use the same amount of vegetable stock."
+    },
+    {
+      "instruction": "Add the tomatoes and simmer until thick.",
+      "timerSeconds": 720,
+      "beginnerTip": "Drag a spoon through the sauce. It is ready when the gap closes slowly."
+    },
+    {
+      "instruction": "Stir in the prawns and simmer, turning once, until pink all the way through.",
+      "timerSeconds": 240,
+      "beginnerTip": "Thaw frozen prawns in the fridge first. Overcooked ones turn rubbery, so stop as soon as they are pink."
+    },
+    {
+      "instruction": "Dot the feta over the top and warm until it starts to soften.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Scatter with the parsley, season with black pepper and serve with bread.",
+      "beginnerTip": "Feta is salty, so taste before you add any salt."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52764"
+  }
+}

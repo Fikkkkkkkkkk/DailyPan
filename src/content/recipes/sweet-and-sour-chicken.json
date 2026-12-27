@@ -1,0 +1,123 @@
+{
+  "title": "Sweet and Sour Chicken",
+  "slug": "sweet-and-sour-chicken",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/arzs741766434335.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "boneless chicken thighs, cut into bite-size pieces",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "egg white",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "cornflour",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "pineapple chunks in juice (430 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "rice vinegar",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tomato ketchup",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red pepper, cut into chunks",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "yellow pepper, cut into chunks",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "fresh ginger, finely chopped",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Mix the chicken with the egg white, cornflour and a pinch of salt.",
+      "beginnerTip": "This coating keeps the meat juicy and helps the sauce stick."
+    },
+    {
+      "instruction": "Drain the pineapple, saving a few spoonfuls of the juice. Whisk that juice with the vinegar, ketchup and sugar."
+    },
+    {
+      "instruction": "Heat most of the oil in a wide pan over high heat. Spread out the chicken and fry, turning once, until golden.",
+      "timerSeconds": 300,
+      "beginnerTip": "Cook in two batches if the pan is small."
+    },
+    {
+      "instruction": "Move the chicken to a plate. Fry the red pepper, yellow pepper and ginger in the remaining oil.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Add the pineapple chunks and the sauce and bring to a bubble.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Return the chicken and simmer until cooked through and glossy, then serve with the rice.",
+      "timerSeconds": 240,
+      "beginnerTip": "Cut open the biggest piece to check. There should be no pink."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53376"
+  }
+}

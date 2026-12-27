@@ -1,0 +1,74 @@
+{
+  "title": "Cacio e Pepe",
+  "slug": "cacio-e-pepe",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Spaghetti_cacio_e_pepe_%28creamy_as_it_should_be%29.jpg/960px-Spaghetti_cacio_e_pepe_%28creamy_as_it_should_be%29.jpg",
+  "imageCredit": {
+    "author": "Der Zahir",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe_(creamy_as_it_should_be).jpg"
+  },
+  "prepMinutes": 5,
+  "cookMinutes": 18,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pasta",
+    "cheese"
+  ],
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "pecorino or Parmesan, finely grated",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "black pepper, coarsely ground",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring a pot of water to a boil and salt it lightly.",
+      "timerSeconds": 480,
+      "beginnerTip": "Use less water than usual. It ends up starchier, which makes a smoother sauce."
+    },
+    {
+      "instruction": "Cook the spaghetti until almost tender. Save a mugful of the cooking water before you drain it.",
+      "timerSeconds": 540
+    },
+    {
+      "instruction": "Toast the black pepper in a dry wide pan over medium heat until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Do this while the pasta cooks, then take the pan off the heat."
+    },
+    {
+      "instruction": "Mix the pecorino with a few spoonfuls of the saved water to make a thick paste.",
+      "beginnerTip": "Let the water cool for a minute first. Boiling water turns the cheese into lumps."
+    },
+    {
+      "instruction": "Toss the spaghetti in the pepper pan with a splash of the saved water.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Take the pan off the heat and stir in the cheese paste, tossing hard until glossy.",
+      "timerSeconds": 60,
+      "beginnerTip": "Keep it off the heat from here. If it turns stiff, add another splash of water."
+    }
+  ]
+}

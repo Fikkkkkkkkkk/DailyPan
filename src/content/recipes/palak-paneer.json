@@ -1,0 +1,132 @@
+{
+  "title": "Palak Paneer (Spinach & Cheese Curry)",
+  "slug": "palak-paneer",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Palak_Paneer_%28Cottage_cheese_in_spinach_gravy%29.jpg/960px-Palak_Paneer_%28Cottage_cheese_in_spinach_gravy%29.jpg",
+  "imageCredit": {
+    "author": "DreamyFlutura11",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg"
+  },
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 3,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "cheese",
+    "onion",
+    "garlic",
+    "tomatoes",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "spinach",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "paneer, cubed",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "fresh ginger, grated",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "green chilli, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomato, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "garam masala",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "double cream",
+      "amount": 3,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "naan, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Wilt the spinach in a large pan with a splash of water.",
+      "timerSeconds": 180,
+      "beginnerTip": "Add it in handfuls. Each one shrinks and makes room for the next."
+    },
+    {
+      "instruction": "Cool the spinach under cold running water, squeeze it and chop it very finely.",
+      "beginnerTip": "A blender makes it smoother, but a knife works fine."
+    },
+    {
+      "instruction": "Fry the paneer in half the oil over medium heat, turning, until golden, then move it to a plate.",
+      "timerSeconds": 300,
+      "beginnerTip": "Paneer does not melt, but it can spit. Pat it dry first."
+    },
+    {
+      "instruction": "Heat the remaining oil and fry the cumin seeds until they crackle.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Add the onion and cook until golden.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Stir in the garlic, ginger, green chilli and tomato. Cook until the tomato breaks down.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Return the spinach with a splash of water, then stir in the garam masala and simmer.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Stir in the double cream and paneer, season with salt and serve with naan or rice.",
+      "timerSeconds": 60
+    }
+  ]
+}

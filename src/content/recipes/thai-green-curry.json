@@ -1,0 +1,123 @@
+{
+  "title": "Thai Green Chicken Curry",
+  "slug": "thai-green-curry",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/sstssx1487349585.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "potatoes",
+    "rice",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "baby potatoes, halved",
+      "amount": 225,
+      "unit": "g"
+    },
+    {
+      "name": "green beans, trimmed",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "Thai green curry paste",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "boneless chicken thighs, cut into bite-size pieces",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "lime, zested and juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "basil leaves",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Start the rice first if you are serving it, so it is ready when the pan is.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
+    },
+    {
+      "instruction": "Boil the potatoes until almost tender.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Add the green beans to the same pot, cook until just tender, then drain.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Heat the oil in a large pan over medium heat. Fry the garlic and curry paste until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Pastes vary in strength. Start with half if you are new to the brand."
+    },
+    {
+      "instruction": "Pour in the coconut milk and bring to a gentle bubble.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Stir in the fish sauce, sugar and chicken. Cover and simmer until the chicken is cooked through.",
+      "timerSeconds": 540,
+      "beginnerTip": "Cut open the thickest piece to check. There should be no pink."
+    },
+    {
+      "instruction": "Add the potatoes and beans to warm through, then stir in the lime zest and juice.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Scatter with the basil and serve with the rice."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52814"
+  }
+}

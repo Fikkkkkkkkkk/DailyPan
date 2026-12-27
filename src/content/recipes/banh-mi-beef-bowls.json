@@ -1,0 +1,129 @@
+{
+  "title": "Banh Mi-Style Beef Bowls",
+  "slug": "banh-mi-beef-bowls",
+  "region": "Southeast Asian",
+  "cuisine": "Vietnamese",
+  "image": "https://www.themealdb.com/images/media/meals/z0ageb1583189517.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 20,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "rice",
+    "onion",
+    "garlic",
+    "soy sauce"
+  ],
+  "ingredients": [
+    {
+      "name": "jasmine rice",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "lime, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "cucumber, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "carrots, grated",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "lean beef mince",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "mayonnaise",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sriracha",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "coriander, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the rice in a rice cooker or pot.",
+      "timerSeconds": 1200
+    },
+    {
+      "instruction": "Toss the cucumber and carrots with the lime juice, a pinch of the sugar and a pinch of salt.",
+      "beginnerTip": "This is a quick pickle. It gets better the longer it sits."
+    },
+    {
+      "instruction": "Mix the mayonnaise with the sriracha.",
+      "beginnerTip": "Leave the sriracha out of one portion if someone does not like heat."
+    },
+    {
+      "instruction": "Heat the oil in a large pan over medium-high heat and cook the onion until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the beef mince and garlic. Break up the meat and cook until browned with no pink left.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Stir in the soy sauce and the remaining sugar and let it turn sticky.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Divide the rice between bowls. Top with the beef, pickled vegetables, spicy mayonnaise and coriander."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52997"
+  }
+}

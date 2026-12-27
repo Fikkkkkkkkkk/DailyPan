@@ -1,0 +1,121 @@
+{
+  "title": "Norwegian Fish Soup (Fiskesuppe)",
+  "slug": "norwegian-fish-soup",
+  "region": "Western",
+  "cuisine": "Norwegian",
+  "image": "https://www.themealdb.com/images/media/meals/raqjbj1762773035.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "potatoes",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "skinless cod or salmon fillets, cut into chunks",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "potatoes, cut into small cubes",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "carrots, thinly sliced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "leek, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "butter",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "plain flour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "fish stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "milk",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "crème fraîche",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "cooked peeled prawns",
+      "amount": 100,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "name": "chives, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Melt the butter in a large pot over medium heat and cook the garlic until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Stir in the flour to make a paste.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the stock a little at a time, whisking until smooth.",
+      "timerSeconds": 180,
+      "beginnerTip": "Adding it slowly is what stops lumps."
+    },
+    {
+      "instruction": "Add the potatoes, carrots, leek and milk. Simmer until the vegetables are tender.",
+      "timerSeconds": 720,
+      "beginnerTip": "Keep it at a gentle simmer. Milk can split or boil over if it boils hard."
+    },
+    {
+      "instruction": "Stir in the crème fraîche, then add the cod and simmer very gently until it flakes easily.",
+      "timerSeconds": 300,
+      "beginnerTip": "Stir as little as you can so the pieces stay whole."
+    },
+    {
+      "instruction": "Add the prawns to warm through, then season with salt and scatter with the chives.",
+      "timerSeconds": 60
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53122"
+  }
+}

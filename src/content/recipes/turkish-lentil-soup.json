@@ -1,0 +1,106 @@
+{
+  "title": "Turkish Red Lentil Soup",
+  "slug": "turkish-lentil-soup",
+  "region": "Mediterranean",
+  "cuisine": "Turkish",
+  "image": "https://www.themealdb.com/images/media/meals/58oia61564916529.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "red lentils, rinsed",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "carrot, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomato purée",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "dried mint",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, cut into wedges",
+      "amount": 1,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat. Cook the onion and carrot until soft.",
+      "timerSeconds": 420
+    },
+    {
+      "instruction": "Stir in the tomato purée, cumin, paprika and mint.",
+      "timerSeconds": 60,
+      "beginnerTip": "Frying the spices for a moment wakes up their flavour. Move on before they catch."
+    },
+    {
+      "instruction": "Add the lentils and stock and bring to a boil, stirring so nothing sticks.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Simmer with the lid tilted open until the lentils have fallen apart and the carrot is soft.",
+      "timerSeconds": 1080
+    },
+    {
+      "instruction": "Blend until smooth, or crush with a potato masher for a chunkier soup.",
+      "beginnerTip": "Let it cool for a few minutes first. In a jug blender, fill it halfway and hold the lid down with a towel."
+    },
+    {
+      "instruction": "Season with salt and serve with the lemon to squeeze over.",
+      "beginnerTip": "The soup thickens as it stands. Loosen it with hot water."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52977"
+  }
+}

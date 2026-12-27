@@ -1,0 +1,110 @@
+{
+  "title": "Danish Meatballs (Frikadeller)",
+  "slug": "frikadeller",
+  "region": "Western",
+  "cuisine": "Danish",
+  "image": "https://www.themealdb.com/images/media/meals/bnhfa71784662834.jpg",
+  "prepMinutes": 40,
+  "cookMinutes": 16,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "pork",
+    "eggs",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "onion, very finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 1,
+      "unit": "clove"
+    },
+    {
+      "name": "pork mince",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "plain flour",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "porridge oats",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "milk",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "butter",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "potatoes, boiled, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the pork, salt and pepper in a large bowl until sticky.",
+      "beginnerTip": "Working the salt into the meat first helps the meatballs hold together."
+    },
+    {
+      "instruction": "Stir in the onion, garlic, flour, oats and egg, then the milk."
+    },
+    {
+      "instruction": "Chill the mixture in the fridge until firm.",
+      "timerSeconds": 1800,
+      "beginnerTip": "You can make it the day before."
+    },
+    {
+      "instruction": "Shape into small ovals with a wet spoon and your palm.",
+      "beginnerTip": "Wash your hands, the spoon and the bowl well after touching raw pork."
+    },
+    {
+      "instruction": "Melt half the butter in a large frying pan over medium heat. Fry half the meatballs, turning, until brown and cooked through.",
+      "timerSeconds": 480,
+      "beginnerTip": "Cut one open to check. There should be no pink."
+    },
+    {
+      "instruction": "Repeat with the remaining butter and meatballs. Serve with boiled potatoes.",
+      "timerSeconds": 480
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53553"
+  }
+}

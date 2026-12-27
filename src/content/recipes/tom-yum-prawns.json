@@ -1,0 +1,104 @@
+{
+  "title": "Tom Yum Soup with Prawns",
+  "slug": "tom-yum-prawns",
+  "region": "Southeast Asian",
+  "cuisine": "Thai",
+  "image": "https://www.themealdb.com/images/media/meals/9c5nlx1763424766.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 12,
+  "servings": 2,
+  "budgetTier": "$$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken stock",
+      "amount": 700,
+      "unit": "ml"
+    },
+    {
+      "name": "lemongrass, bruised",
+      "amount": 1,
+      "unit": "stick"
+    },
+    {
+      "name": "galangal or fresh ginger",
+      "amount": 5,
+      "unit": "slice"
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "makrut lime leaves, torn",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "raw peeled king prawns",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "fish sauce",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red chillies, sliced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "limes, juiced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "mushrooms, halved",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "cherry tomatoes, halved",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Bring the stock to a boil with the lemongrass, galangal and lime leaves, then simmer.",
+      "timerSeconds": 300,
+      "beginnerTip": "Hit the lemongrass with a rolling pin so it splits and gives up its flavour."
+    },
+    {
+      "instruction": "Add the mushrooms, tomatoes and chillies.",
+      "timerSeconds": 180,
+      "beginnerTip": "Use one chilli, or none, for a milder soup."
+    },
+    {
+      "instruction": "Add the prawns and simmer until pink all the way through.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Take the pot off the heat and stir in the fish sauce and lime juice.",
+      "beginnerTip": "Boiled lime juice turns bitter, so it goes in last. Taste, then add more for sour or salty."
+    },
+    {
+      "instruction": "Scatter with coriander and serve.",
+      "beginnerTip": "Leave the lemongrass, galangal and lime leaves in the bowl. They are for flavour, not for eating."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53196"
+  }
+}

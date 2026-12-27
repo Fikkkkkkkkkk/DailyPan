@@ -1,0 +1,122 @@
+{
+  "title": "Kedgeree (Smoked Fish & Curried Rice)",
+  "slug": "kedgeree",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/utxqpt1511639216.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "budgetTier": "$$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "seafood",
+    "rice",
+    "eggs",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "smoked haddock fillets",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "bay leaves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "milk",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "eggs",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "curry powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "basmati rice, rinsed",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "water",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "name": "lemon, cut into wedges",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large lidded pan over medium heat and cook the onion until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Stir in the curry powder, then the rice, until every grain is coated.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the water and bring to a boil. Cover and simmer on low.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Take the pan off the heat and leave it covered.",
+      "timerSeconds": 600,
+      "beginnerTip": "Keep the lid on. The trapped steam finishes the rice."
+    },
+    {
+      "instruction": "Simmer the haddock with the milk and bay leaves in a second pan until the fish flakes easily.",
+      "timerSeconds": 600,
+      "beginnerTip": "Do this while the rice cooks."
+    },
+    {
+      "instruction": "Boil the eggs in a small pan until hard-boiled, then cool, peel and quarter them.",
+      "timerSeconds": 540
+    },
+    {
+      "instruction": "Lift the haddock out of the milk and flake it, throwing away the skin and any bones."
+    },
+    {
+      "instruction": "Fold the haddock, eggs and parsley through the rice. Season with salt and serve with the lemon.",
+      "beginnerTip": "Smoked fish is salty, so taste first."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52887"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Chicken Adobo",
+  "slug": "chicken-adobo",
+  "region": "Southeast Asian",
+  "cuisine": "Filipino",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/960px-Chicken_adobo.jpg",
+  "imageCredit": {
+    "author": "dbgg1979 on flickr",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg"
+  },
+  "prepMinutes": 5,
+  "cookMinutes": 45,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "garlic",
+    "soy sauce",
+    "rice"
+  ],
+  "ingredients": [
+    {
+      "name": "chicken drumsticks or thighs, bone-in",
+      "amount": 1,
+      "unit": "kg"
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 6,
+      "unit": "clove"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "name": "white vinegar",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "name": "water",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "bay leaves",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "black peppercorns",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "jasmine rice, to serve",
+      "amount": 300,
+      "unit": "g",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a wide deep pan over medium-high heat. Brown the chicken on all sides.",
+      "timerSeconds": 480,
+      "beginnerTip": "Leave each side alone until it lets go of the pan easily."
+    },
+    {
+      "instruction": "Add the garlic and stir until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the soy sauce, vinegar and water. Add the bay leaves, peppercorns and sugar and bring to a boil.",
+      "timerSeconds": 120,
+      "beginnerTip": "Let the vinegar boil for a moment before you stir. It takes the harsh edge off."
+    },
+    {
+      "instruction": "Cover and simmer on low, turning the chicken once, until cooked through.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Cut to the bone at the thickest part. The juices should run clear, with no pink."
+    },
+    {
+      "instruction": "Cook the rice while the chicken simmers."
+    },
+    {
+      "instruction": "Take off the lid, turn up the heat and boil until the sauce is glossy and slightly thick.",
+      "timerSeconds": 480,
+      "beginnerTip": "Taste before you add salt. The soy sauce is usually enough."
+    },
+    {
+      "instruction": "Serve the chicken with the rice and plenty of sauce.",
+      "beginnerTip": "Adobo tastes even better the next day."
+    }
+  ]
+}

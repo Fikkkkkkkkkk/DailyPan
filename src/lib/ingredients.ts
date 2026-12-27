@@ -13,7 +13,7 @@ export interface Quantity {
 
 /** Different spellings of one thing to buy. Left: name after `baseName`. Right: name on the shopping list. */
 const SAME: Record<string, string> = {
-  egg: 'eggs', 'egg yolks': 'eggs', onion: 'onions', 'red onion': 'red onions', shallot: 'shallots', 'spring onion': 'spring onions',
+  egg: 'eggs', 'egg white': 'eggs', cucumbers: 'cucumber', tomato: 'tomatoes', 'egg yolks': 'eggs', onion: 'onions', 'red onion': 'red onions', shallot: 'shallots', 'spring onion': 'spring onions',
   carrot: 'carrots', potato: 'potatoes', leek: 'leeks', lemon: 'lemons', lime: 'limes', avocado: 'avocados', aubergine: 'aubergines',
   'fresh ginger': 'ginger', 'ginger juice': 'ginger', 'fresh coriander': 'coriander', 'basil leaves': 'basil', 'sage leaves': 'sage',
   'tarragon leaves': 'tarragon', 'red chilli': 'red chillies', 'green chilli': 'green chillies', 'head of broccoli': 'broccoli',
@@ -24,7 +24,7 @@ const SAME: Record<string, string> = {
   'rapeseed or vegetable oil': 'vegetable oil', 'sunflower oil': 'vegetable oil', 'extra virgin olive oil': 'olive oil',
   'raw peeled king prawns': 'raw peeled prawns', 'raw peeled tiger prawns': 'raw peeled prawns', 'skinless salmon fillets': 'salmon fillets',
   salmon: 'salmon fillets', 'chicken breast': 'chicken breasts', 'chicken breast or thigh': 'chicken breasts',
-  'chicken thigh': 'boneless chicken thighs', bacon: 'bacon', 'bacon or pancetta': 'bacon', 'hot chicken stock': 'chicken stock',
+  'chicken thigh': 'boneless chicken thighs', bacon: 'bacon', 'smoked bacon': 'bacon', 'toasted sesame seeds': 'sesame seeds', 'bacon or pancetta': 'bacon', 'hot chicken stock': 'chicken stock',
   'hot vegetable stock': 'vegetable stock', 'vegetable stock cube': 'vegetable stock cubes', 'udon noodles': 'udon noodles',
   'ready-to-use udon noodles': 'udon noodles', 'pecorino or Parmesan': 'Parmesan', 'beef fillet or sirloin': 'beef steak',
   'beef sirloin': 'beef steak', 'chicken stock or dashi': 'chicken stock', 'beef stock or dashi': 'beef stock', 'sirloin steak': 'beef steak', 'Thai basil or basil leaves': 'Thai basil',
@@ -40,11 +40,11 @@ const TAP_WATER = new Set(['water', 'boiling water']);
 
 /** First match wins. Anything unmatched is a tin, sauce or jar. */
 const AISLE_RULES: [RegExp, Aisle][] = [
-  [/^tinned|stock|sauce|passata|purée|coconut|peanut butter|olives|paste|salsa|mustard|\bbeans in\b|treacle|syrup|honey|vinegar|mirin|sake|sherry|kecap|\bwine$|capers|sun-dried|kimchi|gochujang|pickled/i, 'Tins, sauces and jars'],
-  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|cashew|apricots|dried (red )?chillies|peppercorns|dried thyme/i, 'Spices, oils and baking'],
-  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|fettuccine|couscous|lentils|bread|breads|tortillas|grains)\b/i, 'Rice, pasta and bread'],
-  [/chicken|beef|pork|bacon|sausages|chorizo|pudding|prawns|salmon|fish|sea bass/i, 'Meat and fish'],
-  [/eggs|butter$|milk|cream|crème|yogurt|cheese|cheddar|feta|parmesan|mozzarella|gruyère|paneer|tofu/i, 'Dairy and eggs'],
+  [/^tinned|stock|sauce|passata|purée|coconut|peanut butter|olives|paste|salsa|mustard|ketchup|mayonnaise|sriracha|\bbeans in\b|treacle|syrup|honey|vinegar|mirin|sake|sherry|kecap|\bwine$|capers|sun-dried|kimchi|gochujang|pickled/i, 'Tins, sauces and jars'],
+  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|cashew|apricots|dried (red )?chillies|peppercorns|dried thyme|dried mint|curry powder|oats/i, 'Spices, oils and baking'],
+  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|fettuccine|couscous|lentils|bread|breads|naan|buns|macaroni|tortillas|grains)\b/i, 'Rice, pasta and bread'],
+  [/chicken|beef|pork|bacon|sausages|chorizo|pudding|prawns|salmon|fish|sea bass|haddock|\bcod\b/i, 'Meat and fish'],
+  [/eggs|butter$|milk|cream|crème|yogurt|cheese|cheddar|feta|parmesan|mozzarella|gruyère|halloumi|paneer|tofu/i, 'Dairy and eggs'],
   [/./, 'Fruit and vegetables'],
 ];
 
@@ -205,9 +205,9 @@ const CONTAINS: Record<string, RegExp> = {
   pork: /pork|bacon|pancetta|chorizo|black pudding/i,
   beef: /beef|sirloin|steak/i,
   chicken: /chicken/i,
-  seafood: /prawn|shrimp|salmon|fish|tuna|pilchard|sea bass|dashi|kimchi|oyster|worcestershire|thai (red|green) curry paste/i,
-  eggs: /\beggs?\b|egg yolk/i,
-  dairy: /\bmilk\b|butter\b|cheese|cheddar|parmesan|pecorino|mozzarella|feta|paneer|yogurt|\bcream\b|ghee|gruyère|crème|stilton|naan/i,
+  seafood: /prawn|shrimp|salmon|fish|tuna|pilchard|sea bass|haddock|\bcod\b|dashi|kimchi|oyster|worcestershire|thai (red|green) curry paste/i,
+  eggs: /\beggs?\b|egg yolk|mayonnaise/i,
+  dairy: /\bmilk\b|butter\b|cheese|cheddar|parmesan|pecorino|mozzarella|feta|halloumi|paneer|yogurt|\bcream\b|ghee|gruyère|crème|stilton|naan/i,
   nuts: /\b(peanut|cashew|almond|walnut|hazelnut|pistachio)s?\b/i,
 };
 const NOT_DAIRY = /coconut (milk|cream)|peanut butter|butter beans/i;

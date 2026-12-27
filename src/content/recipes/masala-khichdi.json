@@ -1,0 +1,134 @@
+{
+  "title": "Masala Khichdi (Rice & Lentil Pot)",
+  "slug": "masala-khichdi",
+  "region": "South Asian",
+  "cuisine": "Indian",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Masala_Khichadi.jpg/960px-Masala_Khichadi.jpg",
+  "imageCredit": {
+    "author": "Dkgohil",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Masala_Khichadi.jpg"
+  },
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "onion",
+    "tomatoes",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "basmati rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "red lentils",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomatoes, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "carrot, cut into small cubes",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "frozen peas",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "fresh ginger, grated",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "dried red chillies",
+      "amount": 2,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground turmeric",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "butter or ghee",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 1.2,
+      "unit": "litre"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "plain yogurt, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Rinse the rice and lentils together under cold water, then drain."
+    },
+    {
+      "instruction": "Melt the butter in a large pot over medium heat. Fry the cumin seeds and dried chillies until they sizzle.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Add the onion and cook until golden.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Stir in the ginger, turmeric, tomatoes and carrot and cook until the tomatoes soften.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Add the rice, lentils and water and bring to a boil.",
+      "timerSeconds": 240
+    },
+    {
+      "instruction": "Simmer on low with the lid half on, stirring now and then, until soft like porridge.",
+      "timerSeconds": 1080,
+      "beginnerTip": "Scrape the bottom as you stir, because lentils like to stick. Add hot water if it gets too thick."
+    },
+    {
+      "instruction": "Stir in the peas and season with salt.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Serve with a spoonful of yogurt.",
+      "beginnerTip": "Khichdi is a favourite when you are tired or unwell: soft, plain and filling."
+    }
+  ]
+}

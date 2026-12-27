@@ -1,0 +1,129 @@
+{
+  "title": "Koshari (Rice, Lentils & Pasta)",
+  "slug": "koshari",
+  "region": "Mediterranean",
+  "cuisine": "Egyptian",
+  "image": "https://www.themealdb.com/images/media/meals/4er7mj1598733193.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "pasta",
+    "beans",
+    "tomatoes",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "brown lentils (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "long-grain rice, rinsed",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "ground coriander",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "macaroni",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "chickpeas (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "large onions, thinly sliced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "water",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "white wine vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Fry the onions in the oil in a wide pan over medium heat, stirring often, until deep brown.",
+      "timerSeconds": 1080,
+      "beginnerTip": "Crisp brown onions are the best part. Stir more often near the end, when they colour quickly."
+    },
+    {
+      "instruction": "Boil the rice with the water, ground coriander and a pinch of salt. Cover and cook on low until the water is gone.",
+      "timerSeconds": 720,
+      "beginnerTip": "Start this while the onions fry."
+    },
+    {
+      "instruction": "Stir the lentils into the rice, cover and leave off the heat.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Lift the onions onto kitchen paper, leaving the oil in the pan. Cook the garlic and chilli flakes in that oil until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Add the tomatoes and vinegar and simmer until thick, then season with salt.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Cook the macaroni in boiling water as the packet says, then drain.",
+      "timerSeconds": 540,
+      "beginnerTip": "Do this while the sauce simmers."
+    },
+    {
+      "instruction": "Warm the chickpeas in the sauce.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Layer the rice, macaroni and sauce in bowls. Top with the onions."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53027"
+  }
+}

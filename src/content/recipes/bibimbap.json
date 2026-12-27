@@ -1,0 +1,130 @@
+{
+  "title": "Bibimbap",
+  "slug": "bibimbap",
+  "region": "East Asian",
+  "cuisine": "Korean",
+  "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bibimbap_with_egg.jpg/960px-Bibimbap_with_egg.jpg",
+  "imageCredit": {
+    "author": "Cjkennedy15",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bibimbap_with_egg.jpg"
+  },
+  "prepMinutes": 15,
+  "cookMinutes": 25,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "one-pan",
+    "rice-cooker",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "eggs",
+    "beef",
+    "soy sauce",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "Japanese short-grain rice",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "lean beef mince",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "baby spinach",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "carrot, cut into thin sticks",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "cucumber, cut into thin sticks",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "soy sauce",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "gochujang (Korean chilli paste)",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "toasted sesame seeds",
+      "amount": 1,
+      "unit": "tsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the rice in a rice cooker or pot.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Mix the gochujang with half the sugar, half the sesame oil and a splash of water to make a sauce."
+    },
+    {
+      "instruction": "Heat a little of the vegetable oil in a frying pan. Cook the carrot until just soft, then move it to a plate.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Wilt the spinach in the same pan with the remaining sesame oil, then set it aside.",
+      "timerSeconds": 60,
+      "beginnerTip": "It looks like a lot, but spinach shrinks to almost nothing."
+    },
+    {
+      "instruction": "Fry the beef mince and garlic in a little more vegetable oil until no pink is left.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Stir in the soy sauce and the remaining sugar until the pan is almost dry.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Fry the eggs in the remaining vegetable oil until the whites are set.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Divide the rice between bowls. Arrange the beef, spinach, carrot and cucumber on top, then add the eggs, sauce and sesame seeds.",
+      "beginnerTip": "Mix everything together before you eat. Bibimbap means \"mixed rice\"."
+    }
+  ]
+}

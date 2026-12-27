@@ -1,0 +1,100 @@
+{
+  "title": "Trinxat (Potato, Cabbage & Bacon Hash)",
+  "slug": "trinxat",
+  "region": "Mediterranean",
+  "cuisine": "Andorran",
+  "image": "https://www.themealdb.com/images/media/meals/khpso71779732715.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "pork",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "small green cabbage, chopped",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "large potatoes, peeled and cut into chunks",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "smoked bacon",
+      "amount": 4,
+      "unit": "slice"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil the potatoes in salted water.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Add the cabbage to the same pot and cook until both are very tender.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Drain well, return to the pot and stir over low heat to dry out.",
+      "timerSeconds": 120,
+      "beginnerTip": "Wet vegetables make a hash that falls apart."
+    },
+    {
+      "instruction": "Fry the bacon in a frying pan until crisp, then move it to a plate and leave the fat behind.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Mash the potatoes and cabbage with the garlic, then season with salt and black pepper."
+    },
+    {
+      "instruction": "Add the oil to the bacon fat over medium heat. Press the mash into the pan and fry until a brown crust forms.",
+      "timerSeconds": 360,
+      "beginnerTip": "Leave it alone. Moving it breaks the crust."
+    },
+    {
+      "instruction": "Turn it over in sections and brown the other side.",
+      "timerSeconds": 300,
+      "beginnerTip": "It does not need to stay in one piece. Press it back together in the pan."
+    },
+    {
+      "instruction": "Top with the bacon and parsley."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53416"
+  }
+}

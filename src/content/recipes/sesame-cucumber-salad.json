@@ -1,0 +1,76 @@
+{
+  "title": "Sesame Cucumber Salad",
+  "slug": "sesame-cucumber-salad",
+  "region": "East Asian",
+  "cuisine": "Chinese",
+  "image": "https://www.themealdb.com/images/media/meals/93iok31766436070.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 0,
+  "servings": 2,
+  "budgetTier": "$",
+  "equipment": [
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "cucumbers",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "sesame oil",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "rice vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "basil leaves, torn",
+      "amount": 6,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "chilli flakes",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "toasted sesame seeds",
+      "amount": 2,
+      "unit": "tsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cut the cucumbers into quarters lengthways, then into bite-size chunks.",
+      "beginnerTip": "Scrape out the seeds with a spoon if they are very watery."
+    },
+    {
+      "instruction": "Toss the cucumbers with the salt in a bowl.",
+      "beginnerTip": "For extra crunch, leave them for ten minutes and pour off the water that comes out."
+    },
+    {
+      "instruction": "Add the rice vinegar, sesame oil and chilli flakes and toss again."
+    },
+    {
+      "instruction": "Scatter with the basil and sesame seeds and serve straight away.",
+      "beginnerTip": "Good next to fried rice, noodles or grilled meat."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53378"
+  }
+}

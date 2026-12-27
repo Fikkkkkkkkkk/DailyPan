@@ -1,0 +1,108 @@
+{
+  "title": "Leblebi (Spiced Chickpea Soup)",
+  "slug": "leblebi",
+  "region": "Mediterranean",
+  "cuisine": "Tunisian",
+  "image": "https://www.themealdb.com/images/media/meals/x2fw9e1560460636.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 25,
+  "servings": 4,
+  "budgetTier": "$",
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chickpeas (400 g tin), drained",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 5,
+      "unit": "clove"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "harissa paste",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "coriander, chopped",
+      "amount": 1,
+      "unit": "handful",
+      "optional": true
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat and cook the onion until soft.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Stir in the garlic, cumin and harissa until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Harissa is a hot chilli paste and brands vary. Start with half if you are not sure."
+    },
+    {
+      "instruction": "Add the chickpeas and stock, bring to a boil, then simmer.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Crush a few chickpeas against the side of the pot to thicken the soup."
+    },
+    {
+      "instruction": "Stir in the lemon juice, season with salt and scatter with coriander."
+    },
+    {
+      "instruction": "Tear the bread into bowls and ladle the soup over it.",
+      "beginnerTip": "This is a good use for bread that has gone hard."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52973"
+  }
+}
