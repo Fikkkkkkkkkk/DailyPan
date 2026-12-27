@@ -96,9 +96,11 @@ const formatTimer = (seconds: number): string => (seconds % 60 ? `${formatClock(
             {/* Cook Mode's countdown ring. src/scripts/timers.ts sets --spent from 0 to 1. */}
             <svg viewBox="0 0 100 100" class="absolute inset-0 hidden -rotate-90 fill-none stroke-[4] group-data-[status=done]/timer:hidden! cooking:block" aria-hidden="true">
               <circle cx="50" cy="50" r="46" class="stroke-line" />
-              <circle cx="50" cy="50" r="46" class="stroke-accent" pathLength="100" stroke-dasharray="101" style="stroke-dashoffset: calc(var(--spent, 0) * 101)" />
+              <circle cx="50" cy="50" r="46" class="stroke-accent" pathLength="100" stroke-dasharray="101" data-timer-ring style="stroke-dashoffset: calc(var(--spent, 0) * 101)" />
             </svg>
-            <span data-timer-label class="cooking:text-[2.75rem] cooking:leading-none cooking:font-semibold cooking:tracking-tight">{formatClock(step.timerSeconds)}</span>
+            {/* The same countdown on the recipe page: a line that runs out. */}
+            <span data-timer-line aria-hidden="true" class="absolute inset-x-0 bottom-0 h-0.75 origin-left scale-x-[calc(1-var(--spent,0))] bg-current group-data-[status=done]/timer:hidden group-data-[status=idle]/timer:hidden cooking:hidden"></span>
+            <span data-timer-label class="cooking:group-data-ending/timer:text-accent cooking:text-[2.75rem] cooking:leading-none cooking:font-semibold cooking:tracking-tight">{formatClock(step.timerSeconds)}</span>
             <span data-timer-action class="hidden font-medium cooking:block">Start</span>
             <span class="hidden text-sm font-medium group-data-[status=paused]/timer:inline cooking:hidden!">Paused</span>
           </button>

@@ -1,4 +1,5 @@
 import { formatClock } from '../lib/format';
+import { roll } from './roll';
 
 type Status = 'idle' | 'running' | 'paused' | 'done';
 
@@ -47,7 +48,8 @@ function render(timer: Timer): void {
   const clock = formatClock(secondsLeft(timer));
   timer.toggle.dataset['status'] = timer.status;
   timer.toggle.setAttribute('aria-label', `${ACTIONS[timer.status]} step ${timer.step} timer, ${clock} left`);
-  if (timer.label) timer.label.textContent = timer.status === 'done' ? 'Done!' : clock;
+  roll(timer.label, timer.status === 'done' ? 'Done!' : clock);
+  timer.toggle.toggleAttribute('data-ending', timer.status === 'running' && secondsLeft(timer) <= 10);
   if (timer.action) timer.action.textContent = ACTIONS[timer.status];
   timer.toggle.style.setProperty('--spent', String(1 - (secondsLeft(timer) * 1000) / timer.duration));
   if (timer.reset) timer.reset.hidden = timer.status === 'idle' || timer.status === 'done';

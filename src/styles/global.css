@@ -156,6 +156,28 @@
     animation: appear 220ms ease-out;
   }
 
+  /* Countdowns: changed digits roll in, and the ring and line drain steadily between seconds. */
+  [data-rolled] {
+    animation: roll-in 240ms ease-out;
+  }
+
+  [data-timer-ring] {
+    transition: stroke-dashoffset 240ms ease-out;
+  }
+
+  [data-timer-line] {
+    transition: scale 240ms ease-out;
+  }
+
+  [data-status='running'] :is([data-timer-ring], [data-timer-line]) {
+    transition-duration: 1s;
+    transition-timing-function: linear;
+  }
+
+  [data-timer-toggle][data-status='done'] {
+    animation: appear 240ms ease-out;
+  }
+
   [data-intro-meter],
   [data-cook-meter] {
     transition: scale 220ms ease-out;
@@ -201,6 +223,13 @@
   from {
     opacity: 0;
     translate: -1rem 0;
+  }
+}
+
+@keyframes roll-in {
+  from {
+    opacity: 0;
+    translate: 0 -0.45em;
   }
 }
 

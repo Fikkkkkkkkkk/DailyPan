@@ -28,7 +28,7 @@ From public reviews and articles about Allrecipes, NYT Cooking, BBC Good Food, C
 - **Encourage plainly.** State true, useful things. No exclamation marks or slogans.
 - **Readable at arm's length.** Tap targets are at least 44px, text is at least 14px (number badges 12px), and text has at least 4.5:1 contrast.
 - **Nothing jumps.** Image boxes reserve their space, the font has a metric-matched fallback, and content never shifts on its own.
-- **Motion explains, then stops.** Everything finishes within a quarter of a second and nothing loops except a running timer. Pages cross-fade while the bars stay put, and a dish's photo grows from its card into its recipe. Cook Mode steps slide in from the side they are on. Word explanations, filters and the finish screen fade in. No bounces, scroll effects or staggered lists.
+- **Motion explains, then stops.** Everything finishes within a quarter of a second and nothing loops except a running timer. Pages cross-fade while the bars stay put, and a dish's photo grows from its card into its recipe. Countdown digits roll as they change while the ring or line drains, and the last 10 seconds turn green in Cook Mode. Cook Mode steps slide in from the side they are on. Word explanations, filters and the finish screen fade in. No bounces, scroll effects or staggered lists.
 
 ## 3. Colour
 Tokens live in `src/styles/global.css`. The values below are for light mode. Dark mode swaps the same tokens there, so always use a token (`bg-page`, never `bg-white`). It follows the device until someone uses the button in the header. Print is always light.

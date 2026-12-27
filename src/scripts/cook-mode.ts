@@ -1,4 +1,5 @@
 import { cooked, cookLog } from '../lib/slug-lists';
+import { roll } from './roll';
 
 /** Shows the recipe's own step cards one at a time. Styling hangs off <html data-cooking>. */
 const root = document.documentElement;
@@ -58,7 +59,7 @@ function showStep(index: number): void {
     if (i === current) button.setAttribute('aria-current', 'step');
     else button.removeAttribute('aria-current');
   });
-  if (progress) progress.textContent = `Step ${current + 1} of ${steps.length}${cheer(current)}`;
+  roll(progress, `Step ${current + 1} of ${steps.length}${cheer(current)}`);
   meter?.style.setProperty('--done', String((current + 1) / steps.length));
   if (prevButton) prevButton.disabled = current === 0;
   if (nextButton) nextButton.textContent = current === steps.length - 1 ? 'I cooked it' : 'Next step';
