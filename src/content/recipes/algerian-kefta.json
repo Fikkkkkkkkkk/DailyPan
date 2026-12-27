@@ -1,0 +1,113 @@
+{
+  "title": "Algerian Kefta (Meatballs in Tomato Sauce)",
+  "slug": "algerian-kefta",
+  "region": "Mediterranean",
+  "cuisine": "Algerian",
+  "image": "https://www.themealdb.com/images/media/meals/8rfd4q1764112993.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 4,
+  "equipment": [
+    "one-pan",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beef",
+    "tomatoes",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "lean beef mince",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "water",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "olive oil",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the beef mince with half the garlic, half the cumin and some of the onion. Season with salt and pepper and roll into small meatballs.",
+      "beginnerTip": "Wet hands stop the meat sticking. Wash them well after touching raw beef."
+    },
+    {
+      "instruction": "Fry the meatballs in the oil in a wide pan over medium-high heat until browned all over, then move them to a plate.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Lower the heat and cook the rest of the onion in the same pan until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Stir in the paprika with the remaining garlic and the remaining cumin until fragrant.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Add the tomatoes and water, return the meatballs and simmer until they are cooked through and the sauce is thick.",
+      "timerSeconds": 900,
+      "beginnerTip": "Cut the biggest one open to check. There should be no pink."
+    },
+    {
+      "instruction": "Scatter with the parsley and serve with bread."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53281"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "title": "BBQ Pork Sloppy Joes & Sweet Potato Wedges",
+  "slug": "bbq-pork-sloppy-joes",
+  "region": "Western",
+  "cuisine": "American",
+  "image": "https://www.themealdb.com/images/media/meals/atd5sh1583188467.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 2,
+  "equipment": [],
+  "stapleIngredients": [
+    "pork",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "sweet potatoes, cut into wedges",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "red onion, thinly sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "lime, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "burger buns, halved",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "pork mince",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "barbecue sauce",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "tomato ketchup",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "sugar",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 220°C (200°C fan)."
+    },
+    {
+      "instruction": "Toss the sweet potatoes with half the oil, salt and pepper on a baking tray. Roast until soft and browned, turning them halfway.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Mix a quarter of the onion with the lime juice, sugar and a little salt. Leave it to pickle.",
+      "beginnerTip": "It turns bright pink and loses its sharp bite in about 15 minutes."
+    },
+    {
+      "instruction": "Fry the rest of the onion in the remaining oil over medium heat until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the garlic and pork mince and fry, breaking it up, until no pink is left.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Stir in the barbecue sauce, ketchup and a splash of water and simmer until thick.",
+      "timerSeconds": 180,
+      "beginnerTip": "It should hold together on a spoon, or it will run out of the bun."
+    },
+    {
+      "instruction": "Warm the burger buns in the oven until lightly toasted.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Fill the buns with the pork and pickled onion and serve with the sweet potatoes."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52995"
+  }
+}

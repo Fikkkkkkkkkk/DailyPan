@@ -1,0 +1,126 @@
+{
+  "title": "Ribollita (Tuscan Bean & Bread Soup)",
+  "slug": "ribollita",
+  "region": "Mediterranean",
+  "cuisine": "Italian",
+  "image": "https://www.themealdb.com/images/media/meals/xrrwpx1487347049.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 40,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "tomatoes",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "carrots, diced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "celery, chopped",
+      "amount": 1,
+      "unit": "stick"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 3,
+      "unit": "clove"
+    },
+    {
+      "name": "cannellini beans (400 g tin), drained",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "chopped tomatoes (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "rosemary",
+      "amount": 1,
+      "unit": "sprig"
+    },
+    {
+      "name": "thyme",
+      "amount": 1,
+      "unit": "sprig"
+    },
+    {
+      "name": "kale, stalks removed, shredded",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "crusty bread, torn into chunks",
+      "amount": 4,
+      "unit": "slice"
+    },
+    {
+      "name": "Parmesan, grated, to serve",
+      "amount": 40,
+      "unit": "g",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat. Cook the onion, carrots, celery and garlic until soft.",
+      "timerSeconds": 600,
+      "beginnerTip": "Do not rush this part. These vegetables give the soup most of its flavour."
+    },
+    {
+      "instruction": "Add the beans, tomatoes, stock, rosemary and thyme. Bring to a boil, then cover and simmer.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Stir in the kale and simmer until tender.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Take out the herb stalks. Stir in the bread and simmer until it breaks down and thickens the soup.",
+      "timerSeconds": 300,
+      "beginnerTip": "Stale bread is best here. This dish was invented to use it up."
+    },
+    {
+      "instruction": "Season with salt and pepper and serve with Parmesan.",
+      "beginnerTip": "Ribollita means \"reboiled\". It tastes even better the next day."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52811"
+  }
+}

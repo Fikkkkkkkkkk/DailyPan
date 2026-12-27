@@ -1,0 +1,104 @@
+{
+  "title": "Jamaican Rice & Peas",
+  "slug": "jamaican-rice-and-peas",
+  "region": "Western",
+  "cuisine": "Jamaican",
+  "image": "https://www.themealdb.com/images/media/meals/pkyvrn1764878267.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 30,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "rice",
+    "beans",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "long-grain rice",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "coconut milk",
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "kidney beans in water (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "water",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "allspice",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "name": "spring onions",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "thyme",
+      "amount": 2,
+      "unit": "sprig"
+    },
+    {
+      "name": "Scotch bonnet chilli, whole",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Rinse the rice under cold water until it runs clear, then drain.",
+      "beginnerTip": "This washes off loose starch, so the grains stay separate."
+    },
+    {
+      "instruction": "Drain the kidney beans and put them in a large pot with the rice, coconut milk, water, salt, allspice and black pepper. Stir well.",
+      "beginnerTip": "In Jamaica, \"peas\" means beans. There are no green peas in this one."
+    },
+    {
+      "instruction": "Lay the spring onions, thyme and whole Scotch bonnet on top and bring to a boil.",
+      "timerSeconds": 300,
+      "beginnerTip": "Keep the chilli whole. It gives flavour, but if it bursts the pot turns very hot."
+    },
+    {
+      "instruction": "Cover, turn the heat to low and cook until the rice is tender.",
+      "timerSeconds": 1080,
+      "beginnerTip": "Do not lift the lid. The steam does the cooking."
+    },
+    {
+      "instruction": "Take off the heat and leave it covered.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Lift out the spring onions, thyme and chilli, then fluff the rice with a fork.",
+      "beginnerTip": "Cool leftover rice within an hour, chill it and use it within a day."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53357"
+  }
+}

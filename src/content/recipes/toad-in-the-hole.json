@@ -1,0 +1,95 @@
+{
+  "title": "Toad in the Hole",
+  "slug": "toad-in-the-hole",
+  "region": "Western",
+  "cuisine": "British",
+  "image": "https://www.themealdb.com/images/media/meals/ytuvwr1503070420.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 45,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "pork",
+    "eggs",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "pork sausages",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "plain flour",
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "name": "eggs",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "horseradish sauce",
+      "amount": 1,
+      "unit": "tbsp",
+      "optional": true
+    },
+    {
+      "name": "milk",
+      "amount": 225,
+      "unit": "ml"
+    },
+    {
+      "name": "cherry tomatoes",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan)."
+    },
+    {
+      "instruction": "Whisk the flour, eggs and horseradish with some of the milk until smooth. Whisk in the rest of the milk and season with salt and pepper.",
+      "beginnerTip": "Starting with only a little milk is what keeps lumps out."
+    },
+    {
+      "instruction": "Fry the sausages in a little of the oil until browned all over.",
+      "timerSeconds": 480,
+      "beginnerTip": "They finish cooking in the oven, so only the colour matters now."
+    },
+    {
+      "instruction": "Pour the remaining oil into a deep roasting tin and heat it in the oven until very hot.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the sausages to the hot tin, pour the batter around them and scatter over the tomatoes.",
+      "beginnerTip": "The oil will spit. Rest the tin on the hob and pour from the side."
+    },
+    {
+      "instruction": "Bake until the batter is puffed up and golden and the sausages are cooked through.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Keep the oven door shut. Cold air makes the batter sink."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52822"
+  }
+}

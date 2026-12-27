@@ -1,0 +1,84 @@
+{
+  "title": "Syrian Baked Spaghetti",
+  "slug": "syrian-baked-spaghetti",
+  "region": "Mediterranean",
+  "cuisine": "Syrian",
+  "image": "https://www.themealdb.com/images/media/meals/5fu4ew1760524857.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 50,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "pasta",
+    "tomatoes"
+  ],
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "passata",
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "name": "tomato purée",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground cinnamon",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "Greek yogurt, to serve",
+      "amount": 4,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan). Grease a large baking dish with a little of the oil."
+    },
+    {
+      "instruction": "Boil the spaghetti in salted water until almost tender.",
+      "timerSeconds": 480,
+      "beginnerTip": "Take it out a minute early. It keeps cooking in the oven."
+    },
+    {
+      "instruction": "Drain it and return it to the pan. Stir in the passata, tomato purée, cinnamon and remaining oil, then season with salt and pepper.",
+      "beginnerTip": "Cinnamon sounds odd with pasta, but it tastes warm, not sweet."
+    },
+    {
+      "instruction": "Tip into the dish, spread it out and bake until the top is crisp.",
+      "timerSeconds": 2400,
+      "beginnerTip": "The crunchy top is the best part, so use a wide dish."
+    },
+    {
+      "instruction": "Cut into squares and serve with a spoonful of yogurt."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53093"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "title": "Teriyaki Chicken & Rice Bake",
+  "slug": "teriyaki-chicken-rice-bake",
+  "region": "East Asian",
+  "cuisine": "Japanese-style",
+  "image": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 70,
+  "servings": 4,
+  "equipment": [
+    "rice-cooker"
+  ],
+  "stapleIngredients": [
+    "chicken",
+    "rice",
+    "soy sauce",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "soy sauce",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "water",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "brown sugar",
+      "amount": 4,
+      "unit": "tbsp"
+    },
+    {
+      "name": "ground ginger",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "cornflour",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chicken breasts",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "stir-fry vegetable mix",
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "name": "brown rice, uncooked",
+      "amount": 250,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Cook the brown rice in a rice cooker or pot until tender, then drain if needed.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan) while the rice cooks."
+    },
+    {
+      "instruction": "Simmer the soy sauce, water, sugar, ginger and garlic in a small pan until the sugar dissolves.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Stir the cornflour into a splash of cold water until smooth. Pour it into the pan and stir until the sauce thickens.",
+      "timerSeconds": 60,
+      "beginnerTip": "Always mix cornflour with cold water first. Straight into hot sauce, it turns to lumps."
+    },
+    {
+      "instruction": "Put the chicken in a large baking dish, spoon over a third of the sauce and cover with foil. Bake until cooked through.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Cut into the thickest part to check. There should be no pink."
+    },
+    {
+      "instruction": "Shred the chicken in the dish with two forks. Stir in the rice, vegetable mix and most of the sauce."
+    },
+    {
+      "instruction": "Bake without the foil until everything is steaming hot.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Drizzle with the last of the sauce and serve.",
+      "beginnerTip": "Cool leftovers within an hour, chill them and eat them within a day."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52772"
+  }
+}

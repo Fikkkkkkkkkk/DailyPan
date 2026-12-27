@@ -1,0 +1,116 @@
+{
+  "title": "Bulgarian White Bean Soup",
+  "slug": "bulgarian-bean-soup",
+  "region": "Western",
+  "cuisine": "Bulgarian",
+  "image": "https://www.themealdb.com/images/media/meals/p5nzbk1782680889.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 30,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "cannellini beans (400 g tin), drained",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "vegetable oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red pepper, diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "tomato purée",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "carrots, diced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "dried mint",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "dried thyme",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "spinach",
+      "amount": 100,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat. Cook the onion, carrots and red pepper until soft.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Stir in the tomato purée, mint and thyme until fragrant.",
+      "timerSeconds": 60,
+      "beginnerTip": "Dried mint is what makes this taste Bulgarian, so do not skip it."
+    },
+    {
+      "instruction": "Add the beans and stock, bring to a boil, then simmer until the carrots are tender.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Mash a few spoonfuls against the side of the pot to thicken the soup."
+    },
+    {
+      "instruction": "Add the spinach and stir until it wilts.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Season with salt and pepper and scatter with parsley.",
+      "beginnerTip": "It thickens overnight in the fridge. Loosen it with a splash of water when you reheat it."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53486"
+  }
+}

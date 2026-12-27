@@ -1,0 +1,104 @@
+{
+  "title": "Albanian Leek & Rice Bake",
+  "slug": "albanian-leek-rice-bake",
+  "region": "Mediterranean",
+  "cuisine": "Albanian",
+  "image": "https://www.themealdb.com/images/media/meals/p5m3w21779644533.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 60,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "rice",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "leeks, sliced",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "red peppers, diced",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "long-grain rice",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "dried oregano",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, cut into wedges, to serve",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan)."
+    },
+    {
+      "instruction": "Fry the leeks and red peppers in the oil over medium heat until soft and starting to brown.",
+      "timerSeconds": 600,
+      "beginnerTip": "Leeks hide grit. Slice them first, then rinse them well in a bowl of water."
+    },
+    {
+      "instruction": "Stir in the garlic, paprika and oregano until fragrant.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the stock, add the rice and bring to a simmer. Season with salt and pepper.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Tip into a baking dish, level the rice and bake until it is tender and the stock has gone.",
+      "timerSeconds": 2400,
+      "beginnerTip": "Taste a few grains from the middle. If they are still firm, add a splash of hot water and bake a little longer."
+    },
+    {
+      "instruction": "Rest it for a few minutes, then serve with lemon.",
+      "timerSeconds": 300
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53405"
+  }
+}

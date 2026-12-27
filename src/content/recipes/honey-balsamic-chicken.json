@@ -1,0 +1,108 @@
+{
+  "title": "Honey Balsamic Chicken with Potatoes & Broccoli",
+  "slug": "honey-balsamic-chicken",
+  "region": "Western",
+  "cuisine": "American",
+  "image": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 2,
+  "equipment": [],
+  "stapleIngredients": [
+    "chicken",
+    "potatoes",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes, cut into thin wedges",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "broccoli, cut into small florets",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "chicken breasts",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "balsamic vinegar",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "honey",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chicken stock",
+      "amount": 80,
+      "unit": "ml"
+    },
+    {
+      "name": "butter",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "olive oil",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 220°C (200°C fan)."
+    },
+    {
+      "instruction": "Toss the potatoes with some of the oil, salt and pepper on one half of a large baking tray. Roast until they start to soften.",
+      "timerSeconds": 600,
+      "beginnerTip": "Spread them out. Crowded potatoes steam and stay pale."
+    },
+    {
+      "instruction": "Toss the broccoli with some of the oil and half the garlic. Add it to the empty half of the tray and roast until everything is brown at the edges.",
+      "timerSeconds": 1080
+    },
+    {
+      "instruction": "Season the chicken with salt and pepper. Fry it in the remaining oil over medium-high heat, turning once, until golden and cooked through.",
+      "timerSeconds": 720,
+      "beginnerTip": "Cut into the thickest part to check. There should be no pink."
+    },
+    {
+      "instruction": "Move the chicken to a plate to rest. Stir the remaining garlic in the hot pan until fragrant.",
+      "timerSeconds": 30
+    },
+    {
+      "instruction": "Pour in the vinegar, honey and stock and let it bubble until sticky.",
+      "timerSeconds": 180,
+      "beginnerTip": "It is ready when a spoon dragged through leaves a trail."
+    },
+    {
+      "instruction": "Take the pan off the heat and stir in the butter. Spoon the sauce over the chicken and serve with the potatoes and broccoli."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52993"
+  }
+}

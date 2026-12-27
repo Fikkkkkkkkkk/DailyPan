@@ -1,0 +1,109 @@
+{
+  "title": "Algerian Potato Stew (Chtitha Batata)",
+  "slug": "algerian-potato-stew",
+  "region": "Mediterranean",
+  "cuisine": "Algerian",
+  "image": "https://www.themealdb.com/images/media/meals/q8pu1k1764114334.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 40,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "garlic",
+    "chilli"
+  ],
+  "ingredients": [
+    {
+      "name": "garlic, crushed",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "red chilli, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "paprika",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "cayenne pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "baby potatoes, halved",
+      "amount": 900,
+      "unit": "g"
+    },
+    {
+      "name": "tomato purée",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "boiling water",
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "crusty bread, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Mix the garlic, chilli, cumin, paprika, black pepper, cayenne and oil into a paste.",
+      "beginnerTip": "Algerians call this paste dersa. For a milder stew, leave out the cayenne."
+    },
+    {
+      "instruction": "Fry the paste in a large pot over medium heat, stirring, until fragrant.",
+      "timerSeconds": 120,
+      "beginnerTip": "Keep it moving. Garlic and paprika burn quickly and turn bitter."
+    },
+    {
+      "instruction": "Stir in the potatoes until coated, then add the tomato purée.",
+      "timerSeconds": 60
+    },
+    {
+      "instruction": "Pour in the boiling water, which should just cover the potatoes, and bring to a boil. Simmer until they are tender and the sauce is thick.",
+      "timerSeconds": 2100,
+      "beginnerTip": "Still watery? Take the lid off and turn up the heat for the last few minutes."
+    },
+    {
+      "instruction": "Season with salt and serve with bread to mop up the sauce."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53283"
+  }
+}

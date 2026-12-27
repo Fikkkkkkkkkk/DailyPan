@@ -1,0 +1,120 @@
+{
+  "title": "Borscht (Ukrainian Beetroot Soup)",
+  "slug": "borscht",
+  "region": "Western",
+  "cuisine": "Ukrainian",
+  "image": "https://www.themealdb.com/images/media/meals/zadvgb1699012544.jpg",
+  "prepMinutes": 20,
+  "cookMinutes": 45,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "beans",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "raw beetroot, peeled and diced",
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1.25,
+      "unit": "litre"
+    },
+    {
+      "name": "potatoes, peeled and diced",
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "name": "cannellini beans (400 g tin), drained",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "dill, chopped, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "onion, chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "carrot, diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, finely chopped",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "red wine vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "soured cream, to serve",
+      "amount": 4,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oil in a large pot over medium heat. Cook the onion and carrot until soft.",
+      "timerSeconds": 360
+    },
+    {
+      "instruction": "Add the garlic and beetroot and stir until fragrant.",
+      "timerSeconds": 120,
+      "beginnerTip": "Beetroot stains. Wear an apron and rinse the board straight away."
+    },
+    {
+      "instruction": "Pour in the stock, bring to a boil, then cover and simmer until the beetroot starts to soften.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Add the potatoes and simmer until everything is tender.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Stir in the beans and vinegar and heat through.",
+      "timerSeconds": 240,
+      "beginnerTip": "The vinegar keeps the soup bright red."
+    },
+    {
+      "instruction": "Season with salt and pepper. Serve with soured cream and dill."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53078"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Pâté Chinois (Beef, Corn & Potato Bake)",
+  "slug": "pate-chinois",
+  "region": "Western",
+  "cuisine": "Canadian",
+  "image": "https://www.themealdb.com/images/media/meals/yyrrxr1511816289.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 70,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "beef",
+    "potatoes",
+    "onion"
+  ],
+  "ingredients": [
+    {
+      "name": "floury potatoes, peeled and cut into chunks",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "butter",
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "name": "milk",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "lean beef mince",
+      "amount": 450,
+      "unit": "g"
+    },
+    {
+      "name": "onion, finely chopped",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "creamed sweetcorn (400 g tin)",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "paprika",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "parsley, chopped, to serve",
+      "amount": null,
+      "unit": "",
+      "optional": true
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil the potatoes in salted water until a fork slides in easily.",
+      "timerSeconds": 900,
+      "beginnerTip": "Start them in cold water so the middle and the outside cook evenly."
+    },
+    {
+      "instruction": "Heat the oven to 190°C (170°C fan) while the potatoes boil."
+    },
+    {
+      "instruction": "Drain the potatoes and mash them with the milk and half the butter until smooth. Season with salt and pepper."
+    },
+    {
+      "instruction": "Melt the remaining butter in a large frying pan over medium heat and cook the onion until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the beef mince and fry, breaking it up with a spoon, until browned with no pink left.",
+      "timerSeconds": 480,
+      "beginnerTip": "Let it sit for a minute between stirs. That is what browns it."
+    },
+    {
+      "instruction": "Press the beef into a baking dish, spread the sweetcorn over it and top with the mash. Dust with the paprika.",
+      "beginnerTip": "Drop the mash on in spoonfuls first, then join them up. It keeps the layers apart."
+    },
+    {
+      "instruction": "Bake until hot all the way through and golden at the edges.",
+      "timerSeconds": 1800
+    },
+    {
+      "instruction": "Rest it before cutting, then scatter with parsley.",
+      "timerSeconds": 600
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52930"
+  }
+}

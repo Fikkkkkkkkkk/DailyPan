@@ -1,0 +1,99 @@
+{
+  "title": "Stamppot (Dutch Mash with Kale & Sausage)",
+  "slug": "stamppot",
+  "region": "Western",
+  "cuisine": "Dutch",
+  "image": "https://www.themealdb.com/images/media/meals/hyarod1565090529.jpg",
+  "prepMinutes": 15,
+  "cookMinutes": 30,
+  "servings": 4,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "potatoes",
+    "pork"
+  ],
+  "ingredients": [
+    {
+      "name": "floury potatoes, peeled and cut into chunks",
+      "amount": 1,
+      "unit": "kg"
+    },
+    {
+      "name": "bay leaves",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "shallots, chopped",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "butter",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "name": "kale, stalks removed, shredded",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "smoked pork sausage, sliced",
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "name": "milk",
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "name": "ground nutmeg",
+      "amount": 1,
+      "unit": "pinch"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Boil the potatoes with the bay leaves in salted water until a fork slides in easily.",
+      "timerSeconds": 1080
+    },
+    {
+      "instruction": "Drain them in a colander, throw away the bay leaves and leave the potatoes to steam dry.",
+      "beginnerTip": "Wet potatoes make a watery mash."
+    },
+    {
+      "instruction": "Melt some of the butter in the same pot over medium heat. Fry the shallots and smoked sausage until browned.",
+      "timerSeconds": 360,
+      "beginnerTip": "Smoked sausage, such as rookworst or kielbasa, is usually sold cooked. Check the packet, and heat it until steaming."
+    },
+    {
+      "instruction": "Add the kale and a splash of water. Cover and cook until soft.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Tip the kale and sausage onto a plate. Warm the milk and the rest of the butter in the pot, then mash in the potatoes."
+    },
+    {
+      "instruction": "Stir the kale and sausage through the mash. Season with the nutmeg, salt and pepper."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52980"
+  }
+}

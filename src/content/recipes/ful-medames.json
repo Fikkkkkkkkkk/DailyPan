@@ -1,0 +1,95 @@
+{
+  "title": "Ful Medames (Egyptian Stewed Beans)",
+  "slug": "ful-medames",
+  "region": "Mediterranean",
+  "cuisine": "Egyptian",
+  "image": "https://www.themealdb.com/images/media/meals/lvn2d51598732465.jpg",
+  "prepMinutes": 5,
+  "cookMinutes": 15,
+  "servings": 3,
+  "equipment": [
+    "pot",
+    "no-oven"
+  ],
+  "stapleIngredients": [
+    "beans",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "broad beans in water (400 g tin)",
+      "amount": 2,
+      "unit": ""
+    },
+    {
+      "name": "parsley, chopped",
+      "amount": 1,
+      "unit": "handful"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, crushed",
+      "amount": 2,
+      "unit": "clove"
+    },
+    {
+      "name": "ground cumin",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "pitta breads",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "tomato, diced, to serve",
+      "amount": 1,
+      "unit": "",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Tip the beans and their water into a pot and simmer until very soft.",
+      "timerSeconds": 600,
+      "beginnerTip": "Middle Eastern shops sell tins labelled \"ful medames\". They are the best ones to use."
+    },
+    {
+      "instruction": "Mash about half of them against the side of the pot, so the rest sit in a thick sauce."
+    },
+    {
+      "instruction": "Stir in the garlic and cumin and simmer until fragrant.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Take off the heat, stir in the lemon juice and season with salt.",
+      "beginnerTip": "Tinned beans can be salty, so taste first."
+    },
+    {
+      "instruction": "Warm the pitta breads in a dry frying pan or toaster.",
+      "timerSeconds": 120
+    },
+    {
+      "instruction": "Drizzle the beans with the oil and scatter with the parsley and tomato. Scoop them up with the pitta breads."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53025"
+  }
+}

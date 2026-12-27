@@ -1,0 +1,102 @@
+{
+  "title": "Roasted Moroccan Carrot Soup",
+  "slug": "moroccan-carrot-soup",
+  "region": "Mediterranean",
+  "cuisine": "Moroccan",
+  "image": "https://www.themealdb.com/images/media/meals/jcr46d1614763831.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 35,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "carrots, cut into chunks",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "onion, cut into wedges",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "garlic, unpeeled",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "cumin seeds",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "ground coriander",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "garam masala",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "lemon, juiced",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "vegetable stock",
+      "amount": 1,
+      "unit": "litre"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "plain yogurt, to serve",
+      "amount": 4,
+      "unit": "tbsp",
+      "optional": true
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan)."
+    },
+    {
+      "instruction": "Toss the carrots, onion and garlic with the oil, cumin and ground coriander on a baking tray. Roast until soft and brown at the edges.",
+      "timerSeconds": 1800,
+      "beginnerTip": "Brown edges are where the flavour comes from. Do not take them out while they are pale."
+    },
+    {
+      "instruction": "Squeeze the garlic out of its skins into a large pot. Add the roasted vegetables and stock.",
+      "beginnerTip": "Hold the garlic with a cloth, because the middle stays very hot."
+    },
+    {
+      "instruction": "Blend until smooth, adding a splash of water if it is too thick.",
+      "beginnerTip": "With a jug blender, let the soup cool a little, fill it only halfway and hold the lid down with a cloth."
+    },
+    {
+      "instruction": "Stir in the garam masala and simmer until steaming hot.",
+      "timerSeconds": 180
+    },
+    {
+      "instruction": "Take off the heat, stir in the lemon juice and season with salt. Serve with yogurt."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53047"
+  }
+}

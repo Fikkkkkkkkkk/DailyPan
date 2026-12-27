@@ -16,7 +16,7 @@ const PRICES: [RegExp, number, number][] = [
   [/chicken drumsticks|bone-in/i, 0.5, 0.9],
   [/chicken/i, 0.9, 1.6],
   [/bacon|chorizo|pancetta|black pudding/i, 1.3, 0.3],
-  [/sausages/i, 0.8, 0.5],
+  [/sausages?$/i, 0.8, 0.5],
   [/pork/i, 0.8, 1.5],
   [/parmesan|pecorino|gruyère|stilton|halloumi/i, 1.7, 1],
   [/cheese|cheddar|feta|mozzarella|paneer/i, 1.1, 0.8],

@@ -4,7 +4,7 @@ A recipe site for people who are just learning to cook. Every recipe has plain-l
 
 ![DailyPan home page on a computer, introducing the app beside a large photo of a dish](docs/screenshots/home.webp)
 
-There are 100+ recipes from around the world. Half take 30 minutes or less, and most don't need an oven.
+There are 100+ recipes from around the world. Many take 30 minutes or less, and most don't need an oven.
 
 ## How it helps
 

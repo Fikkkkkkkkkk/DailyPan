@@ -1,0 +1,98 @@
+{
+  "title": "Baked Cabbage & Kale with Sausages",
+  "slug": "baked-greens-with-sausages",
+  "region": "Western",
+  "cuisine": "Irish",
+  "image": "https://www.themealdb.com/images/media/meals/st1ifa1583267248.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 40,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "pork",
+    "onion",
+    "garlic"
+  ],
+  "ingredients": [
+    {
+      "name": "kale, stalks removed, torn",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "pork sausages",
+      "amount": 8,
+      "unit": ""
+    },
+    {
+      "name": "green cabbage, chopped",
+      "amount": 0.5,
+      "unit": ""
+    },
+    {
+      "name": "garlic, sliced",
+      "amount": 4,
+      "unit": "clove"
+    },
+    {
+      "name": "onion, sliced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "chicken stock",
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "red wine vinegar",
+      "amount": 1,
+      "unit": "tbsp"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan)."
+    },
+    {
+      "instruction": "Toss the kale, cabbage, onion and garlic with half the oil in a large baking dish. Pour in the stock.",
+      "beginnerTip": "Pile it high. The greens shrink to less than half."
+    },
+    {
+      "instruction": "Cover with foil and bake until the greens have wilted.",
+      "timerSeconds": 900
+    },
+    {
+      "instruction": "Take off the foil, season with salt and pepper and bake until the cabbage is tender and brown in places.",
+      "timerSeconds": 1500
+    },
+    {
+      "instruction": "Fry the sausages in the remaining oil over medium heat while the greens finish, turning often, until browned and cooked through.",
+      "timerSeconds": 900,
+      "beginnerTip": "Cut one open to check. There should be no pink, and the juices should run clear."
+    },
+    {
+      "instruction": "Slice the sausages and toss them through the greens with the vinegar.",
+      "beginnerTip": "The vinegar goes in last. It cuts through the rich sausage."
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52999"
+  }
+}

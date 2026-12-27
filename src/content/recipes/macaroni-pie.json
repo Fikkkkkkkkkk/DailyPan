@@ -1,0 +1,105 @@
+{
+  "title": "Bajan Macaroni Pie",
+  "slug": "macaroni-pie",
+  "region": "Western",
+  "cuisine": "Barbadian",
+  "image": "https://www.themealdb.com/images/media/meals/kpiu4t1782242131.jpg",
+  "prepMinutes": 10,
+  "cookMinutes": 55,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "pasta",
+    "cheese",
+    "eggs"
+  ],
+  "ingredients": [
+    {
+      "name": "macaroni",
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "name": "egg",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "name": "milk",
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "name": "onion powder",
+      "amount": 2,
+      "unit": "tsp"
+    },
+    {
+      "name": "English mustard",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "name": "black pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "cayenne pepper",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "name": "breadcrumbs",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "butter",
+      "amount": 1.5,
+      "unit": "tbsp"
+    },
+    {
+      "name": "Cheddar, grated",
+      "amount": 300,
+      "unit": "g"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 180°C (160°C fan). Grease a baking dish with a little of the butter."
+    },
+    {
+      "instruction": "Boil the macaroni in salted water until just tender.",
+      "timerSeconds": 480
+    },
+    {
+      "instruction": "Whisk the egg, milk, onion powder, mustard, cayenne, salt and black pepper in a jug."
+    },
+    {
+      "instruction": "Drain the macaroni and return it to the warm pan. Stir in the remaining butter and most of the Cheddar until it melts.",
+      "beginnerTip": "Do this straight away. The heat of the pasta melts the cheese."
+    },
+    {
+      "instruction": "Pour in the egg mixture, stir well and tip into the dish. Top with the rest of the Cheddar and the breadcrumbs."
+    },
+    {
+      "instruction": "Bake until set in the middle and golden on top.",
+      "timerSeconds": 2100,
+      "beginnerTip": "Give the dish a gentle shake. The middle should not wobble like liquid."
+    },
+    {
+      "instruction": "Rest it before cutting, so the slices hold together.",
+      "timerSeconds": 600
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/53461"
+  }
+}

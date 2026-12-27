@@ -14,7 +14,7 @@ export interface Quantity {
 /** Different spellings of one thing to buy. Left: name after `baseName`. Right: name on the shopping list. */
 const SAME: Record<string, string> = {
   egg: 'eggs', 'egg white': 'eggs', cucumbers: 'cucumber', tomato: 'tomatoes', 'egg yolks': 'eggs', onion: 'onions', 'red onion': 'red onions', shallot: 'shallots', 'spring onion': 'spring onions',
-  carrot: 'carrots', potato: 'potatoes', leek: 'leeks', lemon: 'lemons', lime: 'limes', avocado: 'avocados', aubergine: 'aubergines',
+  carrot: 'carrots', 'red peppers': 'red pepper', 'floury potatoes': 'potatoes', 'raw beetroot': 'beetroot', potato: 'potatoes', leek: 'leeks', lemon: 'lemons', lime: 'limes', avocado: 'avocados', aubergine: 'aubergines',
   'fresh ginger': 'ginger', 'ginger juice': 'ginger', 'fresh coriander': 'coriander', 'basil leaves': 'basil', 'sage leaves': 'sage',
   'tarragon leaves': 'tarragon', 'red chilli': 'red chillies', 'green chilli': 'green chillies', 'head of broccoli': 'broccoli',
   'baby spinach': 'spinach', 'cabbage': 'cabbage', 'butter beans': 'tinned butter beans', 'knobs of butter': 'butter', 'butter or ghee': 'butter',
@@ -41,8 +41,8 @@ const TAP_WATER = new Set(['water', 'boiling water']);
 /** First match wins. Anything unmatched is a tin, sauce or jar. */
 const AISLE_RULES: [RegExp, Aisle][] = [
   [/^tinned|stock|sauce|passata|purée|coconut|peanut butter|olives|paste|salsa|mustard|ketchup|mayonnaise|sriracha|\bbeans in\b|treacle|syrup|honey|vinegar|mirin|sake|sherry|kecap|\bwine$|capers|sun-dried|kimchi|gochujang|pickled/i, 'Tins, sauces and jars'],
-  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|cashew|apricots|dried (red )?chillies|peppercorns|dried thyme|dried mint|curry powder|oats/i, 'Spices, oils and baking'],
-  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|fettuccine|couscous|lentils|bread|breads|naan|buns|macaroni|tortillas|grains)\b/i, 'Rice, pasta and bread'],
+  [/\boil$|salt|^(black|white) pepper$|paprika|cumin|turmeric|cinnamon|^ground|allspice|oregano|seasoning|chilli (flakes|powder)|cayenne|garam|onion powder|sugar|flour$|bay leaves|sesame seeds|bouillon|peanuts|cashew|apricots|dried (red )?chillies|peppercorns|dried thyme|dried mint|curry powder|oats/i, 'Spices, oils and baking'],
+  [/\b(rice|pasta|noodles|spaghetti|linguine|penne|farfalle|fettuccine|couscous|lentils|bread|breads|breadcrumbs|naan|buns|macaroni|tortillas|grains)\b/i, 'Rice, pasta and bread'],
   [/chicken|beef|pork|bacon|sausages|chorizo|pudding|prawns|salmon|fish|sea bass|haddock|\bcod\b/i, 'Meat and fish'],
   [/eggs|butter$|milk|cream|crème|yogurt|cheese|cheddar|feta|parmesan|mozzarella|gruyère|halloumi|paneer|tofu/i, 'Dairy and eggs'],
   [/./, 'Fruit and vegetables'],

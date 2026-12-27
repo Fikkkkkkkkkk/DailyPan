@@ -1,0 +1,117 @@
+{
+  "title": "Potato Gratin with Chicken & Bacon Greens",
+  "slug": "potato-gratin-with-chicken",
+  "region": "Western",
+  "cuisine": "French",
+  "image": "https://www.themealdb.com/images/media/meals/qwrtut1468418027.jpg",
+  "prepMinutes": 20,
+  "cookMinutes": 45,
+  "servings": 4,
+  "equipment": [],
+  "stapleIngredients": [
+    "chicken",
+    "potatoes",
+    "onion",
+    "cheese",
+    "pork"
+  ],
+  "ingredients": [
+    {
+      "name": "potatoes, thinly sliced",
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "name": "onions, thinly sliced",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "name": "olive oil",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "name": "chicken stock",
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "name": "crème fraîche",
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "name": "Parmesan, grated",
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "name": "chicken breasts",
+      "amount": 4,
+      "unit": ""
+    },
+    {
+      "name": "bacon, chopped",
+      "amount": 4,
+      "unit": "slice"
+    },
+    {
+      "name": "spinach",
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "name": "frozen peas",
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "name": "salt",
+      "amount": null,
+      "unit": ""
+    },
+    {
+      "name": "black pepper",
+      "amount": null,
+      "unit": ""
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Heat the oven to 200°C (180°C fan)."
+    },
+    {
+      "instruction": "Fry the onions in half the oil over medium heat until soft.",
+      "timerSeconds": 600
+    },
+    {
+      "instruction": "Boil the potatoes in salted water until just tender but still in one piece.",
+      "timerSeconds": 420,
+      "beginnerTip": "Slice them about as thick as a coin so they all cook at the same speed."
+    },
+    {
+      "instruction": "Drain the potatoes and layer them in a baking dish with the onions. Pour over the stock and season with salt and pepper."
+    },
+    {
+      "instruction": "Spread the crème fraîche over the top and scatter with the Parmesan."
+    },
+    {
+      "instruction": "Rub the chicken with the remaining oil, salt and pepper and put it on a tray. Bake both until the gratin is golden and the chicken is cooked through.",
+      "timerSeconds": 1500,
+      "beginnerTip": "Cut into the thickest part of the chicken to check. There should be no pink."
+    },
+    {
+      "instruction": "Fry the bacon until crisp while the oven does the rest.",
+      "timerSeconds": 300
+    },
+    {
+      "instruction": "Add the peas and spinach to the bacon and stir until the peas are hot and the spinach has wilted. Serve with the chicken and gratin.",
+      "timerSeconds": 180
+    }
+  ],
+  "source": {
+    "name": "TheMealDB",
+    "url": "https://www.themealdb.com/meal/52780"
+  }
+}
