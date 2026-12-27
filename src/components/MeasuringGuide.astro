@@ -1,0 +1,44 @@
+---
+import type { Ingredient } from '../lib/recipe-schema';
+import Icon, { type IconName } from './Icon.astro';
+
+/** Explains only the measures this recipe uses. */
+interface Props {
+  ingredients: Ingredient[];
+}
+const MEASURES: { units: string[]; icon: IconName; count?: number; name: string; text: string }[] = [
+  { units: ['g', 'kg'], icon: 'scales', name: 'Grams (g)', text: 'Weigh on a kitchen scale. Put the bowl on first and set it to zero. 28 g is 1 oz.' },
+  { units: ['ml', 'litre'], icon: 'jug', name: 'Millilitres (ml)', text: 'Pour into a measuring jug and read it at eye level. 240 ml is 1 cup.' },
+  { units: ['tsp', 'tbsp'], icon: 'spoon', name: 'Teaspoon (tsp)', text: '5 ml, level across the top. About the spoon you stir tea with.' },
+  { units: ['tbsp'], icon: 'spoon', count: 3, name: 'Tablespoon (tbsp)', text: '15 ml, the same as 3 teaspoons.' },
+  { units: ['cup'], icon: 'cup', name: 'Cup', text: '240 ml, level across the top. That is 16 tablespoons.' },
+  { units: ['pinch', 'handful'], icon: 'pile', name: 'Pinch and handful', text: 'A pinch is what fits between finger and thumb. A handful is what one hand holds. Neither has to be exact.' },
+];
+const used = new Set(Astro.props.ingredients.map(({ unit }) => unit));
+const measures = MEASURES.filter(({ units }) => units.some((unit) => used.has(unit)));
+---
+
+{
+  measures.length > 0 && (
+    <>
+      <button type="button" popovertarget="measuring" class="text-link text-sm print:hidden">How to measure</button>
+      <div popover id="measuring" class="sheet max-h-dvh overflow-y-auto">
+        <h3 class="title text-2xl">How to measure</h3>
+        <ul class="mt-3">
+          {measures.map(({ icon, count = 1, name, text }) => (
+            <li class="grid grid-cols-[4.5rem_1fr] items-center gap-4 border-t border-line py-4">
+              <span class="flex justify-center -space-x-3 text-accent">
+                {Array.from({ length: count }, () => <Icon name={icon} class="size-9 stroke-[1.4]" />)}
+              </span>
+              <span>
+                <span class="block font-semibold">{name}</span>
+                <span class="block text-muted">{text}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+        <button type="button" popovertarget="measuring" popovertargetaction="hide" class="btn-accent mt-2 w-full">Got it</button>
+      </div>
+    </>
+  )
+}

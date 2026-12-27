@@ -20,9 +20,10 @@ const {
 const slugs = (await getCollection('recipes')).map(({ data }) => data.slug).join(' ');
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const home = url('/');
-const onHome = path === (home.replace(/\/$/, '') || '/');
+const browse = url('/recipes');
+const onBrowse = path === browse;
 const links = [
-  { href: home, label: 'Recipes', icon: 'recipes' },
+  { href: browse, label: 'Recipes', icon: 'recipes' },
   { href: url('/saved'), label: 'Saved', icon: 'bookmark', count: 'saved' },
   { href: url('/shopping'), label: 'Shopping list', icon: 'list', count: 'shopping' },
 ] as const;
@@ -39,6 +40,40 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     <meta name="description" content={description} />
     <title>{title}</title>
     <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    {/* Turns on page transitions. Inline because browsers read it before the stylesheet arrives. */}
+    <style is:inline>
+      @media (prefers-reduced-motion: no-preference) {
+        @view-transition {
+          navigation: auto;
+        }
+      }
+    </style>
+    {/* The photo of the dish being opened, or gone back from, grows and shrinks between pages. Has to run before the first paint. */}
+    <script is:inline>
+      {
+        const slugOf = (href) => /\/recipes\/([^/?#]+)\/?(?:[?#]|$)/.exec(href ?? '')?.[1];
+        const mark = (href) => {
+          const slug = slugOf(href);
+          if (!slug || slugOf(location.href)) return;
+          const photos = [...document.querySelectorAll(`main a[href$="/recipes/${CSS.escape(slug)}"]`)]
+            .map((link) => link.closest('[data-card], [data-next]')?.querySelector('img'))
+            .filter((photo) => {
+              const box = photo?.getBoundingClientRect();
+              return box && box.height > 0 && box.bottom > 0 && box.top < innerHeight;
+            });
+          const photo = photos.find((item) => item.parentElement.contains(document.activeElement)) ?? photos[0];
+          if (photo) photo.style.viewTransitionName = 'dish';
+          return photo;
+        };
+        const during = (event, href) => {
+          if (!event.viewTransition) return;
+          const photo = mark(href);
+          event.viewTransition.finished.finally(() => photo?.style.removeProperty('view-transition-name'));
+        };
+        addEventListener('pageswap', (event) => during(event, event.activation?.entry?.url));
+        addEventListener('pagereveal', (event) => during(event, globalThis.navigation?.activation?.from?.url));
+      }
+    </script>
     <Font cssVariable="--font-source-serif" preload />
     <Font cssVariable="--font-source-sans" preload />
   </head>
@@ -46,15 +81,15 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
     <a href="#main" class="sr-only z-50 rounded-ui bg-white px-4 py-3 focus:not-sr-only focus:fixed focus:top-2 focus:left-2 cooking:hidden">
       Skip to content
     </a>
-    {/* On Home, phones keep only the search in view: the logo row scrolls away. */}
-    <header class:list={['sticky top-0 z-30 border-b border-line bg-white cooking:hidden print:hidden', onHome && 'max-sm:-top-16']}>
+    {/* On the recipe list, phones keep only the search in view: the logo row scrolls away. */}
+    <header class:list={['sticky top-0 z-30 border-b border-line bg-white [view-transition-name:top-bar] cooking:hidden print:hidden', onBrowse && 'max-sm:-top-16']}>
       <div class="mx-auto flex max-w-page flex-wrap items-center gap-x-6 px-4 sm:h-18 sm:flex-nowrap sm:px-8">
         <a href={home} class="title flex h-16 items-center text-[1.75rem] font-bold">DailyPan</a>
-        {/* Filters as you type on Home; elsewhere Enter opens Home with the search. */}
+        {/* Filters as you type on the recipe list; elsewhere Enter opens the list with the search. */}
         <form
-          action={home}
+          action={browse}
           role="search"
-          class:list={['relative sm:max-w-sm sm:flex-1', onHome ? 'max-sm:order-last max-sm:w-full max-sm:py-2' : 'max-sm:hidden']}
+          class:list={['relative sm:max-w-sm sm:flex-1', onBrowse ? 'max-sm:order-last max-sm:w-full max-sm:py-2' : 'max-sm:hidden']}
         >
           <Icon name="search" class="pointer-events-none absolute top-1/2 left-4 size-5 -translate-y-1/2 text-muted" />
           <input
@@ -72,7 +107,7 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
             links.map(({ href, label, icon, ...link }) => (
               <a
                 href={href}
-                aria-current={(href === home ? onHome : path === href) ? 'page' : undefined}
+                aria-current={path === href ? 'page' : undefined}
                 class="relative inline-flex min-h-11 min-w-11 items-center justify-center gap-2 px-3 underline-offset-[10px] hover:underline max-md:aria-[current=page]:text-accent md:aria-[current=page]:underline"
               >
                 <Icon name={icon} class="size-5.5 md:hidden" />
@@ -91,19 +126,19 @@ const creditLink = 'underline underline-offset-4 hover:text-accent';
       <div class="mx-auto max-w-page px-4 py-10 sm:px-8">
         <p class="title text-xl">Free, with no account and no ads.</p>
         <p class="mt-2 max-w-prose text-sm text-muted">
-          Your recipes, notes and shopping list stay in this browser, and you can <a href={url('/saved#keep')} class={creditLink}>keep a copy</a>. Recipes and photos from
-          <a href="https://www.themealdb.com" rel="noopener" class={creditLink}>TheMealDB</a>
+          New here? See <a href={url('/#how')} class={creditLink}>how to use DailyPan</a>. Your recipes, notes and shopping list stay in this browser, and you can <a href={url('/saved#keep')} class={creditLink}>keep a copy</a>. Recipes and photos from{' '}
+          <a href="https://www.themealdb.com" rel="noopener" class={creditLink}>TheMealDB</a>{' '}
           and <a href="https://commons.wikimedia.org" rel="noopener" class={creditLink}>Wikimedia Commons</a>.
         </p>
       </div>
     </footer>
     {
       tabs && (
-        <nav aria-label="Main" class="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white pb-[env(safe-area-inset-bottom)] sm:hidden print:hidden">
+        <nav aria-label="Main" class="fixed inset-x-0 bottom-0 z-30 flex border-t border-line bg-white [view-transition-name:tab-bar] pb-[env(safe-area-inset-bottom)] sm:hidden print:hidden">
           {links.map(({ href, label, icon, ...link }) => (
             <a
               href={href}
-              aria-current={(href === home ? onHome : path === href) ? 'page' : undefined}
+              aria-current={path === href ? 'page' : undefined}
               class="relative flex min-h-15 flex-1 flex-col items-center justify-center gap-0.5 text-sm text-muted aria-[current=page]:font-semibold aria-[current=page]:text-accent"
             >
               <Icon name={icon} class="size-6" />

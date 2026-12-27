@@ -1,0 +1,9 @@
+---
+/** Five dollar signs, green up to the cost. See src/lib/cost.ts. */
+interface Props {
+  cost: number;
+}
+const { cost } = Astro.props;
+---
+
+<span data-cost={cost} role="img" aria-label={`Cost ${cost} out of 5`} class="font-semibold tracking-wide whitespace-nowrap text-accent">{'$'.repeat(cost)}<span class="font-normal text-muted/50">{'$'.repeat(5 - cost)}</span></span>

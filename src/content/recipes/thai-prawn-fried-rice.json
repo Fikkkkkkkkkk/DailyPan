@@ -7,7 +7,6 @@
   "prepMinutes": 10,
   "cookMinutes": 35,
   "servings": 4,
-  "budgetTier": "$$",
   "equipment": [
     "rice-cooker",
     "no-oven"
@@ -107,7 +106,7 @@
       "instruction": "Stir in the soy sauce, fish sauce and most of the coriander. Check that every prawn is pink all the way through, then keep warm."
     },
     {
-      "instruction": "Fry the eggs in the remaining oil in a second pan, or wipe out the first one. Serve one on each bowl of rice with the rest of the coriander.",
+      "instruction": "Fry the eggs in the remaining oil in a second pan, or wipe out the first one. Serve one on each bowl of rice with chilli sauce and the rest of the coriander.",
       "timerSeconds": 180
     }
   ],

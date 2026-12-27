@@ -2,9 +2,11 @@
 import type { RecipeData } from '../lib/recipe-schema';
 import { formatMinutes, gearLabels } from '../lib/format';
 import { contains } from '../lib/ingredients';
-import { url } from '../lib/url';
+import { thumbnail, url } from '../lib/url';
+import { cost } from '../lib/cost';
 import BookmarkButton from './BookmarkButton.astro';
 import CookedBadge from './CookedBadge.astro';
+import CostScale from './CostScale.astro';
 
 interface Props {
   recipe: RecipeData;
@@ -15,10 +17,6 @@ interface Props {
 const { recipe, eager = false, hidden = false } = Astro.props;
 const { slug, title, region, cuisine, equipment, stapleIngredients, ingredients } = recipe;
 
-// Both photo hosts serve smaller copies: TheMealDB by suffix, Wikimedia by width.
-const src = recipe.image.includes('themealdb.com')
-  ? `${recipe.image}/medium`
-  : recipe.image.replace('/960px-', '/500px-');
 const searchText = [title, region, cuisine, ...stapleIngredients, ...ingredients.map((item) => item.name)]
   .join(' ')
   .toLowerCase();
@@ -38,7 +36,7 @@ const minutes = recipe.prepMinutes + recipe.cookMinutes;
   class="group/card relative max-sm:data-extra:hidden"
 >
   <img
-    src={src}
+    src={thumbnail(recipe.image)}
     alt=""
     width="400"
     height="400"
@@ -51,8 +49,9 @@ const minutes = recipe.prepMinutes + recipe.cookMinutes;
     <a href={url(`/recipes/${slug}`)} class="decoration-1 underline-offset-4 group-hover/card:underline after:absolute after:inset-0">{title}</a>
   </h2>
   <p data-match hidden class="mt-1 text-sm data-ready:font-semibold data-ready:text-accent"></p>
-  <p class="mt-1 text-sm text-muted tabular-nums">
-    <span data-time>{formatMinutes(minutes)}</span>, <span data-facts>{[...gearLabels(equipment), recipe.budgetTier].join(', ')}</span>
+  <p class="mt-1 flex flex-wrap gap-x-3 text-sm text-muted tabular-nums">
+    <span><span data-time>{formatMinutes(minutes)}</span>, <span data-facts>{gearLabels(equipment).join(', ')}</span></span>
+    <CostScale cost={cost(recipe)} />
   </p>
   <CookedBadge slug={slug} class="mt-1" />
 </li>

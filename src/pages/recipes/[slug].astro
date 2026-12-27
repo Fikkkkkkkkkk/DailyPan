@@ -1,4 +1,8 @@
 ---
+import CostScale from '../../components/CostScale.astro';
+import MeasuringGuide from '../../components/MeasuringGuide.astro';
+import { cost } from '../../lib/cost';
+import { ingredientIcon } from '../../lib/ingredient-icons';
 import type { GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
 import BookmarkButton from '../../components/BookmarkButton.astro';
@@ -7,10 +11,10 @@ import Icon from '../../components/Icon.astro';
 import UnitToggle from '../../components/UnitToggle.astro';
 import StepCard from '../../components/StepCard.astro';
 import Layout from '../../layouts/Layout.astro';
-import { formatMinutes, formatQuantity, gearLabels } from '../../lib/format';
+import { formatMinutes, formatQuantity, gear } from '../../lib/format';
 import { explain } from '../../lib/glossary';
-import { inOrderOfUse, stepIngredients } from '../../lib/ingredients';
-import { url } from '../../lib/url';
+import { inOrderOfUse, shopItem, stepIngredients } from '../../lib/ingredients';
+import { thumbnail, url } from '../../lib/url';
 import type { RecipeData } from '../../lib/recipe-schema';
 
 export const getStaticPaths = (async () => {
@@ -29,8 +33,6 @@ const facts = [
   ['Total', formatMinutes(recipe.prepMinutes + recipe.cookMinutes)],
   ['Prep', formatMinutes(recipe.prepMinutes)],
   ['Cook', formatMinutes(recipe.cookMinutes)],
-  ['Budget', recipe.budgetTier],
-  ['Gear', gearLabels(recipe.equipment).join(', ')],
 ];
 const uses = stepIngredients(recipe);
 const timed = steps.filter((step) => step.timerSeconds).length;
@@ -53,7 +55,9 @@ const link = 'underline underline-offset-4 hover:text-ink';
         width="700"
         height="525"
         fetchpriority="high"
-        class="aspect-[4/3] w-full bg-wash object-cover sm:max-lg:aspect-[2/1] lg:order-last lg:aspect-[3/2] lg:rounded-ui print:hidden"
+        {/* The card's small photo fills in until the large one arrives, so opening a dish never flashes grey. */}
+        style={`view-transition-name: dish; background-image: url("${thumbnail(recipe.image)}")`}
+        class="aspect-[4/3] w-full bg-wash bg-cover bg-center object-cover sm:max-lg:aspect-[2/1] lg:order-last lg:aspect-[3/2] lg:rounded-ui print:hidden"
       />
       <div class="px-4 pt-6 sm:px-8 lg:p-0 print:p-0">
         <p class="text-muted">{recipe.cuisine}, {recipe.region}</p>
@@ -69,6 +73,18 @@ const link = 'underline underline-offset-4 hover:text-ink';
               </div>
             ))
           }
+          <div>
+            <dt class="text-sm text-muted">Cost</dt>
+            <dd><CostScale cost={cost(recipe)} /></dd>
+          </div>
+          <div class="max-sm:col-span-2">
+            <dt class="text-sm text-muted">Gear</dt>
+            <dd class="flex flex-wrap gap-x-4 font-semibold">
+              {gear(recipe.equipment).map(({ icon, label }) => (
+                <span class="inline-flex items-center gap-1.5 whitespace-nowrap"><Icon name={icon} class="size-5 text-accent" />{label}</span>
+              ))}
+            </dd>
+          </div>
         </dl>
         <div class="flex items-center gap-2 max-sm:fixed max-sm:inset-x-0 max-sm:bottom-0 max-sm:z-20 max-sm:border-t max-sm:border-line max-sm:bg-white max-sm:px-4 max-sm:pt-3 max-sm:pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:mt-6 print:hidden">
           <button type="button" data-cook-enter class="btn-accent flex-1 sm:flex-none">Start cooking</button>
@@ -136,6 +152,7 @@ const link = 'underline underline-offset-4 hover:text-ink';
             <output data-servings={servings} aria-live="polite" class="font-semibold tabular-nums">{servings} {servings === 1 ? 'serving' : 'servings'}</output>
             <button type="button" data-servings-step="1" aria-label="One serving more" class="grid size-12 place-items-center text-2xl font-semibold text-accent disabled:opacity-30 print:hidden">+</button>
           </div>
+          <MeasuringGuide ingredients={recipe.ingredients} />
           <p data-scale-note hidden class="mt-2 text-sm text-muted">
             Written for {servings}. Timers stay the same, so check the food earlier for less and later for more.
           </p>
@@ -152,6 +169,7 @@ const link = 'underline underline-offset-4 hover:text-ink';
               <li class="border-b border-line print:break-inside-avoid">
                 <label class="flex min-h-12 items-center gap-3 py-2 print:min-h-0 print:py-1 leading-snug has-checked:text-muted has-checked:line-through">
                   <input type="checkbox" class="size-5 shrink-0 accent-accent print:hidden" />
+                  <Icon name={ingredientIcon(shopItem({ name, amount, unit })?.label ?? name)} class="size-7 stroke-[1.5] text-accent print:hidden" />
                   <span class="flex-1 first-letter:uppercase">
                     {name}
                     {optional && <span class="text-sm text-muted">{' '}(optional)</span>}
@@ -201,7 +219,7 @@ const link = 'underline underline-offset-4 hover:text-ink';
         <label for="note-done" class="mt-6 block font-semibold">A note for next time</label>
         <textarea id="note-done" data-note={slug} rows="2" placeholder="More chilli, less salt, a bigger pan" class={noteField} />
         <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
-          <a href={url('/')} class="btn-accent">Choose the next dish</a>
+          <a href={url('/recipes')} class="btn-accent">Choose the next dish</a>
           <button type="button" data-cook-undo class="text-link">I didn't cook it</button>
         </div>
       </div>

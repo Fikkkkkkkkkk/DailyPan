@@ -1,4 +1,4 @@
-/** "You've cooked this" labels on every page, and the next dish to try on Home. */
+/** "You've cooked this" labels on every page, and the next dish to try on the recipe list. */
 import { cooked, cookLog } from '../lib/slug-lists';
 import { url } from '../lib/url';
 
@@ -36,6 +36,8 @@ function render(): void {
   link.href = url(`/recipes/${slug}`);
   link.textContent = card.querySelector('h2')?.textContent?.trim() ?? '';
   facts.textContent = [card.querySelector('[data-time]'), card.querySelector('[data-facts]')].map((el) => el?.textContent?.trim()).join(', ');
+  const price = card.querySelector('[data-cost]');
+  if (price) document.querySelector('[data-next-cost]')?.replaceChildren(price.cloneNode(true));
   const src = card.dataset['image'] ?? '';
   if (image.src !== src) image.src = src;
   message.textContent =

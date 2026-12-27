@@ -12,7 +12,6 @@
   "prepMinutes": 35,
   "cookMinutes": 10,
   "servings": 3,
-  "budgetTier": "$",
   "equipment": [
     "one-pan",
     "rice-cooker",
@@ -93,7 +92,8 @@
       "beginnerTip": "Put the meat in the freezer for 20 minutes first and it is much easier to slice thinly."
     },
     {
-      "instruction": "Cook the rice while you wait."
+      "instruction": "Cook the rice while you wait, if you are serving it.",
+      "beginnerTip": "No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
     },
     {
       "instruction": "Heat the vegetable oil in a wide pan over high heat. Spread out the pork and leave it to brown before stirring.",

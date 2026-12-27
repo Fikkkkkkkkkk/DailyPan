@@ -7,7 +7,6 @@
   "prepMinutes": 40,
   "cookMinutes": 16,
   "servings": 4,
-  "budgetTier": "$",
   "equipment": [
     "one-pan",
     "no-oven"
@@ -87,7 +86,7 @@
     {
       "instruction": "Chill the mixture in the fridge until firm.",
       "timerSeconds": 1800,
-      "beginnerTip": "You can make it the day before."
+      "beginnerTip": "You can make it the day before. Serving potatoes? Near the end of the wait, boil them in salted water for 15 to 20 minutes, until a fork slides in. Drain and keep them covered."
     },
     {
       "instruction": "Shape into small ovals with a wet spoon and your palm.",

@@ -38,7 +38,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Southeast Asian
   {
     id: '52774', slug: 'pad-see-ew', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 10, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 10, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['noodles', 'chicken', 'eggs', 'garlic', 'soy sauce'],
     fix: {
@@ -58,7 +58,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53198', slug: 'thai-prawn-fried-rice', title: 'Thai Fried Rice with Prawns & Peas', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 35, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 35, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['rice', 'seafood', 'eggs', 'garlic', 'onion', 'soy sauce', 'chilli'],
     fix: {
@@ -77,12 +77,12 @@ export const curatedMeals: CuratedMeal[] = [
       step('Add the prawns and stir-fry until they start to turn pink.', 1),
       step('Tip in the rice and peas and keep tossing until everything is steaming hot.', 4, 'Break up clumps of rice with the back of your spoon.'),
       step('Stir in the soy sauce, fish sauce and most of the coriander. Check that every prawn is pink all the way through, then keep warm.'),
-      step('Fry the eggs in the remaining oil in a second pan, or wipe out the first one. Serve one on each bowl of rice with the rest of the coriander.', 3),
+      step('Fry the eggs in the remaining oil in a second pan, or wipe out the first one. Serve one on each bowl of rice with chilli sauce and the rest of the coriander.', 3),
     ],
   },
   {
     id: '53201', slug: 'thai-basil-chicken', title: 'Thai Basil Chicken', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'garlic', 'soy sauce', 'chilli', 'rice'],
     fix: {
@@ -103,7 +103,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53069', slug: 'bistek', title: 'Bistek (Filipino Beef & Onions)', region: 'Southeast Asian',
-    prepMinutes: 70, cookMinutes: 45, servings: 4, budgetTier: '$$',
+    prepMinutes: 70, cookMinutes: 45, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['beef', 'onion', 'garlic', 'soy sauce', 'rice'],
     fix: {
@@ -121,7 +121,7 @@ export const curatedMeals: CuratedMeal[] = [
       step('Lift the beef out of the marinade and keep the liquid. Sear the beef on both sides, then set it aside.', 2, 'Let the beef sit still in the pan. That is how it gets brown and tasty.'),
       step('Add the remaining oil and cook the garlic and the rest of the onions until softened.', 4),
       step('Pour in the saved marinade and the water, then bring to a full boil.', 3, 'The marinade touched raw beef, so it must boil before you taste it.'),
-      step('Return the beef, cover and simmer on low until tender. Add a splash of water if it looks dry.', 30),
+      step('Return the beef, cover and simmer on low until tender. Add a splash of water if it looks dry.', 30, 'Serving rice? Start it now. No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10.'),
       step('Taste, season with pepper and salt if it needs it, and top with the fried onions. Serve with rice.'),
     ],
   },
@@ -129,7 +129,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- East Asian
   {
     id: '53372', slug: 'tomato-egg-stir-fry', title: 'Tomato & Egg Stir-Fry', region: 'East Asian',
-    prepMinutes: 5, cookMinutes: 10, servings: 3, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 10, servings: 3,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['eggs', 'tomatoes', 'rice'],
     fix: {
@@ -151,7 +151,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52955', slug: 'egg-drop-soup', region: 'East Asian',
-    prepMinutes: 5, cookMinutes: 10, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 10, servings: 2,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['eggs'],
     fix: {
@@ -173,7 +173,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53366', slug: 'beef-and-broccoli', title: 'Beef & Broccoli Stir-Fry', region: 'East Asian',
-    prepMinutes: 20, cookMinutes: 10, servings: 4, budgetTier: '$$',
+    prepMinutes: 20, cookMinutes: 10, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['beef', 'garlic', 'soy sauce', 'rice'],
     drop: ['soy sauce', 'dry sherry', 'cornstarch'],
@@ -202,7 +202,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52956', slug: 'chicken-congee', region: 'East Asian',
-    prepMinutes: 10, cookMinutes: 40, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 40, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['chicken', 'rice'],
     fix: {
@@ -225,7 +225,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52871', slug: 'yaki-udon', region: 'East Asian',
-    prepMinutes: 10, cookMinutes: 15, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 15, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['noodles', 'onion', 'soy sauce'],
     fix: {
@@ -246,7 +246,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52773', slug: 'honey-teriyaki-salmon', region: 'East Asian',
-    prepMinutes: 10, cookMinutes: 10, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 10, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood', 'soy sauce'],
     fix: {
@@ -267,7 +267,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Mediterranean
   {
     id: '52771', slug: 'spicy-arrabbiata-penne', title: 'Spicy Arrabbiata Penne', region: 'Mediterranean',
-    prepMinutes: 5, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 20, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'tomatoes', 'garlic', 'chilli', 'cheese'],
     fix: {
@@ -290,7 +290,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52963', slug: 'shakshuka', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 25, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 25, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'tomatoes', 'onion', 'garlic', 'chilli'],
     fix: {
@@ -312,7 +312,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53184', slug: 'spanish-rice-and-prawns', title: 'Spanish Rice & Prawn One-Pot', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 18, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 18, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['rice', 'seafood', 'tomatoes', 'onion', 'garlic', 'pork'],
     fix: {
@@ -334,7 +334,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52982', slug: 'spaghetti-carbonara', title: 'Spaghetti Carbonara', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'eggs', 'pork', 'cheese'],
     fix: {
@@ -355,7 +355,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53166', slug: 'chickpea-chorizo-stew', title: 'Chickpea, Chorizo & Spinach Stew', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['beans', 'pork', 'onion', 'garlic'],
     fix: {
@@ -384,7 +384,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Western
   {
     id: '53096', slug: 'corned-beef-hash', region: 'Western',
-    prepMinutes: 10, cookMinutes: 25, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 25, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['potatoes', 'beef', 'onion'],
     fix: {
@@ -406,7 +406,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52867', slug: 'vegetarian-chilli', title: 'Easy Vegetarian Chilli', region: 'Western',
-    prepMinutes: 5, cookMinutes: 30, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 30, servings: 2,
     equipment: ['one-pan'],
     stapleIngredients: ['beans', 'tomatoes'],
     fix: {
@@ -423,7 +423,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52841', slug: 'creamy-tomato-soup', region: 'Western',
-    prepMinutes: 20, cookMinutes: 45, servings: 8, budgetTier: '$',
+    prepMinutes: 20, cookMinutes: 45, servings: 8,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['tomatoes', 'potatoes', 'onion'],
     fix: {
@@ -447,7 +447,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52870', slug: 'chickpea-fajitas', region: 'Western',
-    prepMinutes: 15, cookMinutes: 30, servings: 2, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 30, servings: 2,
     equipment: [],
     stapleIngredients: ['beans', 'tomatoes', 'onion'],
     drop: ['lime'],
@@ -471,7 +471,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52965', slug: 'breakfast-potatoes', region: 'Western',
-    prepMinutes: 10, cookMinutes: 20, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 20, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['potatoes', 'pork', 'garlic'],
     fix: {
@@ -492,7 +492,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Batch 2: noodles, single-pot, Western
   {
     id: '53191', slug: 'pad-thai', region: 'Southeast Asian',
-    prepMinutes: 15, cookMinutes: 8, servings: 2, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 8, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['noodles', 'seafood'],
     drop: ['lime'],
@@ -517,7 +517,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53195', slug: 'thai-curry-noodle-soup', title: 'Thai Curry Noodle Soup', region: 'Southeast Asian',
-    prepMinutes: 5, cookMinutes: 12, servings: 2, budgetTier: '$$',
+    prepMinutes: 5, cookMinutes: 12, servings: 2,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['noodles', 'seafood', 'chilli'],
     fix: {
@@ -540,7 +540,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53208', slug: 'coconut-veg-noodle-broth', title: 'Coconut & Veg Noodle Broth', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 12, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 12, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['noodles', 'tomatoes'],
     fix: {
@@ -565,7 +565,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52952', slug: 'beef-lo-mein', region: 'East Asian',
-    prepMinutes: 15, cookMinutes: 12, servings: 2, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 12, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['noodles', 'beef', 'onion', 'garlic', 'soy sauce'],
     // The source uses a cup of water and half an egg; both make this harder than it needs to be.
@@ -595,7 +595,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53383', slug: 'ramen-with-soft-boiled-egg', title: 'Easy Ramen with Soft-Boiled Egg', region: 'East Asian', cuisine: 'Japanese-style',
-    prepMinutes: 5, cookMinutes: 12, servings: 1, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 12, servings: 1,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['noodles', 'eggs', 'soy sauce'],
     drop: ['salt'],
@@ -618,7 +618,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52848', slug: 'bean-and-sausage-hotpot', title: 'Bean & Sausage Hotpot', region: 'Western',
-    prepMinutes: 5, cookMinutes: 45, servings: 4, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 45, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['pork', 'beans', 'tomatoes'],
     fix: {
@@ -639,7 +639,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52895', slug: 'english-breakfast', title: 'One-Pan English Breakfast', region: 'Western',
-    prepMinutes: 5, cookMinutes: 30, servings: 1, budgetTier: '$$',
+    prepMinutes: 5, cookMinutes: 30, servings: 1,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'pork', 'tomatoes'],
     fix: {
@@ -663,7 +663,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52819', slug: 'cajun-fish-tacos', title: 'Cajun Fish Tacos', region: 'Western',
-    prepMinutes: 15, cookMinutes: 10, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 10, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood', 'garlic'],
     fix: {
@@ -689,7 +689,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52842', slug: 'broccoli-stilton-soup', title: 'Broccoli & Stilton Soup', region: 'Western',
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['potatoes', 'onion', 'cheese'],
     fix: {
@@ -715,7 +715,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52960', slug: 'salmon-avocado-salad', title: 'Warm Salmon & Avocado Salad', region: 'Western',
-    prepMinutes: 15, cookMinutes: 8, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 8, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood'],
     fix: {
@@ -739,7 +739,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Batch 3: quick curries, traybakes, first South Asian dishes
   {
     id: '53199', slug: 'thai-beef-stir-fry', title: 'Thai Beef Stir-Fry', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 15, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 15, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['beef', 'rice', 'chilli'],
     fix: {
@@ -758,7 +758,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53205', slug: 'thai-prawn-curry', title: 'Thai Prawn Curry', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['seafood', 'tomatoes', 'onion', 'rice', 'chilli'],
     fix: {
@@ -781,7 +781,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52821', slug: 'prawn-laksa', title: 'Prawn Laksa Noodles', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 15, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 15, servings: 2,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['noodles', 'seafood', 'chilli'],
     fix: {
@@ -804,7 +804,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53075', slug: 'tortang-talong', title: 'Tortang Talong (Aubergine Omelette)', region: 'Southeast Asian',
-    prepMinutes: 15, cookMinutes: 25, servings: 2, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 25, servings: 2,
     equipment: [],
     stapleIngredients: ['eggs'],
     fix: {
@@ -824,7 +824,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53193', slug: 'drunken-noodles', title: 'Drunken Noodles (Pad Kee Mao)', region: 'Southeast Asian',
-    prepMinutes: 15, cookMinutes: 10, servings: 3, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 10, servings: 3,
     equipment: ['no-oven'],
     stapleIngredients: ['noodles', 'beef', 'garlic', 'soy sauce', 'chilli'],
     fix: {
@@ -846,7 +846,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53234', slug: 'salmon-noodle-soup', title: 'Salmon Noodle Soup', region: 'Southeast Asian',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['noodles', 'seafood', 'soy sauce'],
     fix: {
@@ -868,7 +868,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52946', slug: 'kung-po-prawns', title: 'Kung Po Prawns', region: 'East Asian',
-    prepMinutes: 20, cookMinutes: 10, servings: 4, budgetTier: '$$',
+    prepMinutes: 20, cookMinutes: 10, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['seafood', 'garlic', 'soy sauce', 'rice', 'chilli'],
     fix: {
@@ -897,7 +897,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53369', slug: 'silken-tofu-sesame-soy', title: 'Silken Tofu with Sesame Soy Sauce', region: 'East Asian',
-    prepMinutes: 5, cookMinutes: 0, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 0, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['soy sauce'],
     fix: {
@@ -915,7 +915,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52868', slug: 'kidney-bean-curry', title: 'Kidney Bean Curry', region: 'South Asian', cuisine: 'Indian',
-    prepMinutes: 5, cookMinutes: 30, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 30, servings: 2,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['beans', 'tomatoes', 'onion', 'garlic', 'rice'],
     fix: {
@@ -940,7 +940,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52851', slug: 'nutty-chicken-curry', title: 'Nutty Chicken Curry', region: 'South Asian', cuisine: 'Indian-style',
-    prepMinutes: 15, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 20, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'garlic', 'rice', 'chilli'],
     fix: {
@@ -964,7 +964,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52806', slug: 'tandoori-chicken', title: 'Tandoori Chicken', region: 'South Asian', cuisine: 'Indian',
-    prepMinutes: 80, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 80, cookMinutes: 20, servings: 4,
     equipment: [],
     stapleIngredients: ['chicken', 'onion', 'garlic', 'chilli'],
     fix: {
@@ -994,7 +994,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52865', slug: 'matar-paneer', title: 'Matar Paneer', region: 'South Asian', cuisine: 'Indian',
-    prepMinutes: 10, cookMinutes: 20, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 20, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['cheese', 'tomatoes', 'chilli'],
     fix: {
@@ -1019,7 +1019,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52807', slug: 'baingan-bharta', title: 'Baingan Bharta (Smoky Aubergine)', region: 'South Asian', cuisine: 'Indian',
-    prepMinutes: 10, cookMinutes: 45, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 45, servings: 2,
     equipment: [],
     stapleIngredients: ['tomatoes', 'onion', 'garlic', 'chilli'],
     fix: {
@@ -1046,7 +1046,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53160', slug: 'pisto-con-huevos', title: 'Pisto con Huevos (Spanish Vegetables with Eggs)', region: 'Mediterranean',
-    prepMinutes: 20, cookMinutes: 60, servings: 4, budgetTier: '$$',
+    prepMinutes: 20, cookMinutes: 60, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'tomatoes', 'onion', 'garlic'],
     fix: {
@@ -1077,7 +1077,7 @@ export const curatedMeals: CuratedMeal[] = [
     id: '53143', slug: 'easy-spanish-chicken', title: 'Easy Spanish Chicken', region: 'Mediterranean',
     // TheMealDB has this dish's photo on its "Spanish Chicken" record (53164) instead.
     image: 'https://www.themealdb.com/images/media/meals/pqulvm1763282839.jpg',
-    prepMinutes: 15, cookMinutes: 60, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 60, servings: 4,
     equipment: ['one-pan'],
     stapleIngredients: ['chicken', 'tomatoes', 'onion', 'garlic', 'beans'],
     fix: {
@@ -1105,7 +1105,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52866', slug: 'squash-linguine', title: 'Squash Linguine with Crispy Sage', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 50, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 50, servings: 4,
     equipment: [],
     stapleIngredients: ['pasta', 'garlic'],
     fix: {
@@ -1126,7 +1126,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52837', slug: 'pilchard-puttanesca', title: 'Pilchard Puttanesca', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'seafood', 'onion', 'garlic', 'chilli', 'cheese'],
     fix: {
@@ -1150,7 +1150,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52872', slug: 'spanish-tortilla', title: 'Spanish Tortilla', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 60, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 60, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'potatoes', 'onion', 'garlic'],
     fix: {
@@ -1173,7 +1173,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52850', slug: 'chicken-couscous', title: 'One-Pan Chicken Couscous', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 20, servings: 3, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 20, servings: 3,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['chicken', 'onion', 'beans', 'chilli'],
     fix: {
@@ -1197,7 +1197,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52777', slug: 'mediterranean-pasta-salad', title: 'Mediterranean Pasta Salad', region: 'Mediterranean',
-    prepMinutes: 10, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 20, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'tomatoes', 'cheese', 'seafood'],
     fix: {
@@ -1220,7 +1220,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52959', slug: 'baked-salmon-fennel-tomatoes', title: 'Baked Salmon with Fennel & Tomatoes', region: 'Western',
-    prepMinutes: 10, cookMinutes: 35, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 35, servings: 2,
     equipment: [],
     stapleIngredients: ['seafood', 'tomatoes'],
     fix: {
@@ -1242,7 +1242,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52915', slug: 'french-omelette', title: 'French Omelette with Herbs & Cheese', region: 'Western', cuisine: 'French',
-    prepMinutes: 5, cookMinutes: 5, servings: 1, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 5, servings: 1,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'cheese'],
     fix: {
@@ -1264,7 +1264,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52834', slug: 'beef-stroganoff', title: 'Beef Stroganoff', region: 'Western',
-    prepMinutes: 15, cookMinutes: 35, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 35, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['beef', 'onion', 'garlic'],
     fix: {
@@ -1290,7 +1290,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53110', slug: 'sticky-chicken', title: 'Sticky Honey Soy Chicken', region: 'Western',
-    prepMinutes: 40, cookMinutes: 35, servings: 4, budgetTier: '$',
+    prepMinutes: 40, cookMinutes: 35, servings: 4,
     equipment: [],
     stapleIngredients: ['chicken', 'soy sauce'],
     fix: {
@@ -1310,7 +1310,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Quick meals and more countries
   {
     id: '53144', slug: 'gambas-al-ajillo', title: 'Garlic Prawns (Gambas al Ajillo)', region: 'Mediterranean', cuisine: 'Spanish',
-    prepMinutes: 10, cookMinutes: 6, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 6, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood', 'garlic', 'chilli'],
     fix: {
@@ -1328,7 +1328,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53076', slug: 'masala-bread-omelette', title: 'Masala Bread Omelette', region: 'South Asian', cuisine: 'Indian',
-    prepMinutes: 5, cookMinutes: 6, servings: 1, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 6, servings: 1,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'onion', 'chilli'],
     fix: {
@@ -1351,7 +1351,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52815', slug: 'french-lentils', title: 'French Lentils with Garlic & Thyme', region: 'Western', cuisine: 'French',
-    prepMinutes: 10, cookMinutes: 35, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 35, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['onion', 'garlic'],
     fix: {
@@ -1375,7 +1375,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52852', slug: 'tuna-nicoise', title: 'Tuna Niçoise Salad', region: 'Western', cuisine: 'French',
-    prepMinutes: 15, cookMinutes: 25, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 25, servings: 4,
     equipment: [],
     stapleIngredients: ['potatoes', 'eggs', 'seafood', 'onion'],
     fix: {
@@ -1398,7 +1398,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52908', slug: 'ratatouille', region: 'Western', cuisine: 'French',
-    prepMinutes: 20, cookMinutes: 45, servings: 4, budgetTier: '$',
+    prepMinutes: 20, cookMinutes: 45, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['tomatoes', 'onion', 'garlic'],
     fix: {
@@ -1422,7 +1422,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53064', slug: 'fettuccine-alfredo', region: 'Mediterranean', cuisine: 'Italian',
-    prepMinutes: 5, cookMinutes: 15, servings: 4, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 15, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'cheese'],
     fix: {
@@ -1444,7 +1444,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53375', slug: 'prawns-mangetout', title: 'Prawn & Mangetout Stir-Fry', region: 'East Asian', cuisine: 'Chinese',
-    prepMinutes: 20, cookMinutes: 5, servings: 3, budgetTier: '$$',
+    prepMinutes: 20, cookMinutes: 5, servings: 3,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['seafood', 'garlic', 'soy sauce', 'rice'],
     fix: {
@@ -1470,7 +1470,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53371', slug: 'sichuan-green-beans', title: 'Sichuan Green Beans', region: 'East Asian', cuisine: 'Chinese',
-    prepMinutes: 5, cookMinutes: 10, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 10, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['chilli', 'garlic', 'soy sauce'],
     fix: {
@@ -1492,7 +1492,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53240', slug: 'tofu-cashew-stir-fry', title: 'Tofu, Greens & Cashew Stir-Fry', region: 'East Asian', cuisine: 'Chinese-style',
-    prepMinutes: 10, cookMinutes: 12, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 12, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['garlic', 'chilli', 'soy sauce'],
     fix: {
@@ -1516,7 +1516,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53247', slug: 'ginger-chilli-sea-bass', title: 'Crispy Sea Bass with Ginger & Chilli', region: 'East Asian', cuisine: 'Chinese-style',
-    prepMinutes: 10, cookMinutes: 10, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 10, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood', 'garlic', 'chilli', 'soy sauce'],
     fix: {
@@ -1539,7 +1539,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52770', slug: 'spaghetti-bolognese', region: 'Mediterranean', cuisine: 'Italian',
-    prepMinutes: 10, cookMinutes: 45, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 45, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'beef', 'tomatoes', 'onion', 'garlic'],
     fix: {
@@ -1565,7 +1565,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52765', slug: 'chicken-enchilada-bake', title: 'Chicken Enchilada Bake', region: 'Western', cuisine: 'Mexican',
-    prepMinutes: 15, cookMinutes: 45, servings: 4, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 45, servings: 4,
     equipment: [],
     stapleIngredients: ['chicken', 'cheese'],
     fix: {
@@ -1584,7 +1584,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53541', slug: 'gallo-pinto', title: 'Gallo Pinto (Costa Rican Rice & Beans)', region: 'Western', cuisine: 'Costa Rican',
-    prepMinutes: 10, cookMinutes: 15, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 15, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['rice', 'beans', 'eggs', 'onion', 'garlic'],
     fix: {
@@ -1612,7 +1612,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53157', slug: 'chorizo-egg-salad', title: 'Warm Chorizo & Egg Salad', region: 'Mediterranean', cuisine: 'Spanish',
-    prepMinutes: 5, cookMinutes: 15, servings: 4, budgetTier: '$$',
+    prepMinutes: 5, cookMinutes: 15, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['potatoes', 'eggs', 'pork', 'garlic'],
     fix: {
@@ -1635,7 +1635,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52903', slug: 'french-onion-soup', region: 'Western', cuisine: 'French',
-    prepMinutes: 15, cookMinutes: 60, servings: 4, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 60, servings: 4,
     equipment: [],
     stapleIngredients: ['onion', 'garlic', 'cheese'],
     fix: {
@@ -1658,7 +1658,7 @@ export const curatedMeals: CuratedMeal[] = [
   // ---------------------------------------------------------------- Soups, bowls and more countries
   {
     id: '52764', slug: 'prawn-saganaki', title: 'Prawn Saganaki (Prawns with Tomato & Feta)', region: 'Mediterranean', cuisine: 'Greek',
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['seafood', 'tomatoes', 'cheese', 'onion', 'garlic'],
     fix: {
@@ -1684,7 +1684,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53027', slug: 'koshari', title: 'Koshari (Rice, Lentils & Pasta)', region: 'Mediterranean', cuisine: 'Egyptian',
-    prepMinutes: 10, cookMinutes: 35, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 35, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['rice', 'pasta', 'beans', 'tomatoes', 'onion', 'garlic'],
     fix: {
@@ -1714,7 +1714,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52977', slug: 'turkish-lentil-soup', title: 'Turkish Red Lentil Soup', region: 'Mediterranean', cuisine: 'Turkish',
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['onion'],
     fix: {
@@ -1740,7 +1740,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52973', slug: 'leblebi', title: 'Leblebi (Spiced Chickpea Soup)', region: 'Mediterranean', cuisine: 'Tunisian',
-    prepMinutes: 5, cookMinutes: 25, servings: 4, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 25, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['beans', 'onion', 'garlic'],
     fix: {
@@ -1766,7 +1766,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53196', slug: 'tom-yum-prawns', title: 'Tom Yum Soup with Prawns', region: 'Southeast Asian', cuisine: 'Thai',
-    prepMinutes: 10, cookMinutes: 12, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 12, servings: 2,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['seafood', 'chilli'],
     fix: {
@@ -1790,7 +1790,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52814', slug: 'thai-green-curry', title: 'Thai Green Chicken Curry', region: 'Southeast Asian', cuisine: 'Thai',
-    prepMinutes: 10, cookMinutes: 25, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 25, servings: 4,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'potatoes', 'rice', 'garlic'],
     fix: {
@@ -1819,7 +1819,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53235', slug: 'vietnamese-caramel-pork', title: 'Vietnamese-Style Caramel Pork', region: 'Southeast Asian', cuisine: 'Vietnamese',
-    prepMinutes: 10, cookMinutes: 25, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 25, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['pork', 'rice', 'chilli'],
     fix: {
@@ -1841,12 +1841,12 @@ export const curatedMeals: CuratedMeal[] = [
       step('Lower the heat and add the remaining oil. Cook the shallots, ginger and chilli until soft.', 2),
       step('Stir in the sugar, fish sauce and water until the sugar dissolves.', 1),
       step('Return the pork and let it bubble, stirring often, until cooked through and coated in a sticky glaze.', 10, 'The sauce thickens suddenly at the end. Stay with it, because hot sugar burns quickly.'),
-      step('Scatter with the spring onions and serve with the rice and pak choi.'),
+      step('Scatter with the spring onions and serve with the rice and pak choi.', undefined, 'Serving pak choi? Take the pork off the heat, then steam the greens over a little boiling water, with the lid on, for about 3 minutes, until the stalks are just tender.'),
     ],
   },
   {
     id: '52997', slug: 'banh-mi-beef-bowls', title: 'Banh Mi-Style Beef Bowls', region: 'Southeast Asian', cuisine: 'Vietnamese',
-    prepMinutes: 15, cookMinutes: 20, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 20, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['beef', 'rice', 'onion', 'garlic', 'soy sauce'],
     fix: {
@@ -1875,7 +1875,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53376', slug: 'sweet-and-sour-chicken', region: 'East Asian', cuisine: 'Chinese',
-    prepMinutes: 15, cookMinutes: 20, servings: 4, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 20, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'rice'],
     fix: {
@@ -1905,7 +1905,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53378', slug: 'sesame-cucumber-salad', region: 'East Asian', cuisine: 'Chinese',
-    prepMinutes: 10, cookMinutes: 0, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 0, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['chilli'],
     fix: {
@@ -1924,7 +1924,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '52887', slug: 'kedgeree', title: 'Kedgeree (Smoked Fish & Curried Rice)', region: 'Western', cuisine: 'British',
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['seafood', 'rice', 'eggs', 'onion'],
     fix: {
@@ -1950,7 +1950,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53085', slug: 'chicken-halloumi-burgers', title: 'Chicken & Halloumi Burgers', region: 'Western', cuisine: 'American',
-    prepMinutes: 10, cookMinutes: 15, servings: 4, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 15, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['chicken', 'cheese'],
     fix: {
@@ -1977,7 +1977,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53122', slug: 'norwegian-fish-soup', title: 'Norwegian Fish Soup (Fiskesuppe)', region: 'Western', cuisine: 'Norwegian',
-    prepMinutes: 15, cookMinutes: 25, servings: 4, budgetTier: '$$',
+    prepMinutes: 15, cookMinutes: 25, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['seafood', 'potatoes', 'garlic'],
     fix: {
@@ -2005,7 +2005,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53553', slug: 'frikadeller', title: 'Danish Meatballs (Frikadeller)', region: 'Western', cuisine: 'Danish',
-    prepMinutes: 40, cookMinutes: 16, servings: 4, budgetTier: '$',
+    prepMinutes: 40, cookMinutes: 16, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['pork', 'eggs', 'onion', 'garlic'],
     fix: {
@@ -2023,7 +2023,7 @@ export const curatedMeals: CuratedMeal[] = [
     steps: [
       step('Mix the pork, salt and pepper in a large bowl until sticky.', undefined, 'Working the salt into the meat first helps the meatballs hold together.'),
       step('Stir in the onion, garlic, flour, oats and egg, then the milk.'),
-      step('Chill the mixture in the fridge until firm.', 30, 'You can make it the day before.'),
+      step('Chill the mixture in the fridge until firm.', 30, 'You can make it the day before. Serving potatoes? Near the end of the wait, boil them in salted water for 15 to 20 minutes, until a fork slides in. Drain and keep them covered.'),
       step('Shape into small ovals with a wet spoon and your palm.', undefined, 'Wash your hands, the spoon and the bowl well after touching raw pork.'),
       step('Melt half the butter in a large frying pan over medium heat. Fry half the meatballs, turning, until brown and cooked through.', 8, 'Cut one open to check. There should be no pink.'),
       step('Repeat with the remaining butter and meatballs. Serve with boiled potatoes.', 8),
@@ -2031,7 +2031,7 @@ export const curatedMeals: CuratedMeal[] = [
   },
   {
     id: '53416', slug: 'trinxat', title: 'Trinxat (Potato, Cabbage & Bacon Hash)', region: 'Mediterranean', cuisine: 'Andorran',
-    prepMinutes: 10, cookMinutes: 35, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 35, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['potatoes', 'pork', 'garlic'],
     fix: {
@@ -2061,7 +2061,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Egg Fried Rice', slug: 'egg-fried-rice', region: 'East Asian', cuisine: 'Chinese',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Chinese_egg_fried_rice.jpg/960px-Chinese_egg_fried_rice.jpg',
     imageCredit: { author: 'Euniceyeoh07', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Chinese_egg_fried_rice.jpg' },
-    prepMinutes: 5, cookMinutes: 8, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 8, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['eggs', 'rice', 'garlic', 'soy sauce'],
     ingredients: [
@@ -2088,7 +2088,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Spaghetti Aglio e Olio', slug: 'aglio-e-olio', region: 'Mediterranean', cuisine: 'Italian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Spaghetti_aglio_e_olio_KB.jpg/960px-Spaghetti_aglio_e_olio_KB.jpg',
     imageCredit: { author: 'Bairuilong', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Spaghetti_aglio_e_olio_KB.jpg' },
-    prepMinutes: 5, cookMinutes: 18, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 18, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'garlic', 'chilli', 'cheese'],
     ingredients: [
@@ -2113,7 +2113,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Nasi Goreng', slug: 'nasi-goreng', region: 'Southeast Asian', cuisine: 'Indonesian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nasi_goreng_%28336231863%29.jpg/960px-Nasi_goreng_%28336231863%29.jpg',
     imageCredit: { author: 'pelican', license: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Nasi_goreng_(336231863).jpg' },
-    prepMinutes: 10, cookMinutes: 12, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 12, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['rice', 'eggs', 'chicken', 'garlic', 'soy sauce', 'onion', 'chilli'],
     ingredients: [
@@ -2141,7 +2141,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Rice Cooker Chicken Rice', slug: 'rice-cooker-chicken-rice', region: 'Southeast Asian', cuisine: 'Malaysian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Home-cooked_Hainanese_chicken_rice.jpg/960px-Home-cooked_Hainanese_chicken_rice.jpg',
     imageCredit: { author: 'David', license: 'Public domain', url: 'https://commons.wikimedia.org/wiki/File:Home-cooked_Hainanese_chicken_rice.jpg' },
-    prepMinutes: 10, cookMinutes: 35, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 35, servings: 2,
     equipment: ['rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'rice', 'garlic', 'soy sauce'],
     ingredients: [
@@ -2170,7 +2170,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Kimchi Fried Rice', slug: 'kimchi-fried-rice', region: 'East Asian', cuisine: 'Korean',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kimchi_fried_rice.jpg/960px-Kimchi_fried_rice.jpg',
     imageCredit: { author: 'Sharon Ang', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Kimchi_fried_rice.jpg' },
-    prepMinutes: 5, cookMinutes: 12, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 12, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['rice', 'eggs', 'soy sauce'],
     ingredients: [
@@ -2196,7 +2196,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Spicy Pork Bulgogi', slug: 'spicy-pork-bulgogi', region: 'East Asian', cuisine: 'Korean',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Spicy_Pork_Bulgogi%2C_L%27Arbre_de_Sel%2C_Montparnasse%2C_Paris_002.jpg/960px-Spicy_Pork_Bulgogi%2C_L%27Arbre_de_Sel%2C_Montparnasse%2C_Paris_002.jpg',
     imageCredit: { author: 'Guilhem Vellut', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Spicy_Pork_Bulgogi,_L%27Arbre_de_Sel,_Montparnasse,_Paris_002.jpg' },
-    prepMinutes: 35, cookMinutes: 10, servings: 3, budgetTier: '$',
+    prepMinutes: 35, cookMinutes: 10, servings: 3,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['pork', 'onion', 'garlic', 'soy sauce', 'rice'],
     ingredients: [
@@ -2215,7 +2215,7 @@ export const handcraftedRecipes: RecipeData[] = [
     steps: [
       step('Mix the gochujang, soy sauce, sugar, sesame oil, garlic and ginger in a bowl.'),
       step('Add the pork, coat it well and marinate in the fridge.', 30, 'Put the meat in the freezer for 20 minutes first and it is much easier to slice thinly.'),
-      step('Cook the rice while you wait.'),
+      step('Cook the rice while you wait, if you are serving it.', undefined, 'No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10.'),
       step('Heat the vegetable oil in a wide pan over high heat. Spread out the pork and leave it to brown before stirring.', 3, 'Cook in two batches if your pan is small. The sauce burns easily, so lower the heat if it smokes.'),
       step('Add the onion and stir-fry until the pork is cooked through and the sauce is sticky.', 5, 'Cut a thick piece in half to check. There should be no pink.'),
       step('Toss in the spring onions and serve with the rice.', 1),
@@ -2225,7 +2225,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Oyakodon (Chicken & Egg Rice Bowl)', slug: 'oyakodon', region: 'East Asian', cuisine: 'Japanese',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Oyakodon_003.jpg/960px-Oyakodon_003.jpg',
     imageCredit: { author: 'Ocdp', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Oyakodon_003.jpg' },
-    prepMinutes: 10, cookMinutes: 25, servings: 2, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 25, servings: 2,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'eggs', 'rice', 'onion', 'soy sauce'],
     ingredients: [
@@ -2252,7 +2252,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Gyudon (Japanese Beef Bowl)', slug: 'gyudon', region: 'East Asian', cuisine: 'Japanese',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Gyuu-don_001.jpg/960px-Gyuu-don_001.jpg',
     imageCredit: { author: 'Ocdp', license: 'CC0', url: 'https://commons.wikimedia.org/wiki/File:Gyuu-don_001.jpg' },
-    prepMinutes: 10, cookMinutes: 25, servings: 2, budgetTier: '$$',
+    prepMinutes: 10, cookMinutes: 25, servings: 2,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['beef', 'rice', 'onion', 'soy sauce'],
     ingredients: [
@@ -2278,7 +2278,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Chana Masala', slug: 'chana-masala', region: 'South Asian', cuisine: 'Indian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Chana_masala_%285727362126%29.jpg/960px-Chana_masala_%285727362126%29.jpg',
     imageCredit: { author: 'Johan Bichel Lindegaard', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Chana_masala_(5727362126).jpg' },
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['beans', 'onion', 'tomatoes', 'garlic', 'chilli'],
     ingredients: [
@@ -2311,7 +2311,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Dal Tadka (Spiced Lentils)', slug: 'dal-tadka', region: 'South Asian', cuisine: 'Indian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dal_Tadka-Delhi.jpg/960px-Dal_Tadka-Delhi.jpg',
     imageCredit: { author: 'AugustineKajur', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Dal_Tadka-Delhi.jpg' },
-    prepMinutes: 10, cookMinutes: 30, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 30, servings: 4,
     equipment: ['no-oven'],
     stapleIngredients: ['garlic', 'onion', 'tomatoes', 'chilli'],
     ingredients: [
@@ -2342,7 +2342,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Cheese & Black Bean Quesadillas', slug: 'black-bean-quesadillas', region: 'Western', cuisine: 'Mexican',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Quesadilla_2.jpg/960px-Quesadilla_2.jpg',
     imageCredit: { author: 'Popo le Chien', license: 'CC BY-SA 3.0', url: 'https://commons.wikimedia.org/wiki/File:Quesadilla_2.jpg' },
-    prepMinutes: 5, cookMinutes: 12, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 12, servings: 2,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['beans', 'cheese'],
     ingredients: [
@@ -2367,7 +2367,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Huevos Rancheros', slug: 'huevos-rancheros', region: 'Western', cuisine: 'Mexican',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Huevos_Rancheros_%2811494813583%29.jpg/960px-Huevos_Rancheros_%2811494813583%29.jpg',
     imageCredit: { author: 'Luca Nebuloni', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Huevos_Rancheros_(11494813583).jpg' },
-    prepMinutes: 5, cookMinutes: 15, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 15, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['eggs', 'tomatoes', 'onion', 'garlic', 'chilli'],
     ingredients: [
@@ -2393,7 +2393,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Chicken Adobo', slug: 'chicken-adobo', region: 'Southeast Asian', cuisine: 'Filipino',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Chicken_adobo.jpg/960px-Chicken_adobo.jpg',
     imageCredit: { author: 'dbgg1979 on flickr', license: 'CC BY 2.0', url: 'https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg' },
-    prepMinutes: 5, cookMinutes: 45, servings: 4, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 45, servings: 4,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['chicken', 'garlic', 'soy sauce', 'rice'],
     ingredients: [
@@ -2413,7 +2413,7 @@ export const handcraftedRecipes: RecipeData[] = [
       step('Add the garlic and stir until fragrant.', 1),
       step('Pour in the soy sauce, vinegar and water. Add the bay leaves, peppercorns and sugar and bring to a boil.', 2, 'Let the vinegar boil for a moment before you stir. It takes the harsh edge off.'),
       step('Cover and simmer on low, turning the chicken once, until cooked through.', 25, 'Cut to the bone at the thickest part. The juices should run clear, with no pink.'),
-      step('Cook the rice while the chicken simmers.'),
+      step('Cook the rice while the chicken simmers, if you are serving it.', undefined, 'No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10.'),
       step('Take off the lid, turn up the heat and boil until the sauce is glossy and slightly thick.', 8, 'Taste before you add salt. The soy sauce is usually enough.'),
       step('Serve the chicken with the rice and plenty of sauce.', undefined, 'Adobo tastes even better the next day.'),
     ],
@@ -2422,7 +2422,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Bibimbap', slug: 'bibimbap', region: 'East Asian', cuisine: 'Korean',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Bibimbap_with_egg.jpg/960px-Bibimbap_with_egg.jpg',
     imageCredit: { author: 'Cjkennedy15', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Bibimbap_with_egg.jpg' },
-    prepMinutes: 15, cookMinutes: 25, servings: 2, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 25, servings: 2,
     equipment: ['one-pan', 'rice-cooker', 'no-oven'],
     stapleIngredients: ['rice', 'eggs', 'beef', 'soy sauce', 'garlic'],
     ingredients: [
@@ -2455,7 +2455,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Palak Paneer (Spinach & Cheese Curry)', slug: 'palak-paneer', region: 'South Asian', cuisine: 'Indian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Palak_Paneer_%28Cottage_cheese_in_spinach_gravy%29.jpg/960px-Palak_Paneer_%28Cottage_cheese_in_spinach_gravy%29.jpg',
     imageCredit: { author: 'DreamyFlutura11', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Palak_Paneer_(Cottage_cheese_in_spinach_gravy).jpg' },
-    prepMinutes: 10, cookMinutes: 25, servings: 3, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 25, servings: 3,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['cheese', 'onion', 'garlic', 'tomatoes', 'chilli'],
     ingredients: [
@@ -2488,7 +2488,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Aloo Gobi Matar (Potato, Cauliflower & Peas)', slug: 'aloo-gobi-matar', region: 'South Asian', cuisine: 'Indian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Aloo_Gobi_Matar_%2849653225183%29.jpg/960px-Aloo_Gobi_Matar_%2849653225183%29.jpg',
     imageCredit: { author: 'やましこ', license: 'CC BY-SA 2.0', url: 'https://commons.wikimedia.org/wiki/File:Aloo_Gobi_Matar_(49653225183).jpg' },
-    prepMinutes: 15, cookMinutes: 35, servings: 4, budgetTier: '$',
+    prepMinutes: 15, cookMinutes: 35, servings: 4,
     equipment: ['one-pan', 'no-oven'],
     stapleIngredients: ['potatoes', 'onion', 'tomatoes', 'garlic'],
     ingredients: [
@@ -2523,7 +2523,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Masala Khichdi (Rice & Lentil Pot)', slug: 'masala-khichdi', region: 'South Asian', cuisine: 'Indian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Masala_Khichadi.jpg/960px-Masala_Khichadi.jpg',
     imageCredit: { author: 'Dkgohil', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Masala_Khichadi.jpg' },
-    prepMinutes: 10, cookMinutes: 35, servings: 4, budgetTier: '$',
+    prepMinutes: 10, cookMinutes: 35, servings: 4,
     equipment: ['pot', 'no-oven'],
     stapleIngredients: ['rice', 'onion', 'tomatoes', 'chilli'],
     ingredients: [
@@ -2557,7 +2557,7 @@ export const handcraftedRecipes: RecipeData[] = [
     title: 'Cacio e Pepe', slug: 'cacio-e-pepe', region: 'Mediterranean', cuisine: 'Italian',
     image: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Spaghetti_cacio_e_pepe_%28creamy_as_it_should_be%29.jpg/960px-Spaghetti_cacio_e_pepe_%28creamy_as_it_should_be%29.jpg',
     imageCredit: { author: 'Der Zahir', license: 'CC BY-SA 4.0', url: 'https://commons.wikimedia.org/wiki/File:Spaghetti_cacio_e_pepe_(creamy_as_it_should_be).jpg' },
-    prepMinutes: 5, cookMinutes: 18, servings: 2, budgetTier: '$',
+    prepMinutes: 5, cookMinutes: 18, servings: 2,
     equipment: ['no-oven'],
     stapleIngredients: ['pasta', 'cheese'],
     ingredients: [

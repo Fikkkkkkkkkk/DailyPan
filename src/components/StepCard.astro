@@ -55,7 +55,7 @@ const formatTimer = (seconds: number): string => (seconds % 60 ? `${formatClock(
     {
       uses.length > 0 && (
         <ul aria-label={`Ingredients for step ${number}`} class="flex flex-wrap gap-x-5 gap-y-1 text-muted cooking:text-lg print:hidden">
-          {uses.map(({ ingredient: { name, amount, unit }, part }) => (
+          {uses.map(({ ingredient: { name, amount, unit, optional }, part }) => (
             <li class="leading-snug">
               {amount !== null && (
                 <>
@@ -64,6 +64,7 @@ const formatTimer = (seconds: number): string => (seconds % 60 ? `${formatClock(
                 </>
               )}
               {name.includes(' tin)') ? name.replace(/,.*$/, '') : baseName(name)}
+              {optional && ' (optional)'}
             </li>
           ))}
         </ul>

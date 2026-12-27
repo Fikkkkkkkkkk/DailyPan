@@ -48,6 +48,7 @@ function showDone(visible: boolean): void {
 
 function showStep(index: number): void {
   showDone(false);
+  root.toggleAttribute('data-back', index < current); // Steps slide in from the side they are on.
   current = Math.min(Math.max(index, 0), steps.length - 1);
   steps.forEach((step, i) => {
     step.toggleAttribute('data-current', i === current);

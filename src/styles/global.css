@@ -50,7 +50,7 @@
 }
 
 @utility chip {
-  @apply inline-flex min-h-11 shrink-0 items-center justify-center rounded-ui border border-line bg-white px-4 whitespace-nowrap hover:border-ink;
+  @apply inline-flex min-h-11 shrink-0 items-center justify-center rounded-ui border border-line bg-white px-4 whitespace-nowrap transition-colors duration-150 hover:border-ink;
 
   &[aria-pressed='true'] {
     @apply border-accent bg-accent text-white;
@@ -58,7 +58,7 @@
 }
 
 @utility btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-ui px-6 font-semibold disabled:cursor-not-allowed disabled:opacity-40;
+  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-ui px-6 font-semibold transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-40;
 }
 
 @utility btn-accent {
@@ -103,3 +103,93 @@
  * `data-cooking` is set on <html> by src/scripts/cook-mode.ts.
  */
 @custom-variant cooking (&:is([data-cooking] *));
+
+/*
+ * Motion. Short and quiet, only where something changes on screen, and off for people who ask for less.
+ * Browsers without page transitions simply change page.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 240ms;
+    animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+  }
+
+  /* Card photos are square and recipe photos are wide: crop instead of stretching. */
+  ::view-transition-old(dish),
+  ::view-transition-new(dish) {
+    height: 100%;
+    overflow: clip;
+    object-fit: cover;
+  }
+
+  [data-intro-step],
+  [data-cooking] [data-step][data-current] {
+    animation: step-in 220ms ease-out;
+  }
+
+  [data-intro][data-back] [data-intro-step],
+  [data-cooking][data-back] [data-step][data-current] {
+    animation-name: step-back;
+  }
+
+  [data-intro][open],
+  [data-cook-done],
+  [data-filters-panel][data-open] {
+    animation: appear 220ms ease-out;
+  }
+
+  [data-intro-meter],
+  [data-cook-meter] {
+    transition: scale 220ms ease-out;
+  }
+
+  .sheet {
+    transition: opacity 200ms ease-out, translate 200ms ease-out, display 200ms allow-discrete, overlay 200ms allow-discrete;
+
+    &::backdrop {
+      transition: opacity 200ms ease-out, display 200ms allow-discrete, overlay 200ms allow-discrete;
+    }
+
+    &:not(:popover-open) {
+      opacity: 0;
+      translate: 0 1rem;
+
+      &::backdrop {
+        opacity: 0;
+      }
+    }
+
+    @starting-style {
+      &:popover-open {
+        opacity: 0;
+        translate: 0 1rem;
+
+        &::backdrop {
+          opacity: 0;
+        }
+      }
+    }
+  }
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    translate: 1rem 0;
+  }
+}
+
+@keyframes step-back {
+  from {
+    opacity: 0;
+    translate: -1rem 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+  }
+}

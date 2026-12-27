@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+import CostScale from '../../components/CostScale.astro';
+import FilterBar from '../../components/FilterBar.astro';
+import RecipeCard from '../../components/RecipeCard.astro';
+import Layout from '../../layouts/Layout.astro';
+import { cost } from '../../lib/cost';
+import { url } from '../../lib/url';
+import { formatMinutes } from '../../lib/format';
+
+// Quickest first: the friendliest order for a beginner.
+const recipes = (await getCollection('recipes'))
+  .map(({ data }) => data)
+  .sort((a, b) => a.prepMinutes + a.cookMinutes - (b.prepMinutes + b.cookMinutes) || a.title.localeCompare(b.title));
+// Suggested one after another as they get cooked, then whatever is quickest.
+const ladder = ['shakshuka', 'spicy-arrabbiata-penne', 'nasi-goreng', 'honey-teriyaki-salmon', 'beef-and-broccoli'];
+const first = recipes.find(({ slug }) => slug === ladder[0]);
+---
+
+<Layout title="Recipes | DailyPan">
+  <h1 class="sr-only">Recipes</h1>
+  <div class="mx-auto max-w-page px-4 sm:px-8">
+    {/* The next dish to cook. src/scripts/cooked.ts moves it on as dishes get cooked. */}
+    {
+      first && (
+        <section data-next data-ladder={ladder.join(' ')} aria-label="Suggested dish" class="group/next relative items-center gap-x-14 sm:pt-8 md:grid md:grid-cols-[minmax(0,8fr)_minmax(0,5fr)]">
+          <img data-next-image src={first.image} alt="" width="700" height="467" fetchpriority="high" class="aspect-[3/2] w-full bg-wash object-cover max-sm:-mx-4 max-sm:aspect-[2/1] max-sm:w-[calc(100%+2rem)] max-sm:max-w-none sm:rounded-ui" />
+          <div class="pt-3 sm:pt-5 md:pt-0">
+            <p data-next-message class="text-muted">A good first dish</p>
+            <h2 class="title text-3xl sm:mt-1 sm:text-4xl md:text-5xl lg:mt-2 lg:text-6xl">
+              <a data-next-link href={url(`/recipes/${first.slug}`)} class="after:absolute after:inset-0">{first.title}</a>
+            </h2>
+            <p class="flex flex-wrap gap-x-3 mt-1 text-muted tabular-nums sm:mt-3 sm:text-lg">
+              <span data-next-facts>{formatMinutes(first.prepMinutes + first.cookMinutes)}</span>
+              <span data-next-cost><CostScale cost={cost(first)} /></span>
+            </p>
+            <span aria-hidden="true" class="btn-accent mt-6 group-hover/next:bg-accent-dark max-md:hidden">View recipe</span>
+          </div>
+        </section>
+      )
+    }
+
+    <section aria-label="Filters" class="pt-6 sm:pt-10 lg:pt-16">
+      <FilterBar />
+    </section>
+
+    <section data-results aria-label="Recipes" class="pt-3 sm:pt-8 lg:pt-10">
+      <div class="mb-1 flex min-h-11 items-center justify-between sm:mb-5 sm:border-t sm:border-line sm:pt-3">
+        <p data-result-count role="status" class="text-muted tabular-nums">{recipes.length} dishes</p>
+        <button type="button" data-reset hidden class="text-link">Clear filters</button>
+      </div>
+
+      <ul data-cards class="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 md:grid-cols-3 lg:grid-cols-4 lg:gap-x-8 lg:gap-y-12">
+        {recipes.map((recipe, index) => <RecipeCard recipe={recipe} eager={index < 4} />)}
+      </ul>
+      {/* Phones show a few dishes at a time. src/scripts/filters.ts marks the rest with data-extra. */}
+      <button type="button" data-more hidden class="btn-outline mt-8 w-full sm:hidden"></button>
+
+      <div data-empty hidden class="py-12">
+        <h2 class="title text-3xl">Nothing matches all of that</h2>
+        <p class="mt-2 mb-6 text-muted">Try a longer time, or fewer filters.</p>
+        <button type="button" data-reset class="btn-accent">Clear all filters</button>
+      </div>
+    </section>
+  </div>
+</Layout>
+
+<script>
+  import '../../scripts/filters';
+</script>

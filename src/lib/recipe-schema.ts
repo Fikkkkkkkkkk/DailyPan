@@ -3,7 +3,6 @@ import { z } from 'astro/zod';
 /** Shared by the content collection and the seed script, so both enforce the same shape. */
 export const REGIONS = ['Southeast Asian', 'East Asian', 'South Asian', 'Mediterranean', 'Western'] as const;
 export const EQUIPMENT = ['one-pan', 'rice-cooker', 'no-oven', 'pot'] as const;
-export const BUDGET_TIERS = ['$', '$$'] as const;
 
 /** The only names allowed in `stapleIngredients`. Add here before using a new one. */
 export const STAPLES = [
@@ -23,7 +22,6 @@ export const recipeSchema = z.strictObject({
   prepMinutes: z.number().int().nonnegative(),
   cookMinutes: z.number().int().nonnegative(),
   servings: z.number().int().positive(),
-  budgetTier: z.enum(BUDGET_TIERS),
   equipment: z.array(z.enum(EQUIPMENT)),
   stapleIngredients: z.array(z.enum(STAPLES)).min(1),
   ingredients: z

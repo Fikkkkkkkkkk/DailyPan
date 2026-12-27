@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
+import { cost } from './cost.ts';
+import { ingredientIcon } from './ingredient-icons.ts';
 import { addUp, contains, inOrderOfUse, shopItem, stepIngredients } from './ingredients.ts';
 import type { RecipeData } from './recipe-schema.ts';
 
@@ -40,6 +42,33 @@ test('no recipe has an ingredient that its steps never mention', () => {
     return recipe.ingredients.filter((item) => !used.has(item) && !item.name.endsWith('to serve')).map((item) => `${recipe.slug}: ${item.name}`);
   });
   assert.deepEqual(missed, []);
+});
+
+test('optional ingredients can be skipped', () => {
+  for (const recipe of recipes) {
+    const shown = new Set(stepIngredients(recipe).flat().map(({ ingredient }) => ingredient));
+    for (const item of recipe.ingredients.filter(({ optional }) => optional)) assert.ok(shown.has(item), `${recipe.slug}: ${item.name} is not marked in any step`);
+    // Raw rice needs its own step or tip, worded so it can be skipped.
+    if (recipe.ingredients.some(({ name, optional }) => optional && /(jasmine|basmati) rice/.test(name))) {
+      assert.match(recipe.steps.map(({ instruction, beginnerTip }) => `${instruction} ${beginnerTip}`).join(' '), /if you are serving it|Serving rice\?/, recipe.slug);
+    }
+  }
+});
+
+test('every ingredient has an icon', () => {
+  const names = recipes.flatMap(({ ingredients }) => ingredients.map((item) => shopItem(item)?.label ?? item.name));
+  assert.deepEqual(names.filter((name) => ingredientIcon(name) === 'other'), []);
+  // Products are not mistaken for the plain food they are named after.
+  assert.equal(ingredientIcon('chicken stock'), 'jug');
+  assert.equal(ingredientIcon('fish sauce'), 'bottle');
+  assert.equal(ingredientIcon('flour tortillas'), 'flatbread');
+});
+
+test('scores cost from cheap to expensive', () => {
+  const score = (slug: string): number => cost(recipes.find((recipe) => recipe.slug === slug)!);
+  assert.equal(score('aglio-e-olio'), 1);
+  assert.equal(score('baked-salmon-fennel-tomatoes'), 5);
+  assert.deepEqual([...new Set(recipes.map(cost))].sort(), [1, 2, 3, 4, 5]);
 });
 
 test('orders ingredients by when they are needed, and keeps them all', () => {

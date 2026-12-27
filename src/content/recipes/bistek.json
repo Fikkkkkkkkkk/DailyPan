@@ -7,7 +7,6 @@
   "prepMinutes": 70,
   "cookMinutes": 45,
   "servings": 4,
-  "budgetTier": "$$",
   "equipment": [
     "one-pan",
     "rice-cooker",
@@ -99,7 +98,8 @@
     },
     {
       "instruction": "Return the beef, cover and simmer on low until tender. Add a splash of water if it looks dry.",
-      "timerSeconds": 1800
+      "timerSeconds": 1800,
+      "beginnerTip": "Serving rice? Start it now. No rice cooker? Rinse the rice, add 1.5 times its volume of water, cover, simmer on low for 12 minutes, then rest for 10."
     },
     {
       "instruction": "Taste, season with pepper and salt if it needs it, and top with the fried onions. Serve with rice."

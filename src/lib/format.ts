@@ -93,8 +93,10 @@ export const EQUIPMENT_LABELS: Record<Equipment, string> = {
   pot: 'One pot',
 };
 
-/** Gear worth showing: an oven is only mentioned when the recipe needs one. */
-export function gearLabels(equipment: Equipment[]): string[] {
-  const gear = equipment.filter((item) => item !== 'no-oven').map((item) => EQUIPMENT_LABELS[item]);
-  return equipment.includes('no-oven') ? (gear.length ? gear : ['No oven']) : [...gear, 'Needs oven'];
+/** Gear worth showing, with the name of its icon: an oven is only mentioned when the recipe needs one. */
+export function gear(equipment: Equipment[]): { icon: Equipment | 'oven'; label: string }[] {
+  const items = equipment.filter((item) => item !== 'no-oven').map((icon) => ({ icon, label: EQUIPMENT_LABELS[icon] }));
+  if (!equipment.includes('no-oven')) return [...items, { icon: 'oven', label: 'Needs oven' }];
+  return items.length ? items : [{ icon: 'no-oven', label: EQUIPMENT_LABELS['no-oven'] }];
 }
+export const gearLabels = (equipment: Equipment[]): string[] => gear(equipment).map(({ label }) => label);

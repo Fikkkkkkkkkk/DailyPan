@@ -80,6 +80,13 @@ export const units = {
   set: (value: Units): void => unitChoice.replace([value]),
 };
 
+const intro = slugList('intro-seen');
+/** Whether the how-to has been shown in this browser. */
+export const introSeen = {
+  get: (): boolean => intro.get().length > 0,
+  set: (seen: boolean): void => intro.replace(seen ? ['yes'] : []),
+};
+
 /** Shopping list entries are `slug@servings`, for example `pad-thai@2`. */
 const planned = slugList('shopping-plan');
 /** Ticked entries are `item|amount`, so an item unticks itself when more of it is needed. */

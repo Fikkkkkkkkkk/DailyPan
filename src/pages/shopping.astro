@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Icon from '../components/Icon.astro';
 import UnitToggle from '../components/UnitToggle.astro';
+import { ingredientIcon } from '../lib/ingredient-icons';
 import Layout from '../layouts/Layout.astro';
 import { url } from '../lib/url';
 import { AISLES, type Aisle, type Quantity, shopItem } from '../lib/ingredients';
@@ -65,6 +66,7 @@ for (const { slug, ingredients } of recipes) {
                     <li data-item={label} data-parts={JSON.stringify(parts)} hidden class="border-b border-line print:break-inside-avoid print:has-checked:hidden">
                       <label class="group flex min-h-13 items-center gap-3 py-2 leading-snug has-checked:text-muted">
                         <input type="checkbox" class="size-5.5 shrink-0 accent-accent" />
+                        <Icon name={ingredientIcon(label)} class="size-7 stroke-[1.5] text-accent print:hidden" />
                         <span class="min-w-0 flex-1">
                           <span class="block font-medium first-letter:uppercase group-has-checked:line-through">{label}</span>
                           <span data-item-for class="block text-sm text-muted" />
@@ -85,7 +87,7 @@ for (const { slug, ingredients } of recipes) {
         Open a recipe and choose Add to shopping list. Ingredients from all your recipes are added together and sorted by aisle.
       </p>
       <div class="mt-6 flex flex-wrap items-center gap-2">
-        <a href={url('/')} class="btn-accent"><Icon name="recipes" /> Choose a recipe</a>
+        <a href={url('/recipes')} class="btn-accent"><Icon name="recipes" /> Choose a recipe</a>
         <button type="button" data-shop-undo hidden class="btn-outline">Undo clear</button>
       </div>
     </div>

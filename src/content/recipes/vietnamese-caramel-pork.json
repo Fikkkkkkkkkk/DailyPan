@@ -7,7 +7,6 @@
   "prepMinutes": 10,
   "cookMinutes": 25,
   "servings": 4,
-  "budgetTier": "$",
   "equipment": [
     "one-pan",
     "rice-cooker",
@@ -101,7 +100,8 @@
       "beginnerTip": "The sauce thickens suddenly at the end. Stay with it, because hot sugar burns quickly."
     },
     {
-      "instruction": "Scatter with the spring onions and serve with the rice and pak choi."
+      "instruction": "Scatter with the spring onions and serve with the rice and pak choi.",
+      "beginnerTip": "Serving pak choi? Take the pork off the heat, then steam the greens over a little boiling water, with the lid on, for about 3 minutes, until the stalks are just tender."
     }
   ],
   "source": {

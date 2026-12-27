@@ -1,4 +1,4 @@
-/** Home page filters. State lives in the URL so Back and shared links keep the selection. */
+/** Recipe list filters. State lives in the URL so Back and shared links keep the selection. */
 const grid = document.querySelector<HTMLElement>('[data-cards]');
 const cards = [...document.querySelectorAll<HTMLElement>('[data-card]')];
 const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-filter]')];
